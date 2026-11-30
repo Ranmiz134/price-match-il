@@ -1,7 +1,7 @@
 {
   "store_id": "sheet_ace",
   "store_name": "ACE",
-  "last_ok_at": "2026-11-30T02:24:37.320932+00:00",
+  "last_ok_at": "2026-11-30T14:02:00.711694+00:00",
   "count": 27,
   "items": [
     {
@@ -32,7 +32,7 @@
       "importer_text": "unverified",
       "sku": "90903-011-44",
       "barcodes": [],
-      "scraped_at": "2026-11-23 08:34"
+      "scraped_at": "2026-11-30 12:15"
     },
     {
       "store_id": "ace",
@@ -137,7 +137,7 @@
       "importer_text": "unverified",
       "sku": "90903-011-51",
       "barcodes": [],
-      "scraped_at": "2026-11-23 08:36"
+      "scraped_at": "2026-11-30 12:15"
     },
     {
       "store_id": "ace",
@@ -152,7 +152,7 @@
       "importer_text": "unverified",
       "sku": "90903-001-36",
       "barcodes": [],
-      "scraped_at": "2026-11-23 08:32"
+      "scraped_at": "2026-11-30 12:15"
     },
     {
       "store_id": "ace",
@@ -182,7 +182,7 @@
       "importer_text": "unverified",
       "sku": "90903-001-37",
       "barcodes": [],
-      "scraped_at": "2026-11-23 08:33"
+      "scraped_at": "2026-11-30 12:15"
     },
     {
       "store_id": "ace",
@@ -197,7 +197,7 @@
       "importer_text": "unverified",
       "sku": "90903-007-15",
       "barcodes": [],
-      "scraped_at": "2026-11-23 08:34"
+      "scraped_at": "2026-11-30 12:15"
     },
     {
       "store_id": "ace",
@@ -212,7 +212,7 @@
       "importer_text": "unverified",
       "sku": "90902-801-65",
       "barcodes": [],
-      "scraped_at": "2026-11-23 08:55"
+      "scraped_at": "2026-11-30 12:15"
     },
     {
       "store_id": "ace",
@@ -377,7 +377,7 @@
       "importer_text": "unverified",
       "sku": "88100-388-00",
       "barcodes": [],
-      "scraped_at": "2026-11-23 18:25"
+      "scraped_at": "2026-11-30 12:15"
     },
     {
       "store_id": "ace",

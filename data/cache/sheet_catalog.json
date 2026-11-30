@@ -1,8 +1,8 @@
 {
   "store_id": "sheet_catalog",
   "store_name": "DJI / בנדא (Sheets)",
-  "last_ok_at": "2026-11-30T02:24:36.440228+00:00",
-  "count": 1938,
+  "last_ok_at": "2026-11-30T14:02:00.287907+00:00",
+  "count": 1939,
   "items": [
     {
       "id": "sheet:99999-959-03",
@@ -35220,6 +35220,23 @@
       "source_id": "benda_store",
       "source_name": "בנדא סטור",
       "source_url": "https://www.bendastore.co.il/product/%d7%9e%d7%95%d7%a9%d7%91-%d7%92%d7%99%d7%99%d7%9e%d7%99%d7%a0%d7%92-scorpius-lightning-blue/",
+      "category": "",
+      "image_url": "",
+      "secondary_sources": []
+    },
+    {
+      "id": "sheet:99219-001-12",
+      "name": "שלישיית פילטרים למכונת קפה MIRA דגם MCM1000 | MCMF1000",
+      "brand": "MIRACASE",
+      "sku": "99219-001-12",
+      "barcodes": [],
+      "our_price": 199.0,
+      "regular_price": null,
+      "is_on_sale": false,
+      "in_stock": true,
+      "source_id": "benda_store",
+      "source_name": "בנדא סטור",
+      "source_url": "https://www.bendastore.co.il/product/99219-001-12/",
       "category": "",
       "image_url": "",
       "secondary_sources": []

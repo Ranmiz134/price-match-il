@@ -1,7 +1,7 @@
 {
   "store_id": "sheet_bug",
   "store_name": "באג (Bug)",
-  "last_ok_at": "2026-11-30T02:24:37.321715+00:00",
+  "last_ok_at": "2026-11-30T14:02:00.712622+00:00",
   "count": 218,
   "items": [
     {
@@ -12,12 +12,12 @@
       "title": "מצלמת גימבל Osmo Pocket 4P Vlog Combo DJI",
       "price": 2449.0,
       "url": "https://www.bug.co.il/brand/dji/osmo/pocket/4p/vlog/combo",
-      "in_stock": true,
+      "in_stock": false,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "99999-958-91",
       "barcodes": [],
-      "scraped_at": "2026-11-27 11:55"
+      "scraped_at": "2026-11-30 06:13"
     },
     {
       "store_id": "bug",
@@ -25,14 +25,14 @@
       "our_sku": "99999-958-90",
       "our_product_name": "מצלמת גימבל דגם Osmo Pocket 4P Standard Combo מבית DJI",
       "title": "מצלמת גימבל Osmo Pocket 4P Standard Combo DJI",
-      "price": 2499.0,
+      "price": 2118.0,
       "url": "https://www.bug.co.il/brand/dji/osmo/pocket/4p/standard/combo",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "99999-958-90",
       "barcodes": [],
-      "scraped_at": "2026-11-27 12:55"
+      "scraped_at": "2026-11-30 06:13"
     },
     {
       "store_id": "bug",
@@ -40,14 +40,14 @@
       "our_sku": "99999-958-88",
       "our_product_name": "מצלמת אקשן Osmo 360 II Adventure Combo",
       "title": "מצלמה Osmo 360 II Adventure Combo DJI",
-      "price": 2699.0,
+      "price": 2279.0,
       "url": "https://www.bug.co.il/brand/dji/osmo/360/ii/adventure/combo",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "99999-958-88",
       "barcodes": [],
-      "scraped_at": "2026-11-27 11:55"
+      "scraped_at": "2026-11-30 06:13"
     },
     {
       "store_id": "bug",
@@ -55,14 +55,14 @@
       "our_sku": "99999-958-89",
       "our_product_name": "מצלמת אקשן Osmo 360 II Standard Combo",
       "title": "מצלמה Osmo 360 II Standard Combo DJI",
-      "price": 2199.0,
+      "price": 1859.0,
       "url": "https://www.bug.co.il/brand/dji/osmo/360/ii/standard/combo",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "99999-958-89",
       "barcodes": [],
-      "scraped_at": "2026-11-27 12:55"
+      "scraped_at": "2026-11-30 06:13"
     },
     {
       "store_id": "bug",
@@ -77,7 +77,7 @@
       "importer_text": "official",
       "sku": "99999-958-81",
       "barcodes": [],
-      "scraped_at": "2026-11-27 19:00"
+      "scraped_at": "2026-11-30 08:14"
     },
     {
       "store_id": "bug",
@@ -85,14 +85,14 @@
       "our_sku": "99999-956-23",
       "our_product_name": "DJI RS 5 Combo",
       "title": "מייצב Ronin RS5 Combo DJI",
-      "price": 2449.0,
+      "price": 2069.0,
       "url": "https://www.bug.co.il/brand/dji/ronin/rs5/combo",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "99999-956-23",
       "barcodes": [],
-      "scraped_at": "2026-11-27 12:55"
+      "scraped_at": "2026-11-30 06:13"
     },
     {
       "store_id": "bug",
@@ -100,14 +100,14 @@
       "our_sku": "99999-951-94",
       "our_product_name": "מייצב DJI RS 4 Mini Combo",
       "title": "מייצב RS 4 Mini Combo DJI",
-      "price": 1549.0,
+      "price": 1313.0,
       "url": "https://www.bug.co.il/brand/dji/rs/4/mini/combo",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "99999-951-94",
       "barcodes": [],
-      "scraped_at": "2026-11-27 15:00"
+      "scraped_at": "2026-11-30 07:14"
     },
     {
       "store_id": "bug",
@@ -115,14 +115,14 @@
       "our_sku": "99999-956-24",
       "our_product_name": "DJI RS 5",
       "title": "מייצב Ronin RS5 DJI",
-      "price": 2099.0,
+      "price": 1769.0,
       "url": "https://www.bug.co.il/brand/dji/ronin/rs5",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "99999-956-24",
       "barcodes": [],
-      "scraped_at": "2026-11-27 13:55"
+      "scraped_at": "2026-11-30 07:14"
     },
     {
       "store_id": "bug",
@@ -130,14 +130,14 @@
       "our_sku": "99999-958-59",
       "our_product_name": "קייס צלילה- Osmo Action 6 Waterproof Case",
       "title": "מארז צלילה Osmo Action 6 Waterproof Case DJI",
-      "price": 269.0,
+      "price": 220.0,
       "url": "https://www.bug.co.il/brand/dji/osmo/action/6/waterproof/case",
       "in_stock": true,
       "importer_status": "unverified",
       "importer_text": "unverified",
       "sku": "99999-958-59",
       "barcodes": [],
-      "scraped_at": "2026-11-27 22:00"
+      "scraped_at": "2026-11-30 10:15"
     },
     {
       "store_id": "bug",
@@ -145,14 +145,14 @@
       "our_sku": "99999-958-73",
       "our_product_name": "מייצב לסמארטפון Osmo Mobile 8P AdvancedTracking Combo",
       "title": "מייצב Osmo Mobile 8P - Advanced Tracking Combo DJI",
-      "price": 799.0,
+      "price": 669.0,
       "url": "https://www.bug.co.il/brand/dji/osmo/mobile/8p/advanced/tracking/combo",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "99999-958-73",
       "barcodes": [],
-      "scraped_at": "2026-11-27 18:00"
+      "scraped_at": "2026-11-30 08:14"
     },
     {
       "store_id": "bug",
@@ -160,14 +160,14 @@
       "our_sku": "99999-958-72",
       "our_product_name": "מייצב לסמארטפון Osmo Mobile 8P Creator Combo",
       "title": "מייצב Osmo Mobile 8P - Creator Combo DJI",
-      "price": 999.0,
+      "price": 839.0,
       "url": "https://www.bug.co.il/brand/dji/osmo/mobile/8p/creator/combo",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "99999-958-72",
       "barcodes": [],
-      "scraped_at": "2026-11-27 17:00"
+      "scraped_at": "2026-11-30 08:14"
     },
     {
       "store_id": "bug",
@@ -177,12 +177,12 @@
       "title": "מערכת מיקרופון אלחוטית Mic Mini 2 (2TX+1Mobile RX+Charging Case) DJI",
       "price": 249.0,
       "url": "https://www.bug.co.il/brand/dji/mic/mini/2/2tx/1mobile/rx/charging/case/",
-      "in_stock": true,
+      "in_stock": false,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "99999-958-68",
       "barcodes": [],
-      "scraped_at": "2026-11-27 21:00"
+      "scraped_at": "2026-11-30 10:15"
     },
     {
       "store_id": "bug",
@@ -197,7 +197,7 @@
       "importer_text": "official",
       "sku": "99999-958-71",
       "barcodes": [],
-      "scraped_at": "2026-11-27 22:00"
+      "scraped_at": "2026-11-30 10:15"
     },
     {
       "store_id": "bug",
@@ -212,7 +212,7 @@
       "importer_text": "official",
       "sku": "99999-958-66",
       "barcodes": [],
-      "scraped_at": "2026-11-27 12:55"
+      "scraped_at": "2026-11-30 06:13"
     },
     {
       "store_id": "bug",
@@ -220,14 +220,14 @@
       "our_sku": "99999-958-42",
       "our_product_name": "רחפן – (DJI Lito X1 Fly More Combo (DJI RC 2",
       "title": "רחפן Lito X1 Fly More Combo DJI",
-      "price": 2949.0,
+      "price": 2499.0,
       "url": "https://www.bug.co.il/brand/dji/lito/x1/fly/more/combo",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "99999-958-42",
       "barcodes": [],
-      "scraped_at": "2026-11-27 11:55"
+      "scraped_at": "2026-11-30 06:13"
     },
     {
       "store_id": "bug",
@@ -242,7 +242,7 @@
       "importer_text": "official",
       "sku": "99999-958-67",
       "barcodes": [],
-      "scraped_at": "2026-11-27 13:55"
+      "scraped_at": "2026-11-30 07:14"
     },
     {
       "store_id": "bug",
@@ -250,14 +250,14 @@
       "our_sku": "99999-958-43",
       "our_product_name": "רחפן – (DJI Lito X1 Fly More Combo Plus (DJI RC 2",
       "title": "רחפן Lito X1 Fly More Combo Plus DJI",
-      "price": 3349.0,
+      "price": 2829.0,
       "url": "https://www.bug.co.il/brand/dji/lito/x1/fly/more/combo/plus",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "99999-958-43",
       "barcodes": [],
-      "scraped_at": "2026-11-27 11:55"
+      "scraped_at": "2026-11-30 06:13"
     },
     {
       "store_id": "bug",
@@ -265,14 +265,14 @@
       "our_sku": "99999-958-40",
       "our_product_name": "רחפן – (DJI Avata 360 Motion Fly More Combo (DJI Goggles N3",
       "title": "רחפן Avata 360 Motion Fly More Combo DJI",
-      "price": 4399.0,
+      "price": 3719.0,
       "url": "https://www.bug.co.il/brand/dji/avata/360/motion/fly/more/combo",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "99999-958-40",
       "barcodes": [],
-      "scraped_at": "2026-11-27 11:00"
+      "scraped_at": "2026-11-30 05:13"
     },
     {
       "store_id": "bug",
@@ -287,7 +287,7 @@
       "importer_text": "official",
       "sku": "99999-958-45",
       "barcodes": [],
-      "scraped_at": "2026-11-27 13:55"
+      "scraped_at": "2026-11-30 06:13"
     },
     {
       "store_id": "bug",
@@ -295,14 +295,14 @@
       "our_sku": "99999-958-41",
       "our_product_name": "רחפן – (DJI Avata 360 Fly More Combo (DJI RC 2",
       "title": "רחפן Avata 360 Fly More Combo (DJI RC 2) DJI",
-      "price": 4399.0,
+      "price": 3719.0,
       "url": "https://www.bug.co.il/brand/dji/avata/360/fly/more/combo/dji/rc/2/",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "99999-958-41",
       "barcodes": [],
-      "scraped_at": "2026-11-27 11:00"
+      "scraped_at": "2026-11-30 05:13"
     },
     {
       "store_id": "bug",
@@ -310,14 +310,14 @@
       "our_sku": "99999-958-39",
       "our_product_name": "רחפן – (DJI Avata 360(DJI RC 2",
       "title": "רחפן Avata 360 (DJI RC 2) DJI",
-      "price": 3149.0,
+      "price": 2659.0,
       "url": "https://www.bug.co.il/brand/dji/avata/360/dji/rc/2/",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "99999-958-39",
       "barcodes": [],
-      "scraped_at": "2026-11-27 11:55"
+      "scraped_at": "2026-11-30 06:13"
     },
     {
       "store_id": "bug",
@@ -325,14 +325,14 @@
       "our_sku": "99999-958-44",
       "our_product_name": "רחפן – DJI Lito 1",
       "title": "רחפן Lito 1 DJI",
-      "price": 1449.0,
+      "price": 1219.0,
       "url": "https://www.bug.co.il/brand/dji/lito/1",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "99999-958-44",
       "barcodes": [],
-      "scraped_at": "2026-11-27 15:00"
+      "scraped_at": "2026-11-30 07:14"
     },
     {
       "store_id": "bug",
@@ -347,7 +347,7 @@
       "importer_text": "official",
       "sku": "99999-955-06",
       "barcodes": [],
-      "scraped_at": "2026-11-27 09:55"
+      "scraped_at": "2026-11-30 05:13"
     },
     {
       "store_id": "bug",
@@ -355,14 +355,14 @@
       "our_sku": "99999-952-78",
       "our_product_name": "DJI Mavic 4 Pro 512GB Creator Combo",
       "title": "רחפן Mavic 4 Pro Creator Combo DJI",
-      "price": 15999.0,
+      "price": 13499.0,
       "url": "https://www.bug.co.il/brand/dji/mavic/4/pro/creator/combo",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "99999-952-78",
       "barcodes": [],
-      "scraped_at": "2026-11-27 09:55"
+      "scraped_at": "2026-11-30 05:13"
     },
     {
       "store_id": "bug",
@@ -377,7 +377,7 @@
       "importer_text": "official",
       "sku": "99999-955-11",
       "barcodes": [],
-      "scraped_at": "2026-11-27 13:55"
+      "scraped_at": "2026-11-30 07:14"
     },
     {
       "store_id": "bug",
@@ -392,7 +392,7 @@
       "importer_text": "official",
       "sku": "99999-955-16",
       "barcodes": [],
-      "scraped_at": "2026-11-27 17:00"
+      "scraped_at": "2026-11-30 08:14"
     },
     {
       "store_id": "bug",
@@ -400,14 +400,14 @@
       "our_sku": "99999-955-10",
       "our_product_name": "Dji Neo 2 Motion Fly More Combo",
       "title": "רחפן Neo 2 Motion Fly More Combo DJI",
-      "price": 2599.0,
+      "price": 2199.0,
       "url": "https://www.bug.co.il/brand/dji/neo/2/motion/fly/more/combo",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "99999-955-10",
       "barcodes": [],
-      "scraped_at": "2026-11-27 12:55"
+      "scraped_at": "2026-11-30 06:13"
     },
     {
       "store_id": "bug",
@@ -422,7 +422,7 @@
       "importer_text": "official",
       "sku": "99999-955-15",
       "barcodes": [],
-      "scraped_at": "2026-11-27 16:00"
+      "scraped_at": "2026-11-30 07:14"
     },
     {
       "store_id": "bug",
@@ -430,14 +430,14 @@
       "our_sku": "99999-955-09",
       "our_product_name": "מייצב OSMO   MOBILE 8",
       "title": "מייצב Osmo Mobile 8 DJI",
-      "price": 599.0,
+      "price": 499.0,
       "url": "https://www.bug.co.il/brand/dji/osmo/mobile/8",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "99999-955-09",
       "barcodes": [],
-      "scraped_at": "2026-11-27 19:00"
+      "scraped_at": "2026-11-30 09:14"
     },
     {
       "store_id": "bug",
@@ -452,7 +452,7 @@
       "importer_text": "official",
       "sku": "99999-955-17",
       "barcodes": [],
-      "scraped_at": "2026-11-27 13:55"
+      "scraped_at": "2026-11-30 07:14"
     },
     {
       "store_id": "bug",
@@ -467,7 +467,7 @@
       "importer_text": "official",
       "sku": "99999-955-18",
       "barcodes": [],
-      "scraped_at": "2026-11-27 15:00"
+      "scraped_at": "2026-11-30 07:14"
     },
     {
       "store_id": "bug",
@@ -482,7 +482,7 @@
       "importer_text": "official",
       "sku": "99999-954-12",
       "barcodes": [],
-      "scraped_at": "2026-11-27 16:00"
+      "scraped_at": "2026-11-30 08:14"
     },
     {
       "store_id": "bug",
@@ -497,7 +497,7 @@
       "importer_text": "official",
       "sku": "99999-955-04",
       "barcodes": [],
-      "scraped_at": "2026-11-27 16:00"
+      "scraped_at": "2026-11-30 07:14"
     },
     {
       "store_id": "bug",
@@ -512,7 +512,7 @@
       "importer_text": "official",
       "sku": "99999-955-05",
       "barcodes": [],
-      "scraped_at": "2026-11-27 09:55"
+      "scraped_at": "2026-11-30 05:13"
     },
     {
       "store_id": "bug",
@@ -520,14 +520,14 @@
       "our_sku": "99999-954-11",
       "our_product_name": "מיקרופון אלחוטי DJI 3 בודד",
       "title": "מיקרופון אלחוטי Mic 3 בודד DJI",
-      "price": 799.0,
+      "price": 669.0,
       "url": "https://www.bug.co.il/brand/dji/wireless/microphone/mic/3/single",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "99999-954-11",
       "barcodes": [],
-      "scraped_at": "2026-11-27 18:00"
+      "scraped_at": "2026-11-30 08:14"
     },
     {
       "store_id": "bug",
@@ -535,14 +535,14 @@
       "our_sku": "99999-954-01",
       "our_product_name": "DJI Osmo 360 Adventure Combo",
       "title": "מצלמה Osmo 360 Adventure Combo DJI",
-      "price": 2349.0,
+      "price": 1991.0,
       "url": "https://www.bug.co.il/brand/dji/osmo/360/adventure/combo",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "99999-954-01",
       "barcodes": [],
-      "scraped_at": "2026-11-27 12:55"
+      "scraped_at": "2026-11-30 06:13"
     },
     {
       "store_id": "bug",
@@ -550,14 +550,14 @@
       "our_sku": "99999-952-79",
       "our_product_name": "DJI Osmo 360",
       "title": "מצלמה Osmo 360 Standard Combo DJI",
-      "price": 1749.0,
+      "price": 1482.0,
       "url": "https://www.bug.co.il/brand/dji/osmo/360/standard/combo",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "99999-952-79",
       "barcodes": [],
-      "scraped_at": "2026-11-27 15:00"
+      "scraped_at": "2026-11-30 07:14"
     },
     {
       "store_id": "bug",
@@ -565,14 +565,14 @@
       "our_sku": "99999-952-76",
       "our_product_name": "DJI Mavic 4 Pro (DJI RC 2)",
       "title": "רחפן Mavic 4 Pro DJI",
-      "price": 10990.0,
+      "price": 7881.0,
       "url": "https://www.bug.co.il/brand/dji/mavic/4/pro",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "99999-952-76",
       "barcodes": [],
-      "scraped_at": "2026-11-26 15:45"
+      "scraped_at": "2026-11-30 05:13"
     },
     {
       "store_id": "bug",
@@ -587,7 +587,7 @@
       "importer_text": "official",
       "sku": "99999-952-77",
       "barcodes": [],
-      "scraped_at": "2026-11-27 09:55"
+      "scraped_at": "2026-11-30 05:13"
     },
     {
       "store_id": "bug",
@@ -595,14 +595,14 @@
       "our_sku": "99999-951-91",
       "our_product_name": "מייצב Osmo Mobile 7",
       "title": "מייצב Osmo Mobile 7 DJI",
-      "price": 329.0,
+      "price": 279.0,
       "url": "https://www.bug.co.il/brand/dji/osmo/mobile/7",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "99999-951-91",
       "barcodes": [],
-      "scraped_at": "2026-11-27 21:00"
+      "scraped_at": "2026-11-30 10:15"
     },
     {
       "store_id": "bug",
@@ -610,14 +610,14 @@
       "our_sku": "99999-951-92",
       "our_product_name": "מייצב Osmo Mobile 7P",
       "title": "מייצב Osmo Mobile 7P DJI",
-      "price": 429.0,
+      "price": 364.0,
       "url": "https://www.bug.co.il/brand/dji/osmo/mobile/7p",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "99999-951-92",
       "barcodes": [],
-      "scraped_at": "2026-11-27 20:00"
+      "scraped_at": "2026-11-30 09:14"
     },
     {
       "store_id": "bug",
@@ -632,7 +632,7 @@
       "importer_text": "official",
       "sku": "99999-601-16",
       "barcodes": [],
-      "scraped_at": "2026-11-27 09:55"
+      "scraped_at": "2026-11-30 05:13"
     },
     {
       "store_id": "bug",
@@ -647,7 +647,7 @@
       "importer_text": "official",
       "sku": "99999-951-66",
       "barcodes": [],
-      "scraped_at": "2026-11-27 11:55"
+      "scraped_at": "2026-11-30 06:13"
     },
     {
       "store_id": "bug",
@@ -655,14 +655,14 @@
       "our_sku": "99999-951-67",
       "our_product_name": "רחפן DJI Flip",
       "title": "רחפן   Flip עם RC2 DJI",
-      "price": 2799.0,
+      "price": 2372.0,
       "url": "https://www.bug.co.il/brand/dji/flip/rc2",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "99999-951-67",
       "barcodes": [],
-      "scraped_at": "2026-11-27 11:55"
+      "scraped_at": "2026-11-30 06:13"
     },
     {
       "store_id": "bug",
@@ -677,7 +677,7 @@
       "importer_text": "official",
       "sku": "99999-601-11",
       "barcodes": [],
-      "scraped_at": "2026-11-27 18:00"
+      "scraped_at": "2026-11-30 08:14"
     },
     {
       "store_id": "bug",
@@ -692,7 +692,7 @@
       "importer_text": "official",
       "sku": "99999-601-12",
       "barcodes": [],
-      "scraped_at": "2026-11-27 15:00"
+      "scraped_at": "2026-11-30 07:14"
     },
     {
       "store_id": "bug",
@@ -707,7 +707,7 @@
       "importer_text": "official",
       "sku": "99999-600-68",
       "barcodes": [],
-      "scraped_at": "2026-11-27 13:55"
+      "scraped_at": "2026-11-30 07:14"
     },
     {
       "store_id": "bug",
@@ -715,14 +715,14 @@
       "our_sku": "99999-600-59",
       "our_product_name": "MINI 4 PRO COMBO PLUS",
       "title": "רחפן Mini 4 Pro Combo Plus DJI",
-      "price": 3999.0,
+      "price": 3379.0,
       "url": "https://www.bug.co.il/brand/dji/mini/4/pro/combo/plus",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "99999-600-59",
       "barcodes": [],
-      "scraped_at": "2026-11-27 11:00"
+      "scraped_at": "2026-11-30 06:13"
     },
     {
       "store_id": "bug",
@@ -730,14 +730,14 @@
       "our_sku": "99999-488-91",
       "our_product_name": "DJI Goggles Integra & DJI RC Motion 2",
       "title": "ערכת קומבו  Goggles Integra & RC Motion 2 DJI",
-      "price": 999.0,
+      "price": 847.0,
       "url": "https://www.bug.co.il/brand/dji/combo/kit/rc/motion2/goggles/se/integra",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "99999-488-91",
       "barcodes": [],
-      "scraped_at": "2026-11-27 17:00"
+      "scraped_at": "2026-11-30 08:14"
     },
     {
       "store_id": "bug",
@@ -745,14 +745,14 @@
       "our_sku": "90902-810-01",
       "our_product_name": "הגה וערכת דוושות THRUSTMASTER T98 FERRARI 296 GTB",
       "title": "תראסטמאסטר - Thrustmaster הגה מרוצים ודוושות T98P Ferrari 296 GTB",
-      "price": 549.0,
+      "price": 449.0,
       "url": "https://www.bug.co.il/brand/thrustmaster/t98p/ferrari/296/gtb",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "90902-810-01",
       "barcodes": [],
-      "scraped_at": "2026-11-27 19:00"
+      "scraped_at": "2026-11-30 09:14"
     },
     {
       "store_id": "bug",
@@ -767,7 +767,7 @@
       "importer_text": "official",
       "sku": "90903-011-46",
       "barcodes": [],
-      "scraped_at": "2026-11-24 04:28"
+      "scraped_at": "2026-11-30 10:15"
     },
     {
       "store_id": "bug",
@@ -857,7 +857,7 @@
       "importer_text": "official",
       "sku": "90904-911-30",
       "barcodes": [],
-      "scraped_at": "2026-11-27 20:00"
+      "scraped_at": "2026-11-30 09:14"
     },
     {
       "store_id": "bug",
@@ -872,7 +872,7 @@
       "importer_text": "official",
       "sku": "91000-002-27",
       "barcodes": [],
-      "scraped_at": "2026-11-24 04:28"
+      "scraped_at": "2026-11-30 07:14"
     },
     {
       "store_id": "bug",
@@ -910,14 +910,14 @@
       "our_sku": "90905-802-00",
       "our_product_name": "מקלדת חוטית דגם Command Series KB5 מבית Turtle Beach",
       "title": "טרטל ביצ' - Turtle Beach מקלדת גיימינג חוטית Command Series KB5",
-      "price": 629.0,
+      "price": 529.0,
       "url": "https://www.bug.co.il/brand/turtlebeach/command/series/kb5",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "90905-802-00",
       "barcodes": [],
-      "scraped_at": "2026-11-27 19:00"
+      "scraped_at": "2026-11-30 09:14"
     },
     {
       "store_id": "bug",
@@ -947,7 +947,7 @@
       "importer_text": "official",
       "sku": "99701-804-34",
       "barcodes": [],
-      "scraped_at": "2026-11-27 23:00"
+      "scraped_at": "2026-11-30 10:15"
     },
     {
       "store_id": "bug",
@@ -962,7 +962,7 @@
       "importer_text": "unverified",
       "sku": "99999-488-69",
       "barcodes": [],
-      "scraped_at": "2026-11-28 00:00"
+      "scraped_at": "2026-11-30 11:14"
     },
     {
       "store_id": "bug",
@@ -992,7 +992,7 @@
       "importer_text": "unverified",
       "sku": "99999-488-64",
       "barcodes": [],
-      "scraped_at": "2026-11-27 23:00"
+      "scraped_at": "2026-11-30 10:15"
     },
     {
       "store_id": "bug",
@@ -1075,14 +1075,14 @@
       "our_sku": "90902-805-42",
       "our_product_name": "הגה מירוצים ודוושות דגם T248R מבית THRUSTMASTER",
       "title": "תראסטמאסטר - Thrustmaster הגה מירוצים ודוושות T248R",
-      "price": 1199.0,
+      "price": 999.0,
       "url": "https://www.bug.co.il/brand/thrustmaster/t248r",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "90902-805-42",
       "barcodes": [],
-      "scraped_at": "2026-11-27 16:00"
+      "scraped_at": "2026-11-30 08:14"
     },
     {
       "store_id": "bug",
@@ -1090,14 +1090,14 @@
       "our_sku": "99999-488-66",
       "our_product_name": "מעמד כדורי ל – DJI ACTION",
       "title": "די ג'יי איי - DJI מעמד כדורי ACTION 3",
-      "price": 129.0,
+      "price": 109.0,
       "url": "https://www.bug.co.il/brand/dji/osmo/magnetic/ball/joint/adapter/mount",
       "in_stock": true,
       "importer_status": "unverified",
       "importer_text": "unverified",
       "sku": "99999-488-66",
       "barcodes": [],
-      "scraped_at": "2026-11-28 00:00"
+      "scraped_at": "2026-11-30 10:15"
     },
     {
       "store_id": "bug",
@@ -1105,14 +1105,14 @@
       "our_sku": "99999-958-74",
       "our_product_name": "מייצב לסמארטפון Osmo Mobile 8P Standard Combo",
       "title": "די ג'יי איי - DJI מייצב Osmo Mobile 8P - Standard Combo",
-      "price": 699.0,
+      "price": 589.0,
       "url": "https://www.bug.co.il/brand/dji/osmo/mobile/8p/standard/combo",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "99999-958-74",
       "barcodes": [],
-      "scraped_at": "2026-11-27 18:00"
+      "scraped_at": "2026-11-30 08:14"
     },
     {
       "store_id": "bug",
@@ -1120,14 +1120,14 @@
       "our_sku": "90904-001-26",
       "our_product_name": "אוזניות גיימינג חוטיות דגם HS35 v3 בצבע לבן מבית Corsair",
       "title": "קורסר - Corsair אוזניות חוטיות בצבע לבן HS35 V3",
-      "price": 199.0,
+      "price": 155.0,
       "url": "https://www.bug.co.il/brand/corsair/hs35/v3/wired/white",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "90904-001-26",
       "barcodes": [],
-      "scraped_at": "2026-11-27 23:00"
+      "scraped_at": "2026-11-30 10:15"
     },
     {
       "store_id": "bug",
@@ -1135,14 +1135,14 @@
       "our_sku": "90904-001-25",
       "our_product_name": "אוזניות גיימינג חוטיות דגם HS35 v3 בצבע שחור מבית Corsair",
       "title": "קורסר - Corsair אוזניות חוטיות בצבע שחור HS35 V3",
-      "price": 199.0,
+      "price": 155.0,
       "url": "https://www.bug.co.il/brand/corsair/hs35/v3/wired/black",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "90904-001-25",
       "barcodes": [],
-      "scraped_at": "2026-11-27 23:00"
+      "scraped_at": "2026-11-30 10:15"
     },
     {
       "store_id": "bug",
@@ -1157,7 +1157,7 @@
       "importer_text": "official",
       "sku": "90904-720-69",
       "barcodes": [],
-      "scraped_at": "2026-11-27 20:00"
+      "scraped_at": "2026-11-30 09:14"
     },
     {
       "store_id": "bug",
@@ -1165,14 +1165,14 @@
       "our_sku": "90904-720-70",
       "our_product_name": "אוזניות גיימינג דגם Void Wireless V2 בצבע לבן מבית Corsair",
       "title": "קורסר - Corsair אוזניות גיימינג אלחוטיות VOID WIRELESS v2",
-      "price": 499.0,
+      "price": 329.0,
       "url": "https://www.bug.co.il/brand/corsair/void/wireless/v2/white",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "90904-720-70",
       "barcodes": [],
-      "scraped_at": "2026-11-27 20:00"
+      "scraped_at": "2026-11-30 09:14"
     },
     {
       "store_id": "bug",
@@ -1195,14 +1195,14 @@
       "our_sku": "90902-815-38",
       "our_product_name": "ג'ויסטיק טיסה דגם T.Flight Hotas 5 Microsoft Flight Simulator Edition מבית Thrustmaster",
       "title": "תראסטמאסטר - Thrustmaster ג'ויסטיק טיסה T.Flight Hotas 5 Microsoft Flight Simulator Ed",
-      "price": 589.0,
+      "price": 449.0,
       "url": "https://www.bug.co.il/brand/thrustmaster/t/flight/hotas/5/microsoft/flight/simulator/ed",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "90902-815-38",
       "barcodes": [],
-      "scraped_at": "2026-11-27 19:00"
+      "scraped_at": "2026-11-30 09:14"
     },
     {
       "store_id": "bug",
@@ -1210,14 +1210,14 @@
       "our_sku": "90904-911-31",
       "our_product_name": "מקלדת אלחוטית מכנית לגיימינג CORSAIR K70 CORE TKL WIRELESS RGB",
       "title": "קורסר - Corsair מקלדת גיימינג מכנית אלחוטית K70 Core TKL RGB",
-      "price": 799.0,
+      "price": 599.0,
       "url": "https://www.bug.co.il/brand/corsair/keyboard/k70/core/tkl",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "90904-911-31",
       "barcodes": [],
-      "scraped_at": "2026-11-27 18:00"
+      "scraped_at": "2026-11-30 08:14"
     },
     {
       "store_id": "bug",
@@ -1270,14 +1270,14 @@
       "our_sku": "90902-815-40",
       "our_product_name": "ג'ויסטיק טיסה T.Flight Hotas Neo ל-PlayStation מבית Thrustmaster",
       "title": "תראסטמאסטר - Thrustmaster ג'ויסטיק טיסה T.Flight Hotas Neo ל-PlayStation ACE COMBAT 8",
-      "price": 799.0,
+      "price": 699.0,
       "url": "https://www.bug.co.il/brand/thrustmaster/ace/combat/8/playstation",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "90902-815-40",
       "barcodes": [],
-      "scraped_at": "2026-11-27 18:00"
+      "scraped_at": "2026-11-30 08:14"
     },
     {
       "store_id": "bug",
@@ -1307,7 +1307,7 @@
       "importer_text": "official",
       "sku": "99999-958-69",
       "barcodes": [],
-      "scraped_at": "2026-11-27 20:00"
+      "scraped_at": "2026-11-30 09:14"
     },
     {
       "store_id": "bug",
@@ -1472,7 +1472,7 @@
       "importer_text": "official",
       "sku": "90902-815-35",
       "barcodes": [],
-      "scraped_at": "2026-11-27 16:00"
+      "scraped_at": "2026-11-30 07:14"
     },
     {
       "store_id": "bug",
@@ -1480,14 +1480,14 @@
       "our_sku": "90902-815-42",
       "our_product_name": "ג'ויסטיק טיסה T.Flight Hotas Neo ל-Xbox מבית Thrustmaster",
       "title": "ג'ויסטיק טיסה T.Flight Hotas Neo ל-Xbox ACE COMBAT 8",
-      "price": 799.0,
+      "price": 699.0,
       "url": "https://www.bug.co.il/brand/thrustmaster/ace/combat/8/xbox",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "90902-815-42",
       "barcodes": [],
-      "scraped_at": "2026-11-27 17:00"
+      "scraped_at": "2026-11-30 08:14"
     },
     {
       "store_id": "bug",
@@ -1592,7 +1592,7 @@
       "importer_text": "official",
       "sku": "36208-498-53",
       "barcodes": [],
-      "scraped_at": "2026-11-27 17:00"
+      "scraped_at": "2026-11-30 08:14"
     },
     {
       "store_id": "bug",
@@ -1600,14 +1600,14 @@
       "our_sku": "36208-498-52",
       "our_product_name": "מסך מחשב 24 אינץ' דגם 24B2N2200 מבית Philips",
       "title": "מסך מחשב \"23.8 24B2N2200",
-      "price": 429.0,
+      "price": 419.0,
       "url": "https://www.bug.co.il/brand/philips/24b2n2200",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "36208-498-52",
       "barcodes": [],
-      "scraped_at": "2026-11-27 20:00"
+      "scraped_at": "2026-11-30 09:14"
     },
     {
       "store_id": "bug",
@@ -1615,14 +1615,14 @@
       "our_sku": "36208-273-27",
       "our_product_name": "מסך 4K‏ אולטרה \"HD 27E1N1800A/00 27 מבית PHILIPS",
       "title": "מסך מחשב \"27 27E1N1800A",
-      "price": 890.0,
+      "price": 849.0,
       "url": "https://www.bug.co.il/brand/philips/27e1n1800a",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "36208-273-27",
       "barcodes": [],
-      "scraped_at": "2026-11-27 17:00"
+      "scraped_at": "2026-11-30 08:14"
     },
     {
       "store_id": "bug",
@@ -1637,7 +1637,7 @@
       "importer_text": "official",
       "sku": "36206-346-34",
       "barcodes": [],
-      "scraped_at": "2026-11-23 14:12"
+      "scraped_at": "2026-11-30 08:14"
     },
     {
       "store_id": "bug",
@@ -1697,7 +1697,7 @@
       "importer_text": "official",
       "sku": "99918-286-03",
       "barcodes": [],
-      "scraped_at": "2026-11-27 17:00"
+      "scraped_at": "2026-11-30 08:14"
     },
     {
       "store_id": "bug",
@@ -1757,7 +1757,7 @@
       "importer_text": "official",
       "sku": "99914-014-17",
       "barcodes": [],
-      "scraped_at": "2026-11-27 22:00"
+      "scraped_at": "2026-11-30 10:15"
     },
     {
       "store_id": "bug",
@@ -1802,7 +1802,7 @@
       "importer_text": "official",
       "sku": "99700-901-25",
       "barcodes": [],
-      "scraped_at": "2026-11-27 22:00"
+      "scraped_at": "2026-11-30 10:15"
     },
     {
       "store_id": "bug",
@@ -2027,7 +2027,7 @@
       "importer_text": "official",
       "sku": "99218-001-03",
       "barcodes": [],
-      "scraped_at": "2026-11-28 00:00"
+      "scraped_at": "2026-11-30 11:14"
     },
     {
       "store_id": "bug",
@@ -2035,14 +2035,14 @@
       "our_sku": "99218-001-01",
       "our_product_name": "תיק איפור מחולק עם מראה ותאורת לד דגם MCB450 מבית MIRACASE בצבע שחור",
       "title": "תיק איפור MCB450 מיראקייס - Miracase",
-      "price": 99.0,
+      "price": 299.0,
       "url": "https://www.bug.co.il/brand/miracase/black/mcb450",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "99218-001-01",
       "barcodes": [],
-      "scraped_at": "2026-11-28 00:00"
+      "scraped_at": "2026-11-30 11:14"
     },
     {
       "store_id": "bug",
@@ -2057,7 +2057,7 @@
       "importer_text": "official",
       "sku": "90904-003-32",
       "barcodes": [],
-      "scraped_at": "2026-11-27 20:00"
+      "scraped_at": "2026-11-30 09:14"
     },
     {
       "store_id": "bug",
@@ -2065,14 +2065,14 @@
       "our_sku": "90904-003-36",
       "our_product_name": "מקלדת גיימינג מכנית אלחוטית דגם VANGUARD 96 Wireless מבית Corsair",
       "title": "מקלדת גיימינג מכנית אלחוטית Vanguard 96 MLX Plasma Wireless קורסר - Corsair",
-      "price": 899.0,
+      "price": 799.0,
       "url": "https://www.bug.co.il/brand/corsair/vanguard/96/mlx/plasma/wireless",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "90904-003-36",
       "barcodes": [],
-      "scraped_at": "2026-11-27 17:00"
+      "scraped_at": "2026-11-30 08:14"
     },
     {
       "store_id": "bug",
@@ -2125,14 +2125,14 @@
       "our_sku": "90904-003-35",
       "our_product_name": "מקלדת חוט (CORSAIR Keyboard K55 CORE TKL (RGB",
       "title": "מקלדת גיימינג חוטית K55 CORE TKL RGB קורסר - Corsair",
-      "price": 159.0,
+      "price": 179.0,
       "url": "https://www.bug.co.il/brand/corsair/k55/core/tkl",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "90904-003-35",
       "barcodes": [],
-      "scraped_at": "2026-11-27 22:00"
+      "scraped_at": "2026-11-30 10:15"
     },
     {
       "store_id": "bug",
@@ -2140,14 +2140,14 @@
       "our_sku": "90904-112-95",
       "our_product_name": "אוזניות גיימינג אלחוטיות CORSAIR HS80 MAX WIRELESS",
       "title": "אוזניות גיימינג אלחוטיות HS80 MAX WIRELESS - שחור קורסר - Corsair",
-      "price": 1099.0,
+      "price": 699.0,
       "url": "https://www.bug.co.il/brand/corsair/hs80/max/wireless/black",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "90904-112-95",
       "barcodes": [],
-      "scraped_at": "2026-11-27 18:00"
+      "scraped_at": "2026-11-30 08:14"
     },
     {
       "store_id": "bug",
@@ -2155,14 +2155,14 @@
       "our_sku": "90904-112-96",
       "our_product_name": "אוזניות גיימינג אלחוטיות CORSAIR HS80 MAX WIRELESS White",
       "title": "אוזניות גיימינג אלחוטיות HS80 MAX WIRELESS - לבן קורסר - Corsair",
-      "price": 1099.0,
+      "price": 699.0,
       "url": "https://www.bug.co.il/brand/corsair/hs80/max/wireless/",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "90904-112-96",
       "barcodes": [],
-      "scraped_at": "2026-11-27 18:00"
+      "scraped_at": "2026-11-30 08:14"
     },
     {
       "store_id": "bug",
@@ -2170,14 +2170,14 @@
       "our_sku": "90904-100-58",
       "our_product_name": "כיסא גיימינג בד CORSAIR T3 RUSH 2023 Fabric White/Grey",
       "title": "כיסא גיימינג R3 Rush קורסר - Corsair",
-      "price": 1199.0,
+      "price": 1249.0,
       "url": "https://www.bug.co.il/brand/corsair/color/white/grey/t3/rush/fabric",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "90904-100-58",
       "barcodes": [],
-      "scraped_at": "2026-11-27 15:00"
+      "scraped_at": "2026-11-30 07:14"
     },
     {
       "store_id": "bug",
@@ -2192,7 +2192,7 @@
       "importer_text": "official",
       "sku": "90904-111-01",
       "barcodes": [],
-      "scraped_at": "2026-11-27 20:00"
+      "scraped_at": "2026-11-30 09:14"
     },
     {
       "store_id": "bug",
@@ -2222,7 +2222,7 @@
       "importer_text": "official",
       "sku": "90904-003-34",
       "barcodes": [],
-      "scraped_at": "2026-11-27 23:00"
+      "scraped_at": "2026-11-30 10:15"
     },
     {
       "store_id": "bug",
@@ -2230,14 +2230,14 @@
       "our_sku": "90904-112-60",
       "our_product_name": "אוזניות גיימינג CORSAIR HS55 STEREO – שחור",
       "title": "אוזניות גיימינג חוטיות 3.5 מ'מ HS55 קורסר - Corsair",
-      "price": 399.0,
+      "price": 179.0,
       "url": "https://www.bug.co.il/brand/corsair/hs55/black",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "90904-112-60",
       "barcodes": [],
-      "scraped_at": "2026-11-27 22:00"
+      "scraped_at": "2026-11-30 10:15"
     },
     {
       "store_id": "bug",
@@ -2252,7 +2252,7 @@
       "importer_text": "official",
       "sku": "90904-112-61",
       "barcodes": [],
-      "scraped_at": "2026-11-27 22:00"
+      "scraped_at": "2026-11-30 10:15"
     },
     {
       "store_id": "bug",
@@ -2275,14 +2275,14 @@
       "our_sku": "90904-005-39",
       "our_product_name": "עכבר גיימינג אלחוטי Corsair DARK CORE RGB PRO Wireless",
       "title": "עכבר גיימינג אלחוטי Dark Core RGB Pro קורסר - Corsair",
-      "price": 349.0,
+      "price": 299.0,
       "url": "https://www.bug.co.il/brand/corsair/dark/core/rgb/pro/wireless",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "90904-005-39",
       "barcodes": [],
-      "scraped_at": "2026-11-27 21:00"
+      "scraped_at": "2026-11-30 09:14"
     },
     {
       "store_id": "bug",
@@ -2297,7 +2297,7 @@
       "importer_text": "official",
       "sku": "90902-815-15",
       "barcodes": [],
-      "scraped_at": "2026-11-27 13:55"
+      "scraped_at": "2026-11-30 07:14"
     },
     {
       "store_id": "bug",
@@ -2312,7 +2312,7 @@
       "importer_text": "official",
       "sku": "90902-815-29",
       "barcodes": [],
-      "scraped_at": "2026-11-27 19:00"
+      "scraped_at": "2026-11-30 09:14"
     },
     {
       "store_id": "bug",
@@ -2350,14 +2350,14 @@
       "our_sku": "90902-800-09",
       "our_product_name": "הגה TM T300 RS GT ED PS-4/5/PC",
       "title": "הגה מירוצים עם דוושות T300 RS GT Edition תראסטמאסטר - Thrustmaster",
-      "price": 2299.0,
+      "price": 1399.0,
       "url": "https://www.bug.co.il/brand/thrustmaster/t300rs/gtedition/wheel/set/",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "90902-800-09",
       "barcodes": [],
-      "scraped_at": "2026-11-27 15:00"
+      "scraped_at": "2026-11-30 07:14"
     },
     {
       "store_id": "bug",
@@ -2462,7 +2462,7 @@
       "importer_text": "official",
       "sku": "99999-600-67",
       "barcodes": [],
-      "scraped_at": "2026-11-27 15:00"
+      "scraped_at": "2026-11-30 07:14"
     },
     {
       "store_id": "bug",
@@ -2575,14 +2575,14 @@
       "our_sku": "90905-802-14",
       "our_product_name": "אוזניות גיימינג אלחוטיות דגם Stealth Pro II – PC / PlayStation מבית Turtle Beach",
       "title": "אוזניות גיימינג אלחוטיות Stealth Pro II PC - שחור טרטל ביצ' - Turtle Beach",
-      "price": 1329.0,
+      "price": 1199.0,
       "url": "https://www.bug.co.il/brand/turtlebeach/stealth/pro/ii/pc/black",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "90905-802-14",
       "barcodes": [],
-      "scraped_at": "2026-11-27 16:00"
+      "scraped_at": "2026-11-30 07:14"
     },
     {
       "store_id": "bug",
@@ -2590,14 +2590,14 @@
       "our_sku": "90905-802-15",
       "our_product_name": "אוזניות גיימינג אלחוטיות דגם Stealth Pro II – XBOX מבית Turtle Beach",
       "title": "אוזניות גיימינג אלחוטיות Stealth Pro II Xbox - שחור טרטל ביצ' - Turtle Beach",
-      "price": 1329.0,
+      "price": 1199.0,
       "url": "https://www.bug.co.il/brand/turtlebeach/stealth/pro/ii/xbox/black",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "90905-802-15",
       "barcodes": [],
-      "scraped_at": "2026-11-27 16:00"
+      "scraped_at": "2026-11-30 07:14"
     },
     {
       "store_id": "bug",
@@ -2627,7 +2627,7 @@
       "importer_text": "unverified",
       "sku": "90903-001-78",
       "barcodes": [],
-      "scraped_at": "2026-11-27 21:00"
+      "scraped_at": "2026-11-30 10:15"
     },
     {
       "store_id": "bug",
@@ -2665,14 +2665,14 @@
       "our_sku": "90903-003-55",
       "our_product_name": "מקלדת אלח RAZER BLACKWIDOW V4 LOW-P TKL HYPERSPEED YELLOW.S",
       "title": "מקלדת גיימינג מכאנית אלחוטית Blackwidow V4 Low-Profile TKL - סוויץ' צהוב",
-      "price": 759.0,
+      "price": 469.0,
       "url": "https://www.bug.co.il/brand/razer/blackwidow/v4/low/profile/tenkeyless/yellow/switch",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "90903-003-55",
       "barcodes": [],
-      "scraped_at": "2026-11-23 23:23"
+      "scraped_at": "2026-11-30 09:14"
     },
     {
       "store_id": "bug",
@@ -2680,14 +2680,14 @@
       "our_sku": "90903-001-57",
       "our_product_name": "אוזניות אלחוטיות Razer BlackShark V3 – שחור",
       "title": "אוזניות אלחוטיות Razer BlackShark V3 – שחור",
-      "price": 675.0,
+      "price": 429.0,
       "url": "https://www.bug.co.il/brand/razer/blackshark/v3/pc/black",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "90903-001-57",
       "barcodes": [],
-      "scraped_at": "2026-11-23 23:39"
+      "scraped_at": "2026-11-30 09:14"
     },
     {
       "store_id": "bug",
@@ -2695,14 +2695,14 @@
       "our_sku": "90903-001-58",
       "our_product_name": "אוזניות לבן RAZER BLACKSHARK V3",
       "title": "אוזניות גיימינג אלחוטיות Blackshark V3 PC - לבן",
-      "price": 649.0,
+      "price": 429.0,
       "url": "https://www.bug.co.il/brand/razer/blackshark/v3/pc/white",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "90903-001-58",
       "barcodes": [],
-      "scraped_at": "2026-11-23 23:39"
+      "scraped_at": "2026-11-30 09:14"
     },
     {
       "store_id": "bug",
@@ -2710,14 +2710,14 @@
       "our_sku": "90903-002-20",
       "our_product_name": "Razer BlackShark V3 for Xbox – אוזניות אלחוטיות שחור",
       "title": "אוזניות גיימינג אלחוטיות Blackshark V3 Xbox",
-      "price": 675.0,
+      "price": 429.0,
       "url": "https://www.bug.co.il/brand/razer/blackshark/v3/xbox",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "90903-002-20",
       "barcodes": [],
-      "scraped_at": "2026-11-23 23:39"
+      "scraped_at": "2026-11-30 09:14"
     },
     {
       "store_id": "bug",
@@ -2725,14 +2725,14 @@
       "our_sku": "90903-001-69",
       "our_product_name": "מקלדת גיימינג Razer BlackWidow V4 Low-Profile HyperSpeed מבית Razer",
       "title": "מקלדת גיימינג מכאנית אלחוטית Blackwidow V4 Low-Profile HyperSpeed - סוויץ' כתום",
-      "price": 749.0,
+      "price": 539.0,
       "url": "https://www.bug.co.il/brand/razer/blackwidow/v4/low/profile/orange/switch",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "90903-001-69",
       "barcodes": [],
-      "scraped_at": "2026-11-23 23:39"
+      "scraped_at": "2026-11-30 09:14"
     },
     {
       "store_id": "bug",
@@ -2740,14 +2740,14 @@
       "our_sku": "90903-001-26",
       "our_product_name": "אוזניות גיימינג RAZER Kraken V3 X – חיבור USB",
       "title": "אוזניות גיימינג חוטיות Kraken V3 X USB",
-      "price": 219.0,
+      "price": 249.0,
       "url": "https://www.bug.co.il/brand/razer/kraken/v3/x/black",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "90903-001-26",
       "barcodes": [],
-      "scraped_at": "2026-11-23 23:58"
+      "scraped_at": "2026-11-30 10:15"
     },
     {
       "store_id": "bug",
@@ -2777,7 +2777,7 @@
       "importer_text": "unverified",
       "sku": "90903-011-48",
       "barcodes": [],
-      "scraped_at": "2026-11-27 21:00"
+      "scraped_at": "2026-11-30 09:14"
     },
     {
       "store_id": "bug",
@@ -2792,7 +2792,7 @@
       "importer_text": "unverified",
       "sku": "90903-005-37",
       "barcodes": [],
-      "scraped_at": "2026-11-27 19:00"
+      "scraped_at": "2026-11-30 08:14"
     },
     {
       "store_id": "bug",
@@ -2807,7 +2807,7 @@
       "importer_text": "official",
       "sku": "90903-001-39",
       "barcodes": [],
-      "scraped_at": "2026-11-24 00:17"
+      "scraped_at": "2026-11-30 10:15"
     },
     {
       "store_id": "bug",
@@ -2815,14 +2815,14 @@
       "our_sku": "90903-005-38",
       "our_product_name": "עכבר RAZ BASILISK V3 X HYPERSPEED",
       "title": "עכבר גיימינג אלחוטי Basilisk V3 X HyperSpeed",
-      "price": 290.0,
+      "price": 179.0,
       "url": "https://www.bug.co.il/brand/razer/color/black/wireless/gaming/mouse/basilisk/v3/x/hyperspeed",
       "in_stock": true,
       "importer_status": "unverified",
       "importer_text": "unverified",
       "sku": "90903-005-38",
       "barcodes": [],
-      "scraped_at": "2026-11-27 23:00"
+      "scraped_at": "2026-11-30 10:15"
     },
     {
       "store_id": "bug",
@@ -2837,7 +2837,7 @@
       "importer_text": "unverified",
       "sku": "90903-005-36",
       "barcodes": [],
-      "scraped_at": "2026-11-27 19:00"
+      "scraped_at": "2026-11-30 08:14"
     },
     {
       "store_id": "bug",
@@ -2867,7 +2867,7 @@
       "importer_text": "official",
       "sku": "90903-001-28",
       "barcodes": [],
-      "scraped_at": "2026-11-24 00:17"
+      "scraped_at": "2026-11-30 10:15"
     },
     {
       "store_id": "bug",
@@ -2875,14 +2875,14 @@
       "our_sku": "90903-011-29",
       "our_product_name": "Razer Barracuda X אוזניות אלחוטיות",
       "title": "אוזניות גיימינג אלחוטיות Barracuda X 2022",
-      "price": 385.0,
+      "price": 249.0,
       "url": "https://www.bug.co.il/brand/razer/color/black/barracuda/x/2022/edit/gaming/headset",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "90903-011-29",
       "barcodes": [],
-      "scraped_at": "2026-11-24 00:34"
+      "scraped_at": "2026-11-30 10:15"
     },
     {
       "store_id": "bug",
@@ -2890,14 +2890,14 @@
       "our_sku": "90903-003-56",
       "our_product_name": "RAZER BLACKWIDOW V4 LOW-PROFILE TENKEYLESS HYPERSPEED – מקלדת מכנית אלחוטית",
       "title": "RAZER BLACKWIDOW V4 LOW-PROFILE TENKEYLESS HYPERSPEED – מקלדת מכנית אלחוטית",
-      "price": 759.0,
+      "price": 469.0,
       "url": "https://www.bug.co.il/brand/razer/blackwidow/v4/low/profile/tenkeyless/orange/switch",
       "in_stock": false,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "90903-003-56",
       "barcodes": [],
-      "scraped_at": "2026-11-24 00:52"
+      "scraped_at": "2026-11-30 09:14"
     },
     {
       "store_id": "bug",
@@ -2912,7 +2912,7 @@
       "importer_text": "official",
       "sku": "90903-001-70",
       "barcodes": [],
-      "scraped_at": "2026-11-24 00:52"
+      "scraped_at": "2026-11-30 10:15"
     },
     {
       "store_id": "bug",
@@ -2920,14 +2920,14 @@
       "our_sku": "90903-001-48",
       "our_product_name": "אוזניות אלחוטיות RAZER BARRACUDA X Chroma",
       "title": "אוזניות גיימינג אלחוטיות Barracuda X Chroma - שחור",
-      "price": 439.0,
+      "price": 449.0,
       "url": "https://www.bug.co.il/brand/razer/barracuda/xchroma/black",
       "in_stock": false,
       "importer_status": "unverified",
       "importer_text": "unverified",
       "sku": "90903-001-48",
       "barcodes": [],
-      "scraped_at": "2026-11-27 21:00"
+      "scraped_at": "2026-11-30 09:14"
     },
     {
       "store_id": "bug",
@@ -2957,7 +2957,7 @@
       "importer_text": "official",
       "sku": "90903-011-37",
       "barcodes": [],
-      "scraped_at": "2026-11-24 01:07"
+      "scraped_at": "2026-11-30 10:15"
     },
     {
       "store_id": "bug",
@@ -2972,7 +2972,7 @@
       "importer_text": "official",
       "sku": "90903-011-38",
       "barcodes": [],
-      "scraped_at": "2026-11-24 01:07"
+      "scraped_at": "2026-11-30 10:15"
     },
     {
       "store_id": "bug",
@@ -2987,7 +2987,7 @@
       "importer_text": "official",
       "sku": "90903-011-42",
       "barcodes": [],
-      "scraped_at": "2026-11-24 01:23"
+      "scraped_at": "2026-11-30 09:14"
     },
     {
       "store_id": "bug",
@@ -3002,7 +3002,7 @@
       "importer_text": "official",
       "sku": "90903-001-35",
       "barcodes": [],
-      "scraped_at": "2026-11-24 01:23"
+      "scraped_at": "2026-11-30 10:15"
     },
     {
       "store_id": "bug",
@@ -3017,7 +3017,7 @@
       "importer_text": "official",
       "sku": "90903-003-29",
       "barcodes": [],
-      "scraped_at": "2026-11-24 01:37"
+      "scraped_at": "2026-11-30 09:14"
     },
     {
       "store_id": "bug",
@@ -3047,7 +3047,7 @@
       "importer_text": "official",
       "sku": "90903-001-24",
       "barcodes": [],
-      "scraped_at": "2026-11-24 01:54"
+      "scraped_at": "2026-11-30 10:15"
     },
     {
       "store_id": "bug",
@@ -3102,12 +3102,12 @@
       "title": "מארז CARDSTOCK  (75 י\"ח )",
       "price": 69.0,
       "url": "https://www.bug.co.il/brand/cricut/value/cardstock/rainbow/sampler/75/units",
-      "in_stock": true,
+      "in_stock": false,
       "importer_status": "unverified",
       "importer_text": "unverified",
       "sku": "90909-131-58",
       "barcodes": [],
-      "scraped_at": "2026-11-28 00:00"
+      "scraped_at": "2026-11-30 11:14"
     },
     {
       "store_id": "bug",
@@ -3115,14 +3115,14 @@
       "our_sku": "90909-123-48",
       "our_product_name": "מארז גווני ויניל  PERMANENT הולוגרפי  -10 י'ח",
       "title": "מארז גווני ויניל  PERMANENT הולוגרפי  -10 י'ח",
-      "price": 109.0,
+      "price": 76.0,
       "url": "https://www.bug.co.il/brand/cricut/holographic/vinyl/mythical/sampler/10/units",
       "in_stock": true,
       "importer_status": "unverified",
       "importer_text": "unverified",
       "sku": "90909-123-48",
       "barcodes": [],
-      "scraped_at": "2026-11-28 00:00"
+      "scraped_at": "2026-11-30 11:14"
     },
     {
       "store_id": "bug",
@@ -3130,14 +3130,14 @@
       "our_sku": "90909-120-74",
       "our_product_name": "מארז גווני איירון און נצנצים   – 6 י'ח V/P",
       "title": "מארז גווני איירון און נצנצים   – 6 י'ח V/P",
-      "price": 99.0,
+      "price": 69.0,
       "url": "https://www.bug.co.il/brand/cricut/value/glitter/iron/on/party/sampler/6/units",
       "in_stock": true,
       "importer_status": "unverified",
       "importer_text": "unverified",
       "sku": "90909-120-74",
       "barcodes": [],
-      "scraped_at": "2026-11-28 00:00"
+      "scraped_at": "2026-11-30 11:14"
     },
     {
       "store_id": "bug",
@@ -3167,7 +3167,7 @@
       "importer_text": "official",
       "sku": "90909-068-35",
       "barcodes": [],
-      "scraped_at": "2026-11-27 23:00"
+      "scraped_at": "2026-11-30 10:15"
     },
     {
       "store_id": "bug",
@@ -3175,14 +3175,14 @@
       "our_sku": "90909-108-98",
       "our_product_name": "מארז גווני איירון און  – 20 י'ח V/P",
       "title": "מארז גווני איירון און  – 20 י'ח V/P",
-      "price": 179.0,
+      "price": 125.0,
       "url": "https://www.bug.co.il/brand/cricut/value/iron/on/rainbow/sampler/20/units",
       "in_stock": true,
       "importer_status": "unverified",
       "importer_text": "unverified",
       "sku": "90909-108-98",
       "barcodes": [],
-      "scraped_at": "2026-11-28 00:00"
+      "scraped_at": "2026-11-30 10:15"
     },
     {
       "store_id": "bug",
@@ -3190,14 +3190,14 @@
       "our_sku": "90909-108-87",
       "our_product_name": "מארז גווני ויניל – 50 י'ח V/P",
       "title": "מארז גווני ויניל – 50 י'ח V/P",
-      "price": 199.0,
+      "price": 139.0,
       "url": "https://www.bug.co.il/brand/cricut/value/vinyl/rainbow/sampler/50/units",
-      "in_stock": true,
+      "in_stock": false,
       "importer_status": "unverified",
       "importer_text": "unverified",
       "sku": "90909-108-87",
       "barcodes": [],
-      "scraped_at": "2026-11-27 23:00"
+      "scraped_at": "2026-11-30 10:15"
     },
     {
       "store_id": "bug",
@@ -3212,7 +3212,7 @@
       "importer_text": "official",
       "sku": "99999-600-49",
       "barcodes": [],
-      "scraped_at": "2026-11-27 11:00"
+      "scraped_at": "2026-11-30 06:13"
     },
     {
       "store_id": "bug",
@@ -3220,14 +3220,14 @@
       "our_sku": "90903-005-25",
       "our_product_name": "עכבר חוטי לבן RAZER DEATHADDER ESSENTIAL",
       "title": "רייזר - Razer עכבר גיימינג DeathAdder Essential לבן",
-      "price": 155.0,
+      "price": 69.0,
       "url": "https://www.bug.co.il/brand/razer/deathadder/essential/white",
-      "in_stock": true,
+      "in_stock": false,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "90903-005-25",
       "barcodes": [],
-      "scraped_at": "2026-11-25 11:27"
+      "scraped_at": "2026-11-30 11:14"
     },
     {
       "store_id": "bug",

@@ -1,7 +1,7 @@
 {
   "store_id": "sheet_ivory",
   "store_name": "אייבורי (Ivory)",
-  "last_ok_at": "2026-11-30T02:24:37.323615+00:00",
+  "last_ok_at": "2026-11-30T14:02:00.715227+00:00",
   "count": 11,
   "items": [
     {
@@ -17,7 +17,7 @@
       "importer_text": "unverified",
       "sku": "90903-007-16",
       "barcodes": [],
-      "scraped_at": "2026-11-23 08:53"
+      "scraped_at": "2026-11-30 12:15"
     },
     {
       "store_id": "ivory",
@@ -32,7 +32,7 @@
       "importer_text": "unverified",
       "sku": "90903-007-15",
       "barcodes": [],
-      "scraped_at": "2026-11-23 08:53"
+      "scraped_at": "2026-11-30 12:15"
     },
     {
       "store_id": "ivory",
@@ -62,7 +62,7 @@
       "importer_text": "unverified",
       "sku": "90902-805-35",
       "barcodes": [],
-      "scraped_at": "2026-11-23 12:09"
+      "scraped_at": "2026-11-30 12:15"
     },
     {
       "store_id": "ivory",
@@ -152,7 +152,7 @@
       "importer_text": "unverified",
       "sku": "90904-100-57",
       "barcodes": [],
-      "scraped_at": "2026-11-24 06:35"
+      "scraped_at": "2026-11-30 12:15"
     },
     {
       "store_id": "ivory",
@@ -167,7 +167,7 @@
       "importer_text": "unverified",
       "sku": "90904-100-56",
       "barcodes": [],
-      "scraped_at": "2026-11-24 06:35"
+      "scraped_at": "2026-11-30 12:15"
     }
   ]
 }

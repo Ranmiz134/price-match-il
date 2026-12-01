@@ -1,7 +1,7 @@
 {
   "store_id": "sheet_bug",
   "store_name": "באג (Bug)",
-  "last_ok_at": "2026-12-01T02:26:28.710441+00:00",
+  "last_ok_at": "2026-12-01T22:03:29.569821+00:00",
   "count": 218,
   "items": [
     {
@@ -430,14 +430,14 @@
       "our_sku": "99999-955-09",
       "our_product_name": "מייצב OSMO   MOBILE 8",
       "title": "מייצב Osmo Mobile 8 DJI",
-      "price": 499.0,
+      "price": 599.0,
       "url": "https://www.bug.co.il/brand/dji/osmo/mobile/8",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "99999-955-09",
       "barcodes": [],
-      "scraped_at": "2026-11-30 09:14"
+      "scraped_at": "2026-12-01 06:20"
     },
     {
       "store_id": "bug",
@@ -1630,14 +1630,14 @@
       "our_sku": "36206-346-34",
       "our_product_name": "מסך מחשב PHILIPS 346E2CUAE 34\" LED",
       "title": "מסך מחשב קעור \"34 346E2CUAE",
-      "price": 1099.0,
+      "price": 1190.0,
       "url": "https://www.bug.co.il/brand/philips/curved/monitor/32inch/346e2cuae",
-      "in_stock": true,
+      "in_stock": false,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "36206-346-34",
       "barcodes": [],
-      "scraped_at": "2026-11-30 08:14"
+      "scraped_at": "2026-12-01 06:20"
     },
     {
       "store_id": "bug",
@@ -3107,7 +3107,7 @@
       "importer_text": "unverified",
       "sku": "90909-131-58",
       "barcodes": [],
-      "scraped_at": "2026-11-30 11:14"
+      "scraped_at": "2026-12-01 06:20"
     },
     {
       "store_id": "bug",
@@ -3122,7 +3122,7 @@
       "importer_text": "unverified",
       "sku": "90909-123-48",
       "barcodes": [],
-      "scraped_at": "2026-11-30 11:14"
+      "scraped_at": "2026-12-01 06:20"
     },
     {
       "store_id": "bug",
@@ -3137,7 +3137,7 @@
       "importer_text": "unverified",
       "sku": "90909-120-74",
       "barcodes": [],
-      "scraped_at": "2026-11-30 11:14"
+      "scraped_at": "2026-12-01 06:20"
     },
     {
       "store_id": "bug",
@@ -3167,7 +3167,7 @@
       "importer_text": "official",
       "sku": "90909-068-35",
       "barcodes": [],
-      "scraped_at": "2026-11-30 10:15"
+      "scraped_at": "2026-12-01 06:20"
     },
     {
       "store_id": "bug",
@@ -3182,7 +3182,7 @@
       "importer_text": "unverified",
       "sku": "90909-108-98",
       "barcodes": [],
-      "scraped_at": "2026-11-30 10:15"
+      "scraped_at": "2026-12-01 06:20"
     },
     {
       "store_id": "bug",
@@ -3197,7 +3197,7 @@
       "importer_text": "unverified",
       "sku": "90909-108-87",
       "barcodes": [],
-      "scraped_at": "2026-11-30 10:15"
+      "scraped_at": "2026-12-01 06:20"
     },
     {
       "store_id": "bug",

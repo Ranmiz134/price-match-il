@@ -1,7 +1,7 @@
 {
   "store_id": "sheet_kravitz",
   "store_name": "Kravitz",
-  "last_ok_at": "2026-12-01T22:03:29.572111+00:00",
+  "last_ok_at": "2026-12-02T02:26:37.704357+00:00",
   "count": 177,
   "items": [
     {
@@ -612,12 +612,12 @@
       "title": "מכבש חום Cricut EasyPress SE כחול",
       "price": 749.25,
       "url": "https://www.kravitz.co.il/products/cricut-easypress-se?variant=67942886768936",
-      "in_stock": true,
+      "in_stock": false,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "90909-125-94",
       "barcodes": [],
-      "scraped_at": "2026-11-22T11:35:03.626554+02:00"
+      "scraped_at": "2026-12-02T03:27:00+02:00"
     },
     {
       "store_id": "kravitz",
@@ -647,7 +647,7 @@
       "importer_text": "official",
       "sku": "90909-112-90",
       "barcodes": [],
-      "scraped_at": "2026-11-22T11:35:04.379581+02:00"
+      "scraped_at": "2026-12-02T03:27:00+02:00"
     },
     {
       "store_id": "kravitz",
@@ -662,7 +662,7 @@
       "importer_text": "official",
       "sku": "90909-124-67",
       "barcodes": [],
-      "scraped_at": "2026-11-22T11:35:04.344638+02:00"
+      "scraped_at": "2026-12-02T03:27:00+02:00"
     },
     {
       "store_id": "kravitz",
@@ -677,7 +677,7 @@
       "importer_text": "official",
       "sku": "90909-121-85",
       "barcodes": [],
-      "scraped_at": "2026-11-22T11:35:04.823503+02:00"
+      "scraped_at": "2026-12-02T03:27:00+02:00"
     },
     {
       "store_id": "kravitz",
@@ -700,14 +700,14 @@
       "our_sku": "90909-103-14",
       "our_product_name": "Cricut Joy Xtra™-מכונת חיתוך חכמה ומתקדמת",
       "title": "מכונת חיתוך Cricut Joy Xtra",
-      "price": 909.3,
+      "price": 839.93,
       "url": "https://www.kravitz.co.il/products/%D7%9E%D7%9B%D7%95%D7%A0%D7%AA-%D7%97%D7%99%D7%AA%D7%95%D7%9A-cricut-joy-xtra",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "90909-103-14",
       "barcodes": [],
-      "scraped_at": "2026-11-22T11:35:05.036962+02:00"
+      "scraped_at": "2026-12-02T03:27:00+02:00"
     },
     {
       "store_id": "kravitz",
@@ -737,7 +737,7 @@
       "importer_text": "official",
       "sku": "90909-125-17",
       "barcodes": [],
-      "scraped_at": "2026-11-22T11:35:05.784012+02:00"
+      "scraped_at": "2026-12-02T03:27:00+02:00"
     },
     {
       "store_id": "kravitz",
@@ -767,7 +767,7 @@
       "importer_text": "official",
       "sku": "99360-550-00",
       "barcodes": [],
-      "scraped_at": "2026-11-22T11:35:06.062394+02:00"
+      "scraped_at": "2026-12-02T03:27:00+02:00"
     },
     {
       "store_id": "kravitz",
@@ -1390,14 +1390,14 @@
       "our_sku": "90905-801-34",
       "our_product_name": "Turtle Beach Stealth 600 XBOX – אוזניות גיימינג אלחוטיות Turtle Beach – סגול",
       "title": "אוזניות גיימינג אלחוטיות Turtle Beach Stealth 600 Gen 3 Xbox סגול",
-      "price": 269.0,
+      "price": 419.0,
       "url": "https://www.kravitz.co.il/products/%D7%90%D7%95%D7%96%D7%A0%D7%99%D7%95%D7%AA-%D7%92%D7%99%D7%99%D7%9E%D7%99%D7%A0%D7%92-%D7%90%D7%9C%D7%97%D7%95%D7%98%D7%99%D7%95%D7%AA-%D7%A1%D7%92%D7%95%D7%9C-tb-stealth-600-gen-3-xbox",
-      "in_stock": true,
+      "in_stock": false,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "90905-801-34",
       "barcodes": [],
-      "scraped_at": "2026-11-23 09:09"
+      "scraped_at": "2026-12-02T03:27:00+02:00"
     },
     {
       "store_id": "kravitz",

@@ -1,7 +1,7 @@
 {
   "store_id": "sheet_kravitz",
   "store_name": "Kravitz",
-  "last_ok_at": "2026-12-02T02:26:37.704357+00:00",
+  "last_ok_at": "2026-12-03T02:38:23.576619+00:00",
   "count": 177,
   "items": [
     {
@@ -692,7 +692,7 @@
       "importer_text": "official",
       "sku": "90909-118-71",
       "barcodes": [],
-      "scraped_at": "2026-11-22T11:35:04.961922+02:00"
+      "scraped_at": "2026-12-02T04:30:00+02:00"
     },
     {
       "store_id": "kravitz",

@@ -1,8 +1,8 @@
 {
   "store_id": "sheet_bug",
   "store_name": "באג (Bug)",
-  "last_ok_at": "2026-12-02T02:26:37.701620+00:00",
-  "count": 218,
+  "last_ok_at": "2026-12-03T02:38:23.574023+00:00",
+  "count": 222,
   "items": [
     {
       "store_id": "bug",
@@ -3273,6 +3273,66 @@
       "sku": "99360-061-02",
       "barcodes": [],
       "scraped_at": "2026-11-25 17:32"
+    },
+    {
+      "store_id": "bug",
+      "store_name": "באג (Bug)",
+      "our_sku": "90909-020-10",
+      "our_product_name": "באנדל Cricut Joy Xtra – כל מה שצריך ליצירה מושלמת",
+      "title": "באנדל Joy Xtra קריקט - Cricut",
+      "price": 1119.0,
+      "url": "https://www.bug.co.il/brand/cricut/joy/xtra/bandel",
+      "in_stock": true,
+      "importer_status": "official",
+      "importer_text": "official",
+      "sku": "90909-020-10",
+      "barcodes": [],
+      "scraped_at": "2026-12-02T10:29:00+02:00"
+    },
+    {
+      "store_id": "bug",
+      "store_name": "באג (Bug)",
+      "our_sku": "77001-001-92",
+      "our_product_name": "סאפ+משוט  BT-23MOP MONSTER 3.66M חדש",
+      "title": "סאפ+משוט BT-23MOP MONSTER 3.66M אקווה מרינה - Aqua Marina",
+      "price": 1899.0,
+      "url": "https://www.bug.co.il/brand/aquamarina/bt/23mop/monster/3/66m",
+      "in_stock": true,
+      "importer_status": "unverified",
+      "importer_text": "unverified",
+      "sku": "77001-001-92",
+      "barcodes": [],
+      "scraped_at": "2026-12-02T11:43:00+02:00"
+    },
+    {
+      "store_id": "bug",
+      "store_name": "באג (Bug)",
+      "our_sku": "77001-001-98",
+      "our_product_name": "סאפ AMgo 330PFS+מנוע סנפיר בצבע כחול מבית AQUA MARINA",
+      "title": "סאפ + מנוע סנפיר AMgo 330PFS אקווה מרינה - Aqua Marina",
+      "price": 2799.0,
+      "url": "https://www.bug.co.il/brand/aquamarina/amgo/330pfs",
+      "in_stock": true,
+      "importer_status": "official",
+      "importer_text": "official",
+      "sku": "77001-001-98",
+      "barcodes": [],
+      "scraped_at": "2026-12-02T11:43:00+02:00"
+    },
+    {
+      "store_id": "bug",
+      "store_name": "באג (Bug)",
+      "our_sku": "90902-801-78",
+      "our_product_name": "מושב גיימינג בד-אפור בהיר SCORPIUS PERFORMANCE",
+      "title": "מושב גיימינג PERFORMANCE - שחור\\אפור SCORPIUS",
+      "price": 1099.0,
+      "url": "https://www.bug.co.il/brand/scorpius/gray/performance",
+      "in_stock": true,
+      "importer_status": "official",
+      "importer_text": "official",
+      "sku": "90902-801-78",
+      "barcodes": [],
+      "scraped_at": "2026-12-02T11:43:00+02:00"
     }
   ]
 }

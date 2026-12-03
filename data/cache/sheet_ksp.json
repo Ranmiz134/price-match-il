@@ -1,7 +1,7 @@
 {
   "store_id": "sheet_ksp",
   "store_name": "KSP",
-  "last_ok_at": "2026-12-03T02:38:23.578611+00:00",
+  "last_ok_at": "2026-12-03T03:18:21.048902+00:00",
   "count": 25,
   "items": [
     {
@@ -377,7 +377,7 @@
       "importer_text": "official",
       "sku": "90903-003-31",
       "barcodes": [],
-      "scraped_at": "2026-11-26 07:39"
+      "scraped_at": "2026-12-03T04:43:00+02:00"
     }
   ]
 }

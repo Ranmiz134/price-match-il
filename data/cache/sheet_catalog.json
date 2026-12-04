@@ -1,8 +1,8 @@
 {
   "store_id": "sheet_catalog",
   "store_name": "DJI / בנדא (Sheets)",
-  "last_ok_at": "2026-12-03T03:18:20.716004+00:00",
-  "count": 1949,
+  "last_ok_at": "2026-12-04T02:26:14.918936+00:00",
+  "count": 1950,
   "items": [
     {
       "id": "sheet:99999-959-03",
@@ -35407,6 +35407,23 @@
       "source_id": "benda_store",
       "source_name": "בנדא סטור",
       "source_url": "https://www.bendastore.co.il/product/30212-001-16/",
+      "category": "",
+      "image_url": "",
+      "secondary_sources": []
+    },
+    {
+      "id": "sheet:99702-001-16",
+      "name": "כבל סיליקון MIR  2M Type-C to USB",
+      "brand": "MIRACASE",
+      "sku": "99702-001-16",
+      "barcodes": [],
+      "our_price": 31.0,
+      "regular_price": null,
+      "is_on_sale": false,
+      "in_stock": true,
+      "source_id": "benda_store",
+      "source_name": "בנדא סטור",
+      "source_url": "https://www.bendastore.co.il/product/99702-001-16/",
       "category": "",
       "image_url": "",
       "secondary_sources": []

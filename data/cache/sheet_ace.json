@@ -1,8 +1,8 @@
 {
   "store_id": "sheet_ace",
   "store_name": "ACE",
-  "last_ok_at": "2026-12-05T02:24:58.449088+00:00",
-  "count": 72,
+  "last_ok_at": "2026-12-05T12:47:03.661129+00:00",
+  "count": 75,
   "items": [
     {
       "store_id": "ace",
@@ -448,11 +448,11 @@
       "price": 399.0,
       "url": "https://www.ace.co.il/4493608",
       "in_stock": true,
-      "importer_status": "unverified",
-      "importer_text": "unverified",
+      "importer_status": "official",
+      "importer_text": "official",
       "sku": "99216-008-22",
       "barcodes": [],
-      "scraped_at": "2026-12-04T06:41:00+02:00"
+      "scraped_at": "2026-12-05T06:50:00+02:00"
     },
     {
       "store_id": "ace",
@@ -463,11 +463,11 @@
       "price": 199.0,
       "url": "https://www.ace.co.il/4468031",
       "in_stock": true,
-      "importer_status": "unverified",
-      "importer_text": "unverified",
+      "importer_status": "official",
+      "importer_text": "official",
       "sku": "99219-000-15",
       "barcodes": [],
-      "scraped_at": "2026-12-04T07:42:00+02:00"
+      "scraped_at": "2026-12-05T06:50:00+02:00"
     },
     {
       "store_id": "ace",
@@ -1083,6 +1083,51 @@
       "sku": "90903-002-18",
       "barcodes": [],
       "scraped_at": "2026-12-05T03:52:00+02:00"
+    },
+    {
+      "store_id": "ace",
+      "store_name": "ACE",
+      "our_sku": "77001-001-92",
+      "our_product_name": "סאפ+משוט  BT-23MOP MONSTER 3.66M חדש",
+      "title": "AQUA MARINA מבית MONSTER BT-23MOP סאפ+משוט דגם",
+      "price": 1899.0,
+      "url": "https://www.ace.co.il/4468640",
+      "in_stock": true,
+      "importer_status": "official",
+      "importer_text": "official",
+      "sku": "77001-001-92",
+      "barcodes": [],
+      "scraped_at": "2026-12-05T11:52:00+02:00"
+    },
+    {
+      "store_id": "ace",
+      "store_name": "ACE",
+      "our_sku": "77000-000-17",
+      "our_product_name": "סט משענות ראש ומחזיק כוס MSPA",
+      "title": "MSPA מארז כפול משענת ראש ומחזיק כוסות 2 ב-1 מבית",
+      "price": 299.0,
+      "url": "https://www.ace.co.il/4464775",
+      "in_stock": true,
+      "importer_status": "official",
+      "importer_text": "official",
+      "sku": "77000-000-17",
+      "barcodes": [],
+      "scraped_at": "2026-12-05T11:52:00+02:00"
+    },
+    {
+      "store_id": "ace",
+      "store_name": "ACE",
+      "our_sku": "77000-000-13",
+      "our_product_name": "כיסוי מתנפח לגקוזי מרובע 4 אנשים MSPA",
+      "title": "MSPA כיסוי מתנפח לאמבט מרובע 4 אנשים",
+      "price": 289.0,
+      "url": "https://www.ace.co.il/4401487",
+      "in_stock": true,
+      "importer_status": "official",
+      "importer_text": "official",
+      "sku": "77000-000-13",
+      "barcodes": [],
+      "scraped_at": "2026-12-05T11:52:00+02:00"
     }
   ]
 }

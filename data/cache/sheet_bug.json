@@ -1,8 +1,8 @@
 {
   "store_id": "sheet_bug",
   "store_name": "באג (Bug)",
-  "last_ok_at": "2026-12-05T02:24:58.449999+00:00",
-  "count": 273,
+  "last_ok_at": "2026-12-05T12:47:03.662137+00:00",
+  "count": 283,
   "items": [
     {
       "store_id": "bug",
@@ -437,7 +437,7 @@
       "importer_text": "official",
       "sku": "99999-955-09",
       "barcodes": [],
-      "scraped_at": "2026-12-04T06:41:00+02:00"
+      "scraped_at": "2026-12-05T05:49:00+02:00"
     },
     {
       "store_id": "bug",
@@ -1637,7 +1637,7 @@
       "importer_text": "official",
       "sku": "36206-346-34",
       "barcodes": [],
-      "scraped_at": "2026-12-04T05:41:00+02:00"
+      "scraped_at": "2026-12-05T04:49:00+02:00"
     },
     {
       "store_id": "bug",
@@ -3107,7 +3107,7 @@
       "importer_text": "unverified",
       "sku": "90909-123-48",
       "barcodes": [],
-      "scraped_at": "2026-12-04T09:42:00+02:00"
+      "scraped_at": "2026-12-05T08:50:00+02:00"
     },
     {
       "store_id": "bug",
@@ -3122,7 +3122,7 @@
       "importer_text": "unverified",
       "sku": "90909-120-74",
       "barcodes": [],
-      "scraped_at": "2026-12-04T09:42:00+02:00"
+      "scraped_at": "2026-12-05T08:50:00+02:00"
     },
     {
       "store_id": "bug",
@@ -3152,7 +3152,7 @@
       "importer_text": "official",
       "sku": "90909-068-35",
       "barcodes": [],
-      "scraped_at": "2026-12-04T07:42:00+02:00"
+      "scraped_at": "2026-12-05T06:50:00+02:00"
     },
     {
       "store_id": "bug",
@@ -3167,7 +3167,7 @@
       "importer_text": "unverified",
       "sku": "90909-108-98",
       "barcodes": [],
-      "scraped_at": "2026-12-04T07:42:00+02:00"
+      "scraped_at": "2026-12-05T06:50:00+02:00"
     },
     {
       "store_id": "bug",
@@ -3179,10 +3179,10 @@
       "url": "https://www.bug.co.il/brand/cricut/value/vinyl/rainbow/sampler/50/units",
       "in_stock": false,
       "importer_status": "unverified",
-      "importer_text": "https://www.bug.co.il/brand/cricut/value/vinyl/rainbow/sampler/50/units",
+      "importer_text": "unverified",
       "sku": "90909-108-87",
       "barcodes": [],
-      "scraped_at": "2026-12-04T07:42:00+02:00"
+      "scraped_at": "2026-12-05T06:50:00+02:00"
     },
     {
       "store_id": "bug",
@@ -3272,7 +3272,7 @@
       "importer_text": "official",
       "sku": "90909-020-10",
       "barcodes": [],
-      "scraped_at": "2026-12-04T05:41:00+02:00"
+      "scraped_at": "2026-12-05T04:49:00+02:00"
     },
     {
       "store_id": "bug",
@@ -3287,7 +3287,7 @@
       "importer_text": "unverified",
       "sku": "77001-001-92",
       "barcodes": [],
-      "scraped_at": "2026-12-04T05:41:00+02:00"
+      "scraped_at": "2026-12-05T04:49:00+02:00"
     },
     {
       "store_id": "bug",
@@ -3302,7 +3302,7 @@
       "importer_text": "official",
       "sku": "77001-001-98",
       "barcodes": [],
-      "scraped_at": "2026-12-04T05:41:00+02:00"
+      "scraped_at": "2026-12-05T04:49:00+02:00"
     },
     {
       "store_id": "bug",
@@ -3310,14 +3310,14 @@
       "our_sku": "99360-550-00",
       "our_product_name": "נתב   Archer BE550 BE9300 WI-FI7",
       "title": "נתב Archer BE550 BE9300 Tri-Band Wi-Fi 7 Router טי פי-לינק - TP-Link",
-      "price": 829.0,
+      "price": 969.0,
       "url": "https://www.bug.co.il/brand/tplink/archer/be550/be9300/",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "99360-550-00",
       "barcodes": [],
-      "scraped_at": "2026-12-04T05:41:00+02:00"
+      "scraped_at": "2026-12-05T04:49:00+02:00"
     },
     {
       "store_id": "bug",
@@ -3332,7 +3332,7 @@
       "importer_text": "official",
       "sku": "90909-103-14",
       "barcodes": [],
-      "scraped_at": "2026-12-04T05:41:00+02:00"
+      "scraped_at": "2026-12-05T04:49:00+02:00"
     },
     {
       "store_id": "bug",
@@ -3347,7 +3347,7 @@
       "importer_text": "official",
       "sku": "90909-124-67",
       "barcodes": [],
-      "scraped_at": "2026-12-04T06:41:00+02:00"
+      "scraped_at": "2026-12-05T05:49:00+02:00"
     },
     {
       "store_id": "bug",
@@ -3362,7 +3362,7 @@
       "importer_text": "official",
       "sku": "90909-118-71",
       "barcodes": [],
-      "scraped_at": "2026-12-04T06:41:00+02:00"
+      "scraped_at": "2026-12-05T05:49:00+02:00"
     },
     {
       "store_id": "bug",
@@ -3377,7 +3377,7 @@
       "importer_text": "official",
       "sku": "99216-008-22",
       "barcodes": [],
-      "scraped_at": "2026-12-04T06:41:00+02:00"
+      "scraped_at": "2026-12-05T06:50:00+02:00"
     },
     {
       "store_id": "bug",
@@ -3392,7 +3392,7 @@
       "importer_text": "official",
       "sku": "99216-008-23",
       "barcodes": [],
-      "scraped_at": "2026-12-04T06:41:00+02:00"
+      "scraped_at": "2026-12-05T06:50:00+02:00"
     },
     {
       "store_id": "bug",
@@ -3415,14 +3415,14 @@
       "our_sku": "99360-200-20",
       "our_product_name": "Archer TX20UH AX1800 USB מבית TP-LINK",
       "title": "כרטיס רשת Archer TX20UH AX1800 טי פי-לינק",
-      "price": 149.0,
+      "price": 158.0,
       "url": "https://www.bug.co.il/brand/tp/link/archer/tx20uh/ax1800/high/gain/wireless/usb/adapter",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "99360-200-20",
       "barcodes": [],
-      "scraped_at": "2026-12-04T07:42:00+02:00"
+      "scraped_at": "2026-12-05T06:50:00+02:00"
     },
     {
       "store_id": "bug",
@@ -3437,7 +3437,7 @@
       "importer_text": "unverified",
       "sku": "90909-123-63",
       "barcodes": [],
-      "scraped_at": "2026-12-04T07:42:00+02:00"
+      "scraped_at": "2026-12-05T08:50:00+02:00"
     },
     {
       "store_id": "bug",
@@ -3452,7 +3452,7 @@
       "importer_text": "unverified",
       "sku": "90909-121-30",
       "barcodes": [],
-      "scraped_at": "2026-12-04T07:42:00+02:00"
+      "scraped_at": "2026-12-05T08:50:00+02:00"
     },
     {
       "store_id": "bug",
@@ -3467,7 +3467,7 @@
       "importer_text": "official",
       "sku": "90909-042-25",
       "barcodes": [],
-      "scraped_at": "2026-12-04T07:42:00+02:00"
+      "scraped_at": "2026-12-05T08:50:00+02:00"
     },
     {
       "store_id": "bug",
@@ -3482,7 +3482,7 @@
       "importer_text": "unverified",
       "sku": "90909-126-52",
       "barcodes": [],
-      "scraped_at": "2026-12-04T09:42:00+02:00"
+      "scraped_at": "2026-12-05T08:50:00+02:00"
     },
     {
       "store_id": "bug",
@@ -3497,7 +3497,7 @@
       "importer_text": "official",
       "sku": "90909-103-98",
       "barcodes": [],
-      "scraped_at": "2026-12-04T09:42:00+02:00"
+      "scraped_at": "2026-12-05T08:50:00+02:00"
     },
     {
       "store_id": "bug",
@@ -3512,7 +3512,7 @@
       "importer_text": "official",
       "sku": "90909-077-93",
       "barcodes": [],
-      "scraped_at": "2026-12-04T09:42:00+02:00"
+      "scraped_at": "2026-12-05T09:52:00+02:00"
     },
     {
       "store_id": "bug",
@@ -3767,7 +3767,7 @@
       "importer_text": "official",
       "sku": "90902-801-78",
       "barcodes": [],
-      "scraped_at": "2026-12-04T11:43:00+02:00"
+      "scraped_at": "2026-12-05T05:49:00+02:00"
     },
     {
       "store_id": "bug",
@@ -3782,7 +3782,7 @@
       "importer_text": "official",
       "sku": "90909-069-78",
       "barcodes": [],
-      "scraped_at": "2026-12-04T13:45:00+02:00"
+      "scraped_at": "2026-12-05T06:50:00+02:00"
     },
     {
       "store_id": "bug",
@@ -3797,7 +3797,7 @@
       "importer_text": "unverified",
       "sku": "90909-123-59",
       "barcodes": [],
-      "scraped_at": "2026-12-04T13:45:00+02:00"
+      "scraped_at": "2026-12-05T08:50:00+02:00"
     },
     {
       "store_id": "bug",
@@ -4098,6 +4098,156 @@
       "sku": "90903-005-56",
       "barcodes": [],
       "scraped_at": "2026-12-05T03:53:00+02:00"
+    },
+    {
+      "store_id": "bug",
+      "store_name": "באג (Bug)",
+      "our_sku": "90909-112-90",
+      "our_product_name": "באנדל Cricut Maker™ 4 Sage + Essentials Bundle",
+      "title": "מכונת חיתוך חכמה Maker 4 + Essentials Bundle קריקט",
+      "price": 1959.0,
+      "url": "https://www.bug.co.il/brand/cricut/maker/4/essentials/bundle",
+      "in_stock": true,
+      "importer_status": "official",
+      "importer_text": "official",
+      "sku": "90909-112-90",
+      "barcodes": [],
+      "scraped_at": "2026-12-05T04:49:00+02:00"
+    },
+    {
+      "store_id": "bug",
+      "store_name": "באג (Bug)",
+      "our_sku": "90909-125-17",
+      "our_product_name": "מכונת חיתוך Cricut Joy Xtra Lavender",
+      "title": "מכונת חיתוך Joy Xtra Lavender קריקט",
+      "price": 1349.0,
+      "url": "https://www.bug.co.il/brand/cricut/joy/xtra/lavender",
+      "in_stock": true,
+      "importer_status": "official",
+      "importer_text": "official",
+      "sku": "90909-125-17",
+      "barcodes": [],
+      "scraped_at": "2026-12-05T04:49:00+02:00"
+    },
+    {
+      "store_id": "bug",
+      "store_name": "באג (Bug)",
+      "our_sku": "90909-121-85",
+      "our_product_name": "מכונת חיתוך joy 2",
+      "title": "מכונת חיתוך Joy 2 + Essential Bundle קריקט",
+      "price": 664.0,
+      "url": "https://www.bug.co.il/brand/cricut/joy/2/essential/bundle",
+      "in_stock": true,
+      "importer_status": "official",
+      "importer_text": "official",
+      "sku": "90909-121-85",
+      "barcodes": [],
+      "scraped_at": "2026-12-05T05:49:00+02:00"
+    },
+    {
+      "store_id": "bug",
+      "store_name": "באג (Bug)",
+      "our_sku": "90905-005-04",
+      "our_product_name": "מעמד לערכת טי TB VELOC ONE STAND",
+      "title": "מעמד Velocity One Stand Turtle Beach",
+      "price": 399.0,
+      "url": "https://www.bug.co.il/brand/turtle/beach/tbs/0720/05/velocity/one/stand",
+      "in_stock": true,
+      "importer_status": "unverified",
+      "importer_text": "unverified",
+      "sku": "90905-005-04",
+      "barcodes": [],
+      "scraped_at": "2026-12-05T07:52:00+02:00"
+    },
+    {
+      "store_id": "bug",
+      "store_name": "באג (Bug)",
+      "our_sku": "90904-777-61",
+      "our_product_name": "כבל 2 מטר אפור USB-C to USB-A 2m Cable",
+      "title": "כבל טעינה ונתונים SCUF Charging Cable USB-C 2M אפור",
+      "price": 79.0,
+      "url": "https://www.bug.co.il/brand/scuf/charging/cable/2m/gray",
+      "in_stock": true,
+      "importer_status": "unverified",
+      "importer_text": "unverified",
+      "sku": "90904-777-61",
+      "barcodes": [],
+      "scraped_at": "2026-12-05T07:52:00+02:00"
+    },
+    {
+      "store_id": "bug",
+      "store_name": "באג (Bug)",
+      "our_sku": "90904-777-31",
+      "our_product_name": "ערכת גריפים לבקרי SCUF PRO GRIP KIT For Xbox Series S/X – כחול",
+      "title": "ערכת טריגרים SCUF Pro Grip Kit for Xbox כחול",
+      "price": 125.0,
+      "url": "https://www.bug.co.il/brand/scuf/triggers/for/xbox/series/x/s/color/blue",
+      "in_stock": true,
+      "importer_status": "official",
+      "importer_text": "official",
+      "sku": "90904-777-31",
+      "barcodes": [],
+      "scraped_at": "2026-12-05T07:52:00+02:00"
+    },
+    {
+      "store_id": "bug",
+      "store_name": "באג (Bug)",
+      "our_sku": "90904-777-32",
+      "our_product_name": "ערכת גריפים לבקרי SCUF PRO GRIP KIT For Xbox Series S/X – אפור",
+      "title": "ערכת טריגרים SCUF Pro Grip Kit for Xbox אפור",
+      "price": 125.0,
+      "url": "https://www.bug.co.il/brand/scuf/triggers/for/xbox/series/x/s/color/gray",
+      "in_stock": true,
+      "importer_status": "unverified",
+      "importer_text": "unverified",
+      "sku": "90904-777-32",
+      "barcodes": [],
+      "scraped_at": "2026-12-05T07:52:00+02:00"
+    },
+    {
+      "store_id": "bug",
+      "store_name": "באג (Bug)",
+      "our_sku": "90904-777-11",
+      "our_product_name": "ערכת החלפה פלטה קדמית שחור SCUF INSTINCT FACEPLATE KIT",
+      "title": "ערכת החלפה SCUF FacePlate Kit INSTINCT שחור",
+      "price": 149.0,
+      "url": "https://www.bug.co.il/brand/scuf/faceplate/kit/instinct/color/black",
+      "in_stock": true,
+      "importer_status": "official",
+      "importer_text": "official",
+      "sku": "90904-777-11",
+      "barcodes": [],
+      "scraped_at": "2026-12-05T07:52:00+02:00"
+    },
+    {
+      "store_id": "bug",
+      "store_name": "באג (Bug)",
+      "our_sku": "90904-777-12",
+      "our_product_name": "ערכת החלפה פלטה קדמית כחול SCUF INSTINCT FACEPLATE KIT",
+      "title": "ערכת החלפה SCUF FacePlate Kit INSTINCT כחול",
+      "price": 149.0,
+      "url": "https://www.bug.co.il/brand/scuf/faceplate/kit/instinct/color/blue",
+      "in_stock": true,
+      "importer_status": "unverified",
+      "importer_text": "unverified",
+      "sku": "90904-777-12",
+      "barcodes": [],
+      "scraped_at": "2026-12-05T07:52:00+02:00"
+    },
+    {
+      "store_id": "bug",
+      "store_name": "באג (Bug)",
+      "our_sku": "90909-124-05",
+      "our_product_name": "מכונת חיתוך Explore 5",
+      "title": "מכונת חיתוך חכמה Explore 5 + Essential Bundle Cricut",
+      "price": 1259.0,
+      "url": "https://www.bug.co.il/brand/cricut/explore/5/essential/bundle",
+      "in_stock": true,
+      "importer_status": "official",
+      "importer_text": "official",
+      "sku": "90909-124-05",
+      "barcodes": [],
+      "scraped_at": "2026-12-05T10:52:00+02:00"
     }
   ]
 }

@@ -1,8 +1,8 @@
 {
   "store_id": "sheet_bug",
   "store_name": "באג (Bug)",
-  "last_ok_at": "2026-12-04T04:54:17.653924+00:00",
-  "count": 248,
+  "last_ok_at": "2026-12-05T02:24:58.449999+00:00",
+  "count": 273,
   "items": [
     {
       "store_id": "bug",
@@ -910,14 +910,14 @@
       "our_sku": "90905-802-00",
       "our_product_name": "מקלדת חוטית דגם Command Series KB5 מבית Turtle Beach",
       "title": "טרטל ביצ' - Turtle Beach מקלדת גיימינג חוטית Command Series KB5",
-      "price": 529.0,
+      "price": 629.0,
       "url": "https://www.bug.co.il/brand/turtlebeach/command/series/kb5",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "90905-802-00",
       "barcodes": [],
-      "scraped_at": "2026-11-30 09:14"
+      "scraped_at": "2026-12-04T20:46:00+02:00"
     },
     {
       "store_id": "bug",
@@ -2575,14 +2575,14 @@
       "our_sku": "90905-802-14",
       "our_product_name": "אוזניות גיימינג אלחוטיות דגם Stealth Pro II – PC / PlayStation מבית Turtle Beach",
       "title": "אוזניות גיימינג אלחוטיות Stealth Pro II PC - שחור טרטל ביצ' - Turtle Beach",
-      "price": 1199.0,
+      "price": 1329.0,
       "url": "https://www.bug.co.il/brand/turtlebeach/stealth/pro/ii/pc/black",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "90905-802-14",
       "barcodes": [],
-      "scraped_at": "2026-11-30 07:14"
+      "scraped_at": "2026-12-04T20:46:00+02:00"
     },
     {
       "store_id": "bug",
@@ -2590,14 +2590,14 @@
       "our_sku": "90905-802-15",
       "our_product_name": "אוזניות גיימינג אלחוטיות דגם Stealth Pro II – XBOX מבית Turtle Beach",
       "title": "אוזניות גיימינג אלחוטיות Stealth Pro II Xbox - שחור טרטל ביצ' - Turtle Beach",
-      "price": 1199.0,
+      "price": 1329.0,
       "url": "https://www.bug.co.il/brand/turtlebeach/stealth/pro/ii/xbox/black",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "90905-802-15",
       "barcodes": [],
-      "scraped_at": "2026-11-30 07:14"
+      "scraped_at": "2026-12-04T20:46:00+02:00"
     },
     {
       "store_id": "bug",
@@ -3097,32 +3097,17 @@
     {
       "store_id": "bug",
       "store_name": "באג (Bug)",
-      "our_sku": "90909-131-58",
-      "our_product_name": "מארז CARDSTOCK  (75 י\"ח )",
-      "title": "מארז CARDSTOCK  (75 י\"ח )",
-      "price": 69.0,
-      "url": "https://www.bug.co.il/brand/cricut/holographic/vinyl/mythical/sampler/10/units",
-      "in_stock": false,
-      "importer_status": "unverified",
-      "importer_text": "unverified",
-      "sku": "90909-131-58",
-      "barcodes": [],
-      "scraped_at": "2026-12-03T05:34:00+02:00"
-    },
-    {
-      "store_id": "bug",
-      "store_name": "באג (Bug)",
       "our_sku": "90909-123-48",
       "our_product_name": "מארז גווני ויניל  PERMANENT הולוגרפי  -10 י'ח",
       "title": "מארז גווני ויניל  PERMANENT הולוגרפי  -10 י'ח",
       "price": 76.0,
-      "url": "https://www.bug.co.il/brand/cricut/value/glitter/iron/on/party/sampler/6/units",
+      "url": "https://www.bug.co.il/brand/cricut/holographic/vinyl/mythical/sampler/10/units",
       "in_stock": true,
       "importer_status": "unverified",
       "importer_text": "unverified",
       "sku": "90909-123-48",
       "barcodes": [],
-      "scraped_at": "2026-12-03T05:34:00+02:00"
+      "scraped_at": "2026-12-04T09:42:00+02:00"
     },
     {
       "store_id": "bug",
@@ -3137,7 +3122,7 @@
       "importer_text": "unverified",
       "sku": "90909-120-74",
       "barcodes": [],
-      "scraped_at": "2026-12-01 06:20"
+      "scraped_at": "2026-12-04T09:42:00+02:00"
     },
     {
       "store_id": "bug",
@@ -3167,7 +3152,7 @@
       "importer_text": "official",
       "sku": "90909-068-35",
       "barcodes": [],
-      "scraped_at": "2026-12-03T05:34:00+02:00"
+      "scraped_at": "2026-12-04T07:42:00+02:00"
     },
     {
       "store_id": "bug",
@@ -3176,13 +3161,13 @@
       "our_product_name": "מארז גווני איירון און  – 20 י'ח V/P",
       "title": "מארז גווני איירון און  – 20 י'ח V/P",
       "price": 125.0,
-      "url": "https://www.bug.co.il/brand/cricut/value/vinyl/rainbow/sampler/50/units",
+      "url": "https://www.bug.co.il/brand/cricut/value/iron/on/rainbow/sampler/20/units",
       "in_stock": true,
       "importer_status": "unverified",
       "importer_text": "unverified",
       "sku": "90909-108-98",
       "barcodes": [],
-      "scraped_at": "2026-12-03T04:43:00+02:00"
+      "scraped_at": "2026-12-04T07:42:00+02:00"
     },
     {
       "store_id": "bug",
@@ -3194,10 +3179,10 @@
       "url": "https://www.bug.co.il/brand/cricut/value/vinyl/rainbow/sampler/50/units",
       "in_stock": false,
       "importer_status": "unverified",
-      "importer_text": "unverified",
+      "importer_text": "https://www.bug.co.il/brand/cricut/value/vinyl/rainbow/sampler/50/units",
       "sku": "90909-108-87",
       "barcodes": [],
-      "scraped_at": "2026-12-01 06:20"
+      "scraped_at": "2026-12-04T07:42:00+02:00"
     },
     {
       "store_id": "bug",
@@ -3437,7 +3422,7 @@
       "importer_text": "official",
       "sku": "99360-200-20",
       "barcodes": [],
-      "scraped_at": "2026-12-03T12:37:00+02:00"
+      "scraped_at": "2026-12-04T07:42:00+02:00"
     },
     {
       "store_id": "bug",
@@ -3452,7 +3437,7 @@
       "importer_text": "unverified",
       "sku": "90909-123-63",
       "barcodes": [],
-      "scraped_at": "2026-12-03T12:37:00+02:00"
+      "scraped_at": "2026-12-04T07:42:00+02:00"
     },
     {
       "store_id": "bug",
@@ -3467,7 +3452,7 @@
       "importer_text": "unverified",
       "sku": "90909-121-30",
       "barcodes": [],
-      "scraped_at": "2026-12-03T13:38:00+02:00"
+      "scraped_at": "2026-12-04T07:42:00+02:00"
     },
     {
       "store_id": "bug",
@@ -3482,7 +3467,7 @@
       "importer_text": "official",
       "sku": "90909-042-25",
       "barcodes": [],
-      "scraped_at": "2026-12-03T13:38:00+02:00"
+      "scraped_at": "2026-12-04T07:42:00+02:00"
     },
     {
       "store_id": "bug",
@@ -3497,7 +3482,7 @@
       "importer_text": "unverified",
       "sku": "90909-126-52",
       "barcodes": [],
-      "scraped_at": "2026-12-03T14:37:00+02:00"
+      "scraped_at": "2026-12-04T09:42:00+02:00"
     },
     {
       "store_id": "bug",
@@ -3512,7 +3497,7 @@
       "importer_text": "official",
       "sku": "90909-103-98",
       "barcodes": [],
-      "scraped_at": "2026-12-03T16:39:00+02:00"
+      "scraped_at": "2026-12-04T09:42:00+02:00"
     },
     {
       "store_id": "bug",
@@ -3527,7 +3512,7 @@
       "importer_text": "official",
       "sku": "90909-077-93",
       "barcodes": [],
-      "scraped_at": "2026-12-03T18:38:00+02:00"
+      "scraped_at": "2026-12-04T09:42:00+02:00"
     },
     {
       "store_id": "bug",
@@ -3723,6 +3708,396 @@
       "sku": "90903-003-52",
       "barcodes": [],
       "scraped_at": "2026-12-04T03:41:00+02:00"
+    },
+    {
+      "store_id": "bug",
+      "store_name": "באג (Bug)",
+      "our_sku": "99999-488-04",
+      "our_product_name": "Mini 3 Pro Fly More Kit Plus",
+      "title": "ערכת Mini 3 Pro Fly More Kit Plus DJI",
+      "price": 1149.0,
+      "url": "https://www.bug.co.il/brand/mavic/mini/3/fly/more/kit/plus",
+      "in_stock": true,
+      "importer_status": "official",
+      "importer_text": "official",
+      "sku": "99999-488-04",
+      "barcodes": [],
+      "scraped_at": "2026-12-04T08:42:00+02:00"
+    },
+    {
+      "store_id": "bug",
+      "store_name": "באג (Bug)",
+      "our_sku": "99999-488-33",
+      "our_product_name": "סוללה לרחפן Avata 1",
+      "title": "סוללה לרחפן Avata DJI",
+      "price": 599.0,
+      "url": "https://www.bug.co.il/brand/dji/battery/avata/99999/488/33",
+      "in_stock": true,
+      "importer_status": "unverified",
+      "importer_text": "unverified",
+      "sku": "99999-488-33",
+      "barcodes": [],
+      "scraped_at": "2026-12-04T08:42:00+02:00"
+    },
+    {
+      "store_id": "bug",
+      "store_name": "באג (Bug)",
+      "our_sku": "99999-020-91",
+      "our_product_name": "מצלמת ACTION 2 עם מסך קדמי",
+      "title": "מצלמת Action 2 עם מסך קדמי DJI",
+      "price": 2199.0,
+      "url": "https://www.bug.co.il/brand/dji/action/2/dual/screen",
+      "in_stock": true,
+      "importer_status": "official",
+      "importer_text": "official",
+      "sku": "99999-020-91",
+      "barcodes": [],
+      "scraped_at": "2026-12-04T08:42:00+02:00"
+    },
+    {
+      "store_id": "bug",
+      "store_name": "באג (Bug)",
+      "our_sku": "90902-801-78",
+      "our_product_name": "מושב גיימינג בד-אפור בהיר SCORPIUS PERFORMANCE",
+      "title": "מושב גיימינג PERFORMANCE - שחור/אפור",
+      "price": 1099.0,
+      "url": "https://www.bug.co.il/brand/scorpius/gray/performance",
+      "in_stock": true,
+      "importer_status": "official",
+      "importer_text": "official",
+      "sku": "90902-801-78",
+      "barcodes": [],
+      "scraped_at": "2026-12-04T11:43:00+02:00"
+    },
+    {
+      "store_id": "bug",
+      "store_name": "באג (Bug)",
+      "our_sku": "90909-069-78",
+      "our_product_name": "סכין 41 ENGRAVING ו-QuickSwap Tools",
+      "title": "סכין Engraving + Quickswap 41 Cricut",
+      "price": 146.0,
+      "url": "https://www.bug.co.il/brand/cricut/engraving/blade/quickswap/tools/41",
+      "in_stock": true,
+      "importer_status": "official",
+      "importer_text": "official",
+      "sku": "90909-069-78",
+      "barcodes": [],
+      "scraped_at": "2026-12-04T13:45:00+02:00"
+    },
+    {
+      "store_id": "bug",
+      "store_name": "באג (Bug)",
+      "our_sku": "90909-123-59",
+      "our_product_name": "מארז גווני איירון און (5 יח 3D)",
+      "title": "מארז חומר גיהוץ תלת-ממדי 3D Iron-On Bold Sampler (5 יחידות)",
+      "price": 159.0,
+      "url": "https://www.bug.co.il/brand/cricut/3d/iron/on/bold/sampler/5/units",
+      "in_stock": true,
+      "importer_status": "unverified",
+      "importer_text": "unverified",
+      "sku": "90909-123-59",
+      "barcodes": [],
+      "scraped_at": "2026-12-04T13:45:00+02:00"
+    },
+    {
+      "store_id": "bug",
+      "store_name": "באג (Bug)",
+      "our_sku": "38142-256-53",
+      "our_product_name": "כרטיס זיכרון SanDisk microSD Express 256GB",
+      "title": "כרטיס זיכרון microSD Express 256GB סאנדיסק",
+      "price": 349.0,
+      "url": "https://www.bug.co.il/brand/sandisk/microsd/express/256gb",
+      "in_stock": true,
+      "importer_status": "unverified",
+      "importer_text": "unverified",
+      "sku": "38142-256-53",
+      "barcodes": [],
+      "scraped_at": "2026-12-04T23:47:00+02:00"
+    },
+    {
+      "store_id": "bug",
+      "store_name": "באג (Bug)",
+      "our_sku": "38142-512-55",
+      "our_product_name": "כרטיס זיכרון דגם Extreme PRO microSDXC UHS-I 512GB מבית SanDisk",
+      "title": "כרטיס זיכרון SanDisk Extreme PRO microSDXC 512GB",
+      "price": 629.0,
+      "url": "https://www.bug.co.il/brand/sandisk/extreme/pro/microsd/512gb",
+      "in_stock": true,
+      "importer_status": "unverified",
+      "importer_text": "unverified",
+      "sku": "38142-512-55",
+      "barcodes": [],
+      "scraped_at": "2026-12-04T23:47:00+02:00"
+    },
+    {
+      "store_id": "bug",
+      "store_name": "באג (Bug)",
+      "our_sku": "38120-512-70",
+      "our_product_name": "זיכרון נייד SanDisk Ultra Curve 3.2 512GB",
+      "title": "כונן USB SanDisk Ultra Curve 512GB שחור",
+      "price": 319.0,
+      "url": "https://www.bug.co.il/brand/sandisk/ultra/curve/512gb/black",
+      "in_stock": true,
+      "importer_status": "unverified",
+      "importer_text": "unverified",
+      "sku": "38120-512-70",
+      "barcodes": [],
+      "scraped_at": "2026-12-04T23:47:00+02:00"
+    },
+    {
+      "store_id": "bug",
+      "store_name": "באג (Bug)",
+      "our_sku": "38120-064-56",
+      "our_product_name": "התקן זיכרון נייד SanDisk Ultra Dual Drive Luxe 64GB Type-C",
+      "title": "כונן USB SanDisk Ultra Dual Drive Luxe 64GB כסף",
+      "price": 79.0,
+      "url": "https://www.bug.co.il/brand/sandisk/dual/drive/luxe/64gb/silver",
+      "in_stock": true,
+      "importer_status": "unverified",
+      "importer_text": "unverified",
+      "sku": "38120-064-56",
+      "barcodes": [],
+      "scraped_at": "2026-12-04T23:47:00+02:00"
+    },
+    {
+      "store_id": "bug",
+      "store_name": "באג (Bug)",
+      "our_sku": "90904-777-20",
+      "our_product_name": "ערכת 4 ג'ויסטיקים לבקר SCUF THUMBSTICKS 4x For INSTINCT / PRO שחור",
+      "title": "SCUF Thumbsticks 4Pack for Instinct/Pro שחור",
+      "price": 79.0,
+      "url": "https://www.bug.co.il/brand/scuf/thumbstick/4pack/for/instinct/pro/color/black",
+      "in_stock": true,
+      "importer_status": "unverified",
+      "importer_text": "unverified",
+      "sku": "90904-777-20",
+      "barcodes": [],
+      "scraped_at": "2026-12-04T23:47:00+02:00"
+    },
+    {
+      "store_id": "bug",
+      "store_name": "באג (Bug)",
+      "our_sku": "90904-777-22",
+      "our_product_name": "ערכת 4 ג'ויסטיקים לבקר SCUF THUMBSTICKS 4x For INSTINCT / PRO אפור",
+      "title": "SCUF Thumbsticks 4Pack for Instinct/Pro אפור",
+      "price": 79.0,
+      "url": "https://www.bug.co.il/brand/scuf/thumbstick/4pack/for/instinct/pro/color/grey",
+      "in_stock": true,
+      "importer_status": "unverified",
+      "importer_text": "unverified",
+      "sku": "90904-777-22",
+      "barcodes": [],
+      "scraped_at": "2026-12-04T23:47:00+02:00"
+    },
+    {
+      "store_id": "bug",
+      "store_name": "באג (Bug)",
+      "our_sku": "90904-777-50",
+      "our_product_name": "ערכת פדלים לבקר SCUF Paddles Kit for Xbox Elite Series 2",
+      "title": "SCUF Paddle Kit Elite Series 2",
+      "price": 125.0,
+      "url": "https://www.bug.co.il/brand/scuf/paddle/kit/elite/series/2",
+      "in_stock": true,
+      "importer_status": "unverified",
+      "importer_text": "unverified",
+      "sku": "90904-777-50",
+      "barcodes": [],
+      "scraped_at": "2026-12-04T23:47:00+02:00"
+    },
+    {
+      "store_id": "bug",
+      "store_name": "באג (Bug)",
+      "our_sku": "90904-777-13",
+      "our_product_name": "ערכת החלפה אדום – SCUF Faceplate Kit INSTINCT",
+      "title": "SCUF Faceplate Kit Instinct אדום",
+      "price": 149.0,
+      "url": "https://www.bug.co.il/brand/scuf/faceplate/kit/instinct/color/red",
+      "in_stock": true,
+      "importer_status": "unverified",
+      "importer_text": "unverified",
+      "sku": "90904-777-13",
+      "barcodes": [],
+      "scraped_at": "2026-12-04T23:47:00+02:00"
+    },
+    {
+      "store_id": "bug",
+      "store_name": "באג (Bug)",
+      "our_sku": "90904-777-51",
+      "our_product_name": "כרית תמיכה ארגונומית – SCUF EXO Ergonomic Cushion",
+      "title": "SCUF EXO Ergonomic Cushion",
+      "price": 229.0,
+      "url": "https://www.bug.co.il/brand/scuf/exo/ergonomic/cushion/",
+      "in_stock": true,
+      "importer_status": "unverified",
+      "importer_text": "unverified",
+      "sku": "90904-777-51",
+      "barcodes": [],
+      "scraped_at": "2026-12-04T23:47:00+02:00"
+    },
+    {
+      "store_id": "bug",
+      "store_name": "באג (Bug)",
+      "our_sku": "90903-004-18",
+      "our_product_name": "משטח לעכבר RAZER GIGANTUS V2 XXL",
+      "title": "משטח לעכבר Gigantus V2 XXL רייזר - Razer",
+      "price": 119.0,
+      "url": "https://www.bug.co.il/brand/razer/gigantus/v2/xxl",
+      "in_stock": true,
+      "importer_status": "unverified",
+      "importer_text": "unverified",
+      "sku": "90903-004-18",
+      "barcodes": [],
+      "scraped_at": "2026-12-05T02:55:00+02:00"
+    },
+    {
+      "store_id": "bug",
+      "store_name": "באג (Bug)",
+      "our_sku": "90903-005-39",
+      "our_product_name": "עכבר חוטי RAZER COBRA",
+      "title": "עכבר גיימינג חוטי Cobra רייזר - Razer",
+      "price": 179.0,
+      "url": "https://www.bug.co.il/brand/razer/wired/gaming/mouse/cobra",
+      "in_stock": true,
+      "importer_status": "unverified",
+      "importer_text": "unverified",
+      "sku": "90903-005-39",
+      "barcodes": [],
+      "scraped_at": "2026-12-05T02:55:00+02:00"
+    },
+    {
+      "store_id": "bug",
+      "store_name": "באג (Bug)",
+      "our_sku": "90903-003-31",
+      "our_product_name": "מקלדת חוטית Ornata V3x מבית RAZER",
+      "title": "מקלדת גיימינג ORNATA V3 X רייזר - Razer",
+      "price": 189.0,
+      "url": "https://www.bug.co.il/brand/razer/black/ornata/v3/x",
+      "in_stock": true,
+      "importer_status": "unverified",
+      "importer_text": "unverified",
+      "sku": "90903-003-31",
+      "barcodes": [],
+      "scraped_at": "2026-12-05T02:55:00+02:00"
+    },
+    {
+      "store_id": "bug",
+      "store_name": "באג (Bug)",
+      "our_sku": "90903-001-75",
+      "our_product_name": "משטח עכבר – Razer Gigantus V2 Counter-Strike 2 Edition Large",
+      "title": "משטח לעכבר Gigantus V2 Large - Counter-Strike 2 Edition רייזר",
+      "price": 219.0,
+      "url": "https://www.bug.co.il/brand/razer/gigantus/v2/large/cs2/edition",
+      "in_stock": true,
+      "importer_status": "unverified",
+      "importer_text": "unverified",
+      "sku": "90903-001-75",
+      "barcodes": [],
+      "scraped_at": "2026-12-05T03:53:00+02:00"
+    },
+    {
+      "store_id": "bug",
+      "store_name": "באג (Bug)",
+      "our_sku": "90903-005-53",
+      "our_product_name": "RAZER COBRA HYPERSPEED – עכבר גיימינג אלחוטי",
+      "title": "עכבר גיימינג אלחוטי Cobra HyperSpeed רייזר",
+      "price": 479.0,
+      "url": "https://www.bug.co.il/brand/razer/cobra/hyperspeed",
+      "in_stock": true,
+      "importer_status": "unverified",
+      "importer_text": "unverified",
+      "sku": "90903-005-53",
+      "barcodes": [],
+      "scraped_at": "2026-12-05T03:53:00+02:00"
+    },
+    {
+      "store_id": "bug",
+      "store_name": "באג (Bug)",
+      "our_sku": "90903-001-95",
+      "our_product_name": "אוזניות RAZER Hammerhead V3 HyperSpeed",
+      "title": "אוזניות אלחוטיות Hammerhead V3 HyperSpeed רייזר",
+      "price": 479.0,
+      "url": "https://www.bug.co.il/brand/razer/hammerhead/v3/hyperspeed",
+      "in_stock": true,
+      "importer_status": "unverified",
+      "importer_text": "unverified",
+      "sku": "90903-001-95",
+      "barcodes": [],
+      "scraped_at": "2026-12-05T03:53:00+02:00"
+    },
+    {
+      "store_id": "bug",
+      "store_name": "באג (Bug)",
+      "our_sku": "90903-001-74",
+      "our_product_name": "עכבר אלחוטי – Razer Viper V3 Pro Counter Strike 2 Edition",
+      "title": "עכבר גיימינג Viper V3 Pro - Counter-Strike 2 Edition רייזר",
+      "price": 799.0,
+      "url": "https://www.bug.co.il/brand/razer/viper/v3/pro/cs2/edition",
+      "in_stock": true,
+      "importer_status": "unverified",
+      "importer_text": "unverified",
+      "sku": "90903-001-74",
+      "barcodes": [],
+      "scraped_at": "2026-12-05T03:53:00+02:00"
+    },
+    {
+      "store_id": "bug",
+      "store_name": "באג (Bug)",
+      "our_sku": "90903-004-34",
+      "our_product_name": "משטח זכוכית לעכבר RAZER ATLAS PRO WHITE",
+      "title": "משטח גיימינג Atlas Pro רייזר לבן",
+      "price": 479.0,
+      "url": "https://www.bug.co.il/brand/razer/atlas/pro/white",
+      "in_stock": true,
+      "importer_status": "unverified",
+      "importer_text": "unverified",
+      "sku": "90903-004-34",
+      "barcodes": [],
+      "scraped_at": "2026-12-05T03:53:00+02:00"
+    },
+    {
+      "store_id": "bug",
+      "store_name": "באג (Bug)",
+      "our_sku": "90903-005-59",
+      "our_product_name": "עכבר אלחוטי RAZER NAGA V3 PRO",
+      "title": "עכבר גיימינג אלחוטי Naga V3 Pro רייזר",
+      "price": 799.0,
+      "url": "https://www.bug.co.il/brand/razer/naga/v3/pro/wireless",
+      "in_stock": true,
+      "importer_status": "unverified",
+      "importer_text": "unverified",
+      "sku": "90903-005-59",
+      "barcodes": [],
+      "scraped_at": "2026-12-05T03:53:00+02:00"
+    },
+    {
+      "store_id": "bug",
+      "store_name": "באג (Bug)",
+      "our_sku": "90903-003-58",
+      "our_product_name": "מקלדת RAZER HUNTSMAN V3 PRO 8K",
+      "title": "מקלדת גיימינג Huntsman V3 Pro רייזר",
+      "price": 949.0,
+      "url": "https://www.bug.co.il/brand/razer/huntsman/v3/pro/gaming/keyboard",
+      "in_stock": true,
+      "importer_status": "unverified",
+      "importer_text": "unverified",
+      "sku": "90903-003-58",
+      "barcodes": [],
+      "scraped_at": "2026-12-05T03:53:00+02:00"
+    },
+    {
+      "store_id": "bug",
+      "store_name": "באג (Bug)",
+      "our_sku": "90903-005-56",
+      "our_product_name": "RAZER Viper V4 PRO עכבר אלחוטי לבן",
+      "title": "עכבר גיימינג אלחוטי Viper V4 Pro רייזר לבן",
+      "price": 669.0,
+      "url": "https://www.bug.co.il/brand/razer/viper/v4/pro/white",
+      "in_stock": true,
+      "importer_status": "unverified",
+      "importer_text": "unverified",
+      "sku": "90903-005-56",
+      "barcodes": [],
+      "scraped_at": "2026-12-05T03:53:00+02:00"
     }
   ]
 }

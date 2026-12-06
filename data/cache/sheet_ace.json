@@ -1,8 +1,8 @@
 {
   "store_id": "sheet_ace",
   "store_name": "ACE",
-  "last_ok_at": "2026-12-05T12:47:03.661129+00:00",
-  "count": 75,
+  "last_ok_at": "2026-12-06T02:28:56.542786+00:00",
+  "count": 78,
   "items": [
     {
       "store_id": "ace",
@@ -1128,6 +1128,51 @@
       "sku": "77000-000-13",
       "barcodes": [],
       "scraped_at": "2026-12-05T11:52:00+02:00"
+    },
+    {
+      "store_id": "ace",
+      "store_name": "ACE",
+      "our_sku": "77000-000-30",
+      "our_product_name": "דלי לקרח עם כיסוי מתנפח MSPA",
+      "title": "MSPA דלי לקרח עם כיסוי מתנפח",
+      "price": 149.0,
+      "url": "https://www.ace.co.il/4401499",
+      "in_stock": true,
+      "importer_status": "official",
+      "importer_text": "official",
+      "sku": "77000-000-30",
+      "barcodes": [],
+      "scraped_at": "2026-12-05T19:53:00+02:00"
+    },
+    {
+      "store_id": "ace",
+      "store_name": "ACE",
+      "our_sku": "77000-000-20",
+      "our_product_name": "מחזיק מתנפח לכוסות וקרח MSPA",
+      "title": "MSPA מחזיק מתנפח לכוסות וקרח",
+      "price": 129.0,
+      "url": "https://www.ace.co.il/4401494",
+      "in_stock": true,
+      "importer_status": "official",
+      "importer_text": "official",
+      "sku": "77000-000-20",
+      "barcodes": [],
+      "scraped_at": "2026-12-05T19:53:00+02:00"
+    },
+    {
+      "store_id": "ace",
+      "store_name": "ACE",
+      "our_sku": "77000-001-66",
+      "our_product_name": "תיק נשיאה נגד מים 10 ליטר בצבע אדום מבית AQUA MARINA",
+      "title": "Aqua Marina תיק נשיאה נגד מים נפח 10 ליטר בצבע אדום מבית",
+      "price": 79.0,
+      "url": "https://www.ace.co.il/4423639",
+      "in_stock": true,
+      "importer_status": "official",
+      "importer_text": "official",
+      "sku": "77000-001-66",
+      "barcodes": [],
+      "scraped_at": "2026-12-05T19:53:00+02:00"
     }
   ]
 }

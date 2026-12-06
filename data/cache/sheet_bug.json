@@ -1,8 +1,8 @@
 {
   "store_id": "sheet_bug",
   "store_name": "באג (Bug)",
-  "last_ok_at": "2026-12-06T02:28:56.543947+00:00",
-  "count": 293,
+  "last_ok_at": "2026-12-06T12:44:18.916455+00:00",
+  "count": 294,
   "items": [
     {
       "store_id": "bug",
@@ -437,7 +437,7 @@
       "importer_text": "official",
       "sku": "99999-955-09",
       "barcodes": [],
-      "scraped_at": "2026-12-05T05:49:00+02:00"
+      "scraped_at": "2026-12-06T04:56:00+02:00"
     },
     {
       "store_id": "bug",
@@ -1637,7 +1637,7 @@
       "importer_text": "official",
       "sku": "36206-346-34",
       "barcodes": [],
-      "scraped_at": "2026-12-05T04:49:00+02:00"
+      "scraped_at": "2026-12-06T04:56:00+02:00"
     },
     {
       "store_id": "bug",
@@ -3287,7 +3287,7 @@
       "importer_text": "unverified",
       "sku": "77001-001-92",
       "barcodes": [],
-      "scraped_at": "2026-12-05T04:49:00+02:00"
+      "scraped_at": "2026-12-06T04:56:00+02:00"
     },
     {
       "store_id": "bug",
@@ -3302,7 +3302,7 @@
       "importer_text": "official",
       "sku": "77001-001-98",
       "barcodes": [],
-      "scraped_at": "2026-12-05T04:49:00+02:00"
+      "scraped_at": "2026-12-06T04:56:00+02:00"
     },
     {
       "store_id": "bug",
@@ -3317,7 +3317,7 @@
       "importer_text": "official",
       "sku": "99360-550-00",
       "barcodes": [],
-      "scraped_at": "2026-12-05T04:49:00+02:00"
+      "scraped_at": "2026-12-06T04:56:00+02:00"
     },
     {
       "store_id": "bug",
@@ -3377,7 +3377,7 @@
       "importer_text": "official",
       "sku": "99216-008-22",
       "barcodes": [],
-      "scraped_at": "2026-12-05T06:50:00+02:00"
+      "scraped_at": "2026-12-06T05:56:00+02:00"
     },
     {
       "store_id": "bug",
@@ -3392,7 +3392,7 @@
       "importer_text": "official",
       "sku": "99216-008-23",
       "barcodes": [],
-      "scraped_at": "2026-12-05T06:50:00+02:00"
+      "scraped_at": "2026-12-06T05:56:00+02:00"
     },
     {
       "store_id": "bug",
@@ -3422,7 +3422,7 @@
       "importer_text": "official",
       "sku": "99360-200-20",
       "barcodes": [],
-      "scraped_at": "2026-12-05T06:50:00+02:00"
+      "scraped_at": "2026-12-06T05:56:00+02:00"
     },
     {
       "store_id": "bug",
@@ -3767,7 +3767,7 @@
       "importer_text": "official",
       "sku": "90902-801-78",
       "barcodes": [],
-      "scraped_at": "2026-12-05T05:49:00+02:00"
+      "scraped_at": "2026-12-06T04:56:00+02:00"
     },
     {
       "store_id": "bug",
@@ -4240,14 +4240,14 @@
       "our_sku": "90909-124-05",
       "our_product_name": "מכונת חיתוך Explore 5",
       "title": "מכונת חיתוך חכמה Explore 5 + Essential Bundle Cricut",
-      "price": 1259.0,
+      "price": 1799.0,
       "url": "https://www.bug.co.il/brand/cricut/explore/5/essential/bundle",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "90909-124-05",
       "barcodes": [],
-      "scraped_at": "2026-12-05T10:52:00+02:00"
+      "scraped_at": "2026-12-06T04:56:00+02:00"
     },
     {
       "store_id": "bug",
@@ -4398,6 +4398,21 @@
       "sku": "99700-900-60",
       "barcodes": [],
       "scraped_at": "2026-12-05T23:55:00+02:00"
+    },
+    {
+      "store_id": "bug",
+      "store_name": "באג (Bug)",
+      "our_sku": "99360-022-00",
+      "our_product_name": "Archer T2U Plus AC600 USB מבית TP-LINK",
+      "title": "כרטיס רשת ARCHER T2U Plus High Gain 600MBPS USB מבית Tp-Link",
+      "price": 55.0,
+      "url": "https://www.bug.co.il/brand/tp/link/archer/t2u/600mbps/usb",
+      "in_stock": true,
+      "importer_status": "official",
+      "importer_text": "official",
+      "sku": "99360-022-00",
+      "barcodes": [],
+      "scraped_at": "2026-12-06T13:58:00+02:00"
     }
   ]
 }

@@ -1,8 +1,8 @@
 {
   "store_id": "sheet_ace",
   "store_name": "ACE",
-  "last_ok_at": "2026-12-06T02:28:56.542786+00:00",
-  "count": 78,
+  "last_ok_at": "2026-12-06T12:44:18.915264+00:00",
+  "count": 81,
   "items": [
     {
       "store_id": "ace",
@@ -452,7 +452,7 @@
       "importer_text": "official",
       "sku": "99216-008-22",
       "barcodes": [],
-      "scraped_at": "2026-12-05T06:50:00+02:00"
+      "scraped_at": "2026-12-06T05:56:00+02:00"
     },
     {
       "store_id": "ace",
@@ -467,7 +467,7 @@
       "importer_text": "official",
       "sku": "99219-000-15",
       "barcodes": [],
-      "scraped_at": "2026-12-05T06:50:00+02:00"
+      "scraped_at": "2026-12-06T05:56:00+02:00"
     },
     {
       "store_id": "ace",
@@ -1097,7 +1097,7 @@
       "importer_text": "official",
       "sku": "77001-001-92",
       "barcodes": [],
-      "scraped_at": "2026-12-05T11:52:00+02:00"
+      "scraped_at": "2026-12-06T04:56:00+02:00"
     },
     {
       "store_id": "ace",
@@ -1173,6 +1173,51 @@
       "sku": "77000-001-66",
       "barcodes": [],
       "scraped_at": "2026-12-05T19:53:00+02:00"
+    },
+    {
+      "store_id": "ace",
+      "store_name": "ACE",
+      "our_sku": "99218-001-34",
+      "our_product_name": "מתקן מתנפח לגינה עולם המגלשות דגם MJ70 מבית MIRAJUMP",
+      "title": "MIRAJUMP מבית MJ70 מתקן מתנפח לגינה עולם המגלשות דגם",
+      "price": 2499.0,
+      "url": "https://www.ace.co.il/4498872",
+      "in_stock": true,
+      "importer_status": "official",
+      "importer_text": "official",
+      "sku": "99218-001-34",
+      "barcodes": [],
+      "scraped_at": "2026-12-06T07:57:00+02:00"
+    },
+    {
+      "store_id": "ace",
+      "store_name": "ACE",
+      "our_sku": "99218-000-12",
+      "our_product_name": "מתנפח לגינה-עולם הדינוזאוריםMJ05",
+      "title": "MiraJump מבית MJ05 מתנפח לילדים דגם עולם הדינוזאורים",
+      "price": 3799.0,
+      "url": "https://www.ace.co.il/4422717",
+      "in_stock": true,
+      "importer_status": "official",
+      "importer_text": "official",
+      "sku": "99218-000-12",
+      "barcodes": [],
+      "scraped_at": "2026-12-06T07:57:00+02:00"
+    },
+    {
+      "store_id": "ace",
+      "store_name": "ACE",
+      "our_sku": "77001-001-99",
+      "our_product_name": "סאפ AMgo 366PFS+מנוע סנפיר בצבע כחול מבית AQUA MARINA",
+      "title": "AQUA MARINA מבית+AMgo 366PFS סאפ מנוע סנפיר בצבע כחול",
+      "price": 2999.0,
+      "url": "https://www.ace.co.il/4491192",
+      "in_stock": true,
+      "importer_status": "official",
+      "importer_text": "official",
+      "sku": "77001-001-99",
+      "barcodes": [],
+      "scraped_at": "2026-12-06T07:57:00+02:00"
     }
   ]
 }

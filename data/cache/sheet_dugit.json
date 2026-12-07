@@ -1,7 +1,7 @@
 {
   "store_id": "sheet_dugit",
   "store_name": "Dugit",
-  "last_ok_at": "2026-12-07T02:28:34.317553+00:00",
+  "last_ok_at": "2026-12-07T06:49:22.916805+00:00",
   "count": 46,
   "items": [
     {
@@ -407,7 +407,7 @@
       "importer_text": "official",
       "sku": "77001-003-03",
       "barcodes": [],
-      "scraped_at": "2026-12-06T05:56:00+02:00"
+      "scraped_at": "2026-12-07T06:06:00+02:00"
     },
     {
       "store_id": "dugit",

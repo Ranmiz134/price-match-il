@@ -1,8 +1,8 @@
 {
   "store_id": "sheet_catalog",
   "store_name": "DJI / בנדא (Sheets)",
-  "last_ok_at": "2026-12-06T12:44:18.663055+00:00",
-  "count": 1951,
+  "last_ok_at": "2026-12-07T02:28:33.929433+00:00",
+  "count": 1953,
   "items": [
     {
       "id": "sheet:99999-959-03",
@@ -21274,9 +21274,9 @@
       "barcodes": [
         "4895252500141"
       ],
-      "our_price": 840.0,
+      "our_price": 1120.0,
       "regular_price": null,
-      "is_on_sale": true,
+      "is_on_sale": false,
       "in_stock": true,
       "source_id": "benda_store",
       "source_name": "בנדא סטור",
@@ -21312,9 +21312,9 @@
       "barcodes": [
         "4895252500134"
       ],
-      "our_price": 154.0,
+      "our_price": 205.0,
       "regular_price": null,
-      "is_on_sale": true,
+      "is_on_sale": false,
       "in_stock": true,
       "source_id": "benda_store",
       "source_name": "בנדא סטור",
@@ -21331,9 +21331,9 @@
       "barcodes": [
         "6935364099862"
       ],
-      "our_price": 53.0,
+      "our_price": 70.0,
       "regular_price": null,
-      "is_on_sale": true,
+      "is_on_sale": false,
       "in_stock": true,
       "source_id": "benda_store",
       "source_name": "בנדא סטור",
@@ -35441,6 +35441,40 @@
       "source_id": "benda_store",
       "source_name": "בנדא סטור",
       "source_url": "https://www.razer.benda.co.il/product/huntsman-v3-pro-basilisk-v4-hyperspeed/",
+      "category": "",
+      "image_url": "",
+      "secondary_sources": []
+    },
+    {
+      "id": "sheet:90902-808-04",
+      "name": "שולחן SCORPIUS DESKPRO-HJ 120",
+      "brand": "Benda",
+      "sku": "90902-808-04",
+      "barcodes": [],
+      "our_price": 699.0,
+      "regular_price": null,
+      "is_on_sale": false,
+      "in_stock": true,
+      "source_id": "benda_store",
+      "source_name": "בנדא סטור",
+      "source_url": "https://www.bendastore.co.il/product/90902-808-04/",
+      "category": "",
+      "image_url": "",
+      "secondary_sources": []
+    },
+    {
+      "id": "sheet:BENDA-WC-14459",
+      "name": "Seiren V3 Pro + Kiyo V2 X",
+      "brand": "Razer",
+      "sku": "BENDA-WC-14459",
+      "barcodes": [],
+      "our_price": 1159.0,
+      "regular_price": null,
+      "is_on_sale": true,
+      "in_stock": true,
+      "source_id": "benda_store",
+      "source_name": "בנדא סטור",
+      "source_url": "https://www.razer.benda.co.il/product/seiren-v3-pro-kiyo-v2-x/",
       "category": "",
       "image_url": "",
       "secondary_sources": []

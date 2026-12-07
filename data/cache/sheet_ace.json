@@ -1,7 +1,7 @@
 {
   "store_id": "sheet_ace",
   "store_name": "ACE",
-  "last_ok_at": "2026-12-07T06:55:55.071839+00:00",
+  "last_ok_at": "2026-12-07T14:25:56.845807+00:00",
   "count": 99,
   "items": [
     {
@@ -250,14 +250,14 @@
       "our_sku": "99226-000-32",
       "our_product_name": "תחנת טעינה JACKERY EXPLORER 1000 Plus 1264WH",
       "title": "Jackery Explorer 1000 Plus תחנת כוח ניידת",
-      "price": 2799.0,
+      "price": 7450.0,
       "url": "https://www.ace.co.il/4455978",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "99226-000-32",
       "barcodes": [],
-      "scraped_at": "2026-11-23 12:49"
+      "scraped_at": "2026-12-07"
     },
     {
       "store_id": "ace",
@@ -332,7 +332,7 @@
       "importer_text": "official",
       "sku": "80803-001-03",
       "barcodes": [],
-      "scraped_at": "2026-11-23 14:32"
+      "scraped_at": "2026-12-07"
     },
     {
       "store_id": "ace",
@@ -377,7 +377,7 @@
       "importer_text": "official",
       "sku": "99226-000-23",
       "barcodes": [],
-      "scraped_at": "2026-11-25 09:26"
+      "scraped_at": "2026-12-07"
     },
     {
       "store_id": "ace",
@@ -692,7 +692,7 @@
       "importer_text": "official",
       "sku": "36207-272-27",
       "barcodes": [],
-      "scraped_at": "2026-12-05T02:55:00+02:00"
+      "scraped_at": "2026-12-07"
     },
     {
       "store_id": "ace",
@@ -707,7 +707,7 @@
       "importer_text": "official",
       "sku": "36208-272-27",
       "barcodes": [],
-      "scraped_at": "2026-12-05T02:55:00+02:00"
+      "scraped_at": "2026-12-07"
     },
     {
       "store_id": "ace",
@@ -722,7 +722,7 @@
       "importer_text": "official",
       "sku": "36208-498-32",
       "barcodes": [],
-      "scraped_at": "2026-12-05T02:55:00+02:00"
+      "scraped_at": "2026-12-07"
     },
     {
       "store_id": "ace",
@@ -737,7 +737,7 @@
       "importer_text": "official",
       "sku": "30212-002-41",
       "barcodes": [],
-      "scraped_at": "2026-12-05T02:55:00+02:00"
+      "scraped_at": "2026-12-07"
     },
     {
       "store_id": "ace",
@@ -752,7 +752,7 @@
       "importer_text": "official",
       "sku": "30212-002-40",
       "barcodes": [],
-      "scraped_at": "2026-12-05T02:55:00+02:00"
+      "scraped_at": "2026-12-07"
     },
     {
       "store_id": "ace",

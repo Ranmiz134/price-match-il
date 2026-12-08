@@ -1,7 +1,7 @@
 {
   "store_id": "sheet_ace",
   "store_name": "ACE",
-  "last_ok_at": "2026-12-07T14:25:56.845807+00:00",
+  "last_ok_at": "2026-12-08T02:30:53.212802+00:00",
   "count": 99,
   "items": [
     {
@@ -767,7 +767,7 @@
       "importer_text": "official",
       "sku": "30212-002-39",
       "barcodes": [],
-      "scraped_at": "2026-12-05T02:55:00+02:00"
+      "scraped_at": "2026-12-08 01:09"
     },
     {
       "store_id": "ace",
@@ -782,7 +782,7 @@
       "importer_text": "official",
       "sku": "30212-002-18",
       "barcodes": [],
-      "scraped_at": "2026-12-05T02:55:00+02:00"
+      "scraped_at": "2026-12-08 01:09"
     },
     {
       "store_id": "ace",
@@ -797,7 +797,7 @@
       "importer_text": "official",
       "sku": "99223-600-02",
       "barcodes": [],
-      "scraped_at": "2026-12-05T02:55:00+02:00"
+      "scraped_at": "2026-12-08 01:09"
     },
     {
       "store_id": "ace",
@@ -812,7 +812,7 @@
       "importer_text": "official",
       "sku": "99223-100-02",
       "barcodes": [],
-      "scraped_at": "2026-12-05T02:55:00+02:00"
+      "scraped_at": "2026-12-08 01:09"
     },
     {
       "store_id": "ace",
@@ -827,7 +827,7 @@
       "importer_text": "official",
       "sku": "99223-150-02",
       "barcodes": [],
-      "scraped_at": "2026-12-05T02:55:00+02:00"
+      "scraped_at": "2026-12-08 01:09"
     },
     {
       "store_id": "ace",
@@ -842,7 +842,7 @@
       "importer_text": "official",
       "sku": "38168-001-10",
       "barcodes": [],
-      "scraped_at": "2026-12-05T03:52:00+02:00"
+      "scraped_at": "2026-12-08 01:09"
     },
     {
       "store_id": "ace",
@@ -857,7 +857,7 @@
       "importer_text": "official",
       "sku": "38168-002-33",
       "barcodes": [],
-      "scraped_at": "2026-12-05T03:52:00+02:00"
+      "scraped_at": "2026-12-08 01:09"
     },
     {
       "store_id": "ace",
@@ -872,7 +872,7 @@
       "importer_text": "official",
       "sku": "90902-807-70",
       "barcodes": [],
-      "scraped_at": "2026-12-05T03:52:00+02:00"
+      "scraped_at": "2026-12-08 01:09"
     },
     {
       "store_id": "ace",

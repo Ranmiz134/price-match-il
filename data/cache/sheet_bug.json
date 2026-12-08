@@ -1,8 +1,8 @@
 {
   "store_id": "sheet_bug",
   "store_name": "באג (Bug)",
-  "last_ok_at": "2026-12-08T02:30:53.214479+00:00",
-  "count": 254,
+  "last_ok_at": "2026-12-08T15:00:37.159565+00:00",
+  "count": 258,
   "items": [
     {
       "store_id": "bug",
@@ -422,7 +422,7 @@
       "importer_text": "official",
       "sku": "99999-955-09",
       "barcodes": [],
-      "scraped_at": "2026-12-07T05:04:00+02:00"
+      "scraped_at": "2026-12-08 14:17"
     },
     {
       "store_id": "bug",
@@ -460,14 +460,14 @@
       "our_sku": "99999-954-12",
       "our_product_name": "מיקרופון אלחוטי DJI 3 זוגי",
       "title": "מיקרופון אלחוטי Mic 3 זוג ומארז DJI",
-      "price": 1099.0,
+      "price": 1299.0,
       "url": "https://www.bug.co.il/brand/dji/wireless/microphone/mic/3/dual",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "99999-954-12",
       "barcodes": [],
-      "scraped_at": "2026-11-30 08:14"
+      "scraped_at": "2026-12-08 08:15"
     },
     {
       "store_id": "bug",
@@ -505,14 +505,14 @@
       "our_sku": "99999-954-11",
       "our_product_name": "מיקרופון אלחוטי DJI 3 בודד",
       "title": "מיקרופון אלחוטי Mic 3 בודד DJI",
-      "price": 669.0,
+      "price": 799.0,
       "url": "https://www.bug.co.il/brand/dji/wireless/microphone/mic/3/single",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "99999-954-11",
       "barcodes": [],
-      "scraped_at": "2026-11-30 08:14"
+      "scraped_at": "2026-12-08 08:15"
     },
     {
       "store_id": "bug",
@@ -655,14 +655,14 @@
       "our_sku": "99999-601-11",
       "our_product_name": "ללא שלט DJI Neo",
       "title": "רחפן   Neo DJI",
-      "price": 599.0,
+      "price": 899.0,
       "url": "https://www.bug.co.il/brand/dji/neo/",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "99999-601-11",
       "barcodes": [],
-      "scraped_at": "2026-11-30 08:14"
+      "scraped_at": "2026-12-08 08:15"
     },
     {
       "store_id": "bug",
@@ -715,14 +715,14 @@
       "our_sku": "99999-488-91",
       "our_product_name": "DJI Goggles Integra & DJI RC Motion 2",
       "title": "ערכת קומבו  Goggles Integra & RC Motion 2 DJI",
-      "price": 847.0,
+      "price": 999.0,
       "url": "https://www.bug.co.il/brand/dji/combo/kit/rc/motion2/goggles/se/integra",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "99999-488-91",
       "barcodes": [],
-      "scraped_at": "2026-11-30 08:14"
+      "scraped_at": "2026-12-08 08:15"
     },
     {
       "store_id": "bug",
@@ -857,7 +857,7 @@
       "importer_text": "official",
       "sku": "91000-002-27",
       "barcodes": [],
-      "scraped_at": "2026-12-08 04:09"
+      "scraped_at": "2026-12-08 05:11"
     },
     {
       "store_id": "bug",
@@ -1150,14 +1150,14 @@
       "our_sku": "90904-911-31",
       "our_product_name": "מקלדת אלחוטית מכנית לגיימינג CORSAIR K70 CORE TKL WIRELESS RGB",
       "title": "קורסר - Corsair מקלדת גיימינג מכנית אלחוטית K70 Core TKL RGB",
-      "price": 599.0,
+      "price": 799.0,
       "url": "https://www.bug.co.il/brand/corsair/keyboard/k70/core/tkl",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "90904-911-31",
       "barcodes": [],
-      "scraped_at": "2026-11-30 08:14"
+      "scraped_at": "2026-12-08 08:15"
     },
     {
       "store_id": "bug",
@@ -1532,7 +1532,7 @@
       "importer_text": "official",
       "sku": "36208-498-53",
       "barcodes": [],
-      "scraped_at": "2026-11-30 08:14"
+      "scraped_at": "2026-12-08 08:15"
     },
     {
       "store_id": "bug",
@@ -1573,11 +1573,11 @@
       "price": 1190.0,
       "url": "https://www.bug.co.il/brand/philips/curved/monitor/32inch/346e2cuae",
       "in_stock": false,
-      "importer_status": "official",
-      "importer_text": "official",
+      "importer_status": "unverified",
+      "importer_text": "unverified",
       "sku": "36206-346-34",
       "barcodes": [],
-      "scraped_at": "2026-12-07T05:04:00+02:00"
+      "scraped_at": "2026-12-08 11:17"
     },
     {
       "store_id": "bug",
@@ -1637,7 +1637,7 @@
       "importer_text": "official",
       "sku": "99918-286-03",
       "barcodes": [],
-      "scraped_at": "2026-11-30 08:14"
+      "scraped_at": "2026-12-08 08:15"
     },
     {
       "store_id": "bug",
@@ -1945,14 +1945,14 @@
       "our_sku": "99218-001-03",
       "our_product_name": "תיק איפור מחולק עם מראה ותאורת לד דגם MCB450 מבית MIRACASE בצבע זהב",
       "title": "תיק איפור MCB450 מיראקייס - Miracase",
-      "price": 299.0,
+      "price": 89.0,
       "url": "https://www.bug.co.il/brand/miracase/gold/mcb450",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "99218-001-03",
       "barcodes": [],
-      "scraped_at": "2026-11-30 11:14"
+      "scraped_at": "2026-12-08 10:17"
     },
     {
       "store_id": "bug",
@@ -1960,14 +1960,14 @@
       "our_sku": "99218-001-01",
       "our_product_name": "תיק איפור מחולק עם מראה ותאורת לד דגם MCB450 מבית MIRACASE בצבע שחור",
       "title": "תיק איפור MCB450 מיראקייס - Miracase",
-      "price": 299.0,
+      "price": 89.0,
       "url": "https://www.bug.co.il/brand/miracase/black/mcb450",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "99218-001-01",
       "barcodes": [],
-      "scraped_at": "2026-11-30 11:14"
+      "scraped_at": "2026-12-08 10:17"
     },
     {
       "store_id": "bug",
@@ -1990,14 +1990,14 @@
       "our_sku": "90904-003-36",
       "our_product_name": "מקלדת גיימינג מכנית אלחוטית דגם VANGUARD 96 Wireless מבית Corsair",
       "title": "מקלדת גיימינג מכנית אלחוטית Vanguard 96 MLX Plasma Wireless קורסר - Corsair",
-      "price": 799.0,
+      "price": 899.0,
       "url": "https://www.bug.co.il/brand/corsair/vanguard/96/mlx/plasma/wireless",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "90904-003-36",
       "barcodes": [],
-      "scraped_at": "2026-11-30 08:14"
+      "scraped_at": "2026-12-08 08:15"
     },
     {
       "store_id": "bug",
@@ -2957,7 +2957,7 @@
       "importer_text": "official",
       "sku": "77001-001-98",
       "barcodes": [],
-      "scraped_at": "2026-12-07T05:04:00+02:00"
+      "scraped_at": "2026-12-08 14:17"
     },
     {
       "store_id": "bug",
@@ -3025,14 +3025,14 @@
       "our_sku": "99216-008-22",
       "our_product_name": "פח רגלית מלבני 40 ליטר HANNA לבן מט – מבית EKO",
       "title": "פח רגלית מלבני HANNA EK6268 40L אקו - EKO",
-      "price": 399.0,
+      "price": 199.0,
       "url": "https://www.bug.co.il/brand/eko/hanna/ek6268/40l/white",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "99216-008-22",
       "barcodes": [],
-      "scraped_at": "2026-12-07T05:04:00+02:00"
+      "scraped_at": "2026-12-08 15:17"
     },
     {
       "store_id": "bug",
@@ -3040,14 +3040,14 @@
       "our_sku": "99216-008-23",
       "our_product_name": "פח  רגלית שחור מט 40 ליטר HANNA  EK6268",
       "title": "פח רגלית מלבני HANNA EK6268 40L אקו - EKO",
-      "price": 399.0,
+      "price": 199.0,
       "url": "https://www.bug.co.il/brand/eko/hanna/ek6268/40l/black",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "99216-008-23",
       "barcodes": [],
-      "scraped_at": "2026-12-07T05:04:00+02:00"
+      "scraped_at": "2026-12-08 13:18"
     },
     {
       "store_id": "bug",
@@ -3167,7 +3167,7 @@
       "importer_text": "official",
       "sku": "90902-801-78",
       "barcodes": [],
-      "scraped_at": "2026-12-07T05:04:00+02:00"
+      "scraped_at": "2026-12-08 12:19"
     },
     {
       "store_id": "bug",
@@ -3197,7 +3197,7 @@
       "importer_text": "official",
       "sku": "90904-777-20",
       "barcodes": [],
-      "scraped_at": "2026-12-07"
+      "scraped_at": "2026-12-08 12:19"
     },
     {
       "store_id": "bug",
@@ -3377,7 +3377,7 @@
       "importer_text": "official",
       "sku": "90909-124-05",
       "barcodes": [],
-      "scraped_at": "2026-12-07T05:04:00+02:00"
+      "scraped_at": "2026-12-08 11:17"
     },
     {
       "store_id": "bug",
@@ -3385,14 +3385,14 @@
       "our_sku": "99216-008-28",
       "our_product_name": "פח נירוסטה 7 ליטר Puro s תלייה על הדלת EK9008 – מבית EKO",
       "title": "פח נירוסטה לתלייה על הדלת Puro s EK9008 7L אקו - EKO",
-      "price": 149.0,
+      "price": 89.0,
       "url": "https://www.bug.co.il/brand/eko/ek9008",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "99216-008-28",
       "barcodes": [],
-      "scraped_at": "2026-12-05T15:56:00+02:00"
+      "scraped_at": "2026-12-08 10:17"
     },
     {
       "store_id": "bug",
@@ -3445,14 +3445,14 @@
       "our_sku": "99700-900-57",
       "our_product_name": "מזרן יחיד עבה מתנפח דגם GTSAB46 בצבע אפור כהה ובהיר מבית GLAMP",
       "title": "מזרן יחיד עבה מתנפח GTSAB46 - אפור כהה \\ בהיר Glamp",
-      "price": 349.0,
+      "price": 159.0,
       "url": "https://www.bug.co.il/brand/glamp/gtsab46/grey/darkgrey",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "99700-900-57",
       "barcodes": [],
-      "scraped_at": "2026-12-05T23:55:00+02:00"
+      "scraped_at": "2026-12-08 09:15"
     },
     {
       "store_id": "bug",
@@ -3460,14 +3460,14 @@
       "our_sku": "99700-900-58",
       "our_product_name": "מזרן עבה יחיד אפור/כחול עם משאבה GLAMP 190x99x46 GTSAB46",
       "title": "מזרן יחיד עבה מתנפח GTSAB46 - כחול \\ אפור Glamp",
-      "price": 349.0,
+      "price": 159.0,
       "url": "https://www.bug.co.il/brand/glamp/gtsab46/blue/grey",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "99700-900-58",
       "barcodes": [],
-      "scraped_at": "2026-12-05T23:55:00+02:00"
+      "scraped_at": "2026-12-08 09:15"
     },
     {
       "store_id": "bug",
@@ -3475,14 +3475,14 @@
       "our_sku": "99700-900-61",
       "our_product_name": "מזרן זוגי עבה מתנפח דגם GTDAB46 בצבע אפור כהה ובהיר מבית GLAMP",
       "title": "מזרן זוגי עבה מתנפח GTDAB46 - אפור כהה \\ בהיר Glamp",
-      "price": 429.0,
+      "price": 249.0,
       "url": "https://www.bug.co.il/brand/glamp/gtdab46/grey/darkgrey",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "99700-900-61",
       "barcodes": [],
-      "scraped_at": "2026-12-05T23:55:00+02:00"
+      "scraped_at": "2026-12-08 07:13"
     },
     {
       "store_id": "bug",
@@ -3490,14 +3490,14 @@
       "our_sku": "99700-900-62",
       "our_product_name": "מזרן זוגי עבה מתנפח דגם GTDAB46 בצבע כחול/אפור מבית GLAMP",
       "title": "מזרן זוגי עבה מתנפח GTDAB46 - כחול \\ אפור Glamp",
-      "price": 429.0,
+      "price": 249.0,
       "url": "https://www.bug.co.il/brand/glamp/gtdab46/blue/grey",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "99700-900-62",
       "barcodes": [],
-      "scraped_at": "2026-12-05T23:55:00+02:00"
+      "scraped_at": "2026-12-08 07:13"
     },
     {
       "store_id": "bug",
@@ -3527,7 +3527,7 @@
       "importer_text": "official",
       "sku": "99360-022-00",
       "barcodes": [],
-      "scraped_at": "2026-12-06T13:58:00+02:00"
+      "scraped_at": "2026-12-08 12:19"
     },
     {
       "store_id": "bug",
@@ -3813,6 +3813,66 @@
       "sku": "90902-808-04",
       "barcodes": [],
       "scraped_at": "2026-12-07T07:04:00+02:00"
+    },
+    {
+      "store_id": "bug",
+      "store_name": "באג (Bug)",
+      "our_sku": "99216-008-21",
+      "our_product_name": "פח סנסור נירוסטה חצי עיגול 47 ליטר MIRAGE SEMI-ROUND",
+      "title": "פח חצי עיגול",
+      "price": 499.0,
+      "url": "https://www.bug.co.il/brand/eko/mirage/semi/round",
+      "in_stock": true,
+      "importer_status": "official",
+      "importer_text": "official",
+      "sku": "99216-008-21",
+      "barcodes": [],
+      "scraped_at": "2026-12-08 13:18"
+    },
+    {
+      "store_id": "bug",
+      "store_name": "באג (Bug)",
+      "our_sku": "77000-000-77",
+      "our_product_name": "סירת MOTION דגם BT-88820",
+      "title": "סירת ספורט",
+      "price": 499.0,
+      "url": "https://www.bug.co.il/brand/aquamarina/motion/bt88820",
+      "in_stock": true,
+      "importer_status": "official",
+      "importer_text": "official",
+      "sku": "77000-000-77",
+      "barcodes": [],
+      "scraped_at": "2026-12-08 13:18"
+    },
+    {
+      "store_id": "bug",
+      "store_name": "באג (Bug)",
+      "our_sku": "81000-201-04",
+      "our_product_name": "שולחן HECK מבית MIRA",
+      "title": "שולחן",
+      "price": 1899.0,
+      "url": "https://www.bug.co.il/brand/mira/garden/furniture/table/heck",
+      "in_stock": true,
+      "importer_status": "official",
+      "importer_text": "official",
+      "sku": "81000-201-04",
+      "barcodes": [],
+      "scraped_at": "2026-12-08 13:18"
+    },
+    {
+      "store_id": "bug",
+      "store_name": "באג (Bug)",
+      "our_sku": "77001-001-99",
+      "our_product_name": "סאפ AMgo 366PFS+מנוע סנפיר בצבע כחול מבית AQUA MARINA",
+      "title": "סאפ + מנוע סנפיר",
+      "price": 1599.0,
+      "url": "https://www.bug.co.il/brand/aquamarina/amgo/366pfs",
+      "in_stock": true,
+      "importer_status": "official",
+      "importer_text": "official",
+      "sku": "77001-001-99",
+      "barcodes": [],
+      "scraped_at": "2026-12-08 16:19"
     }
   ]
 }

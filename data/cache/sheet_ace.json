@@ -1,7 +1,7 @@
 {
   "store_id": "sheet_ace",
   "store_name": "ACE",
-  "last_ok_at": "2026-12-08T02:30:53.212802+00:00",
+  "last_ok_at": "2026-12-08T15:00:37.158012+00:00",
   "count": 99,
   "items": [
     {
@@ -385,14 +385,14 @@
       "our_sku": "99216-011-07",
       "our_product_name": "פח רגלית EKO X-CUBE 45L בצבע לבן",
       "title": "פח רגלית EKO X-CUBE 45L לבן  - ACE",
-      "price": 799.0,
+      "price": 629.0,
       "url": "https://www.ace.co.il/4401602",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "99216-011-07",
       "barcodes": [],
-      "scraped_at": "2026-12-07"
+      "scraped_at": "2026-12-08 11:17"
     },
     {
       "store_id": "ace",
@@ -400,14 +400,14 @@
       "our_sku": "99216-001-06",
       "our_product_name": "פח רגלית EKO X-CUBE 45L שחור",
       "title": "פח עם רגלית נפח EKO X-CUBE 45L שחור  - ACE",
-      "price": 799.0,
+      "price": 629.0,
       "url": "https://www.ace.co.il/4401599",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "99216-001-06",
       "barcodes": [],
-      "scraped_at": "2026-12-07"
+      "scraped_at": "2026-12-08 11:17"
     },
     {
       "store_id": "ace",
@@ -445,14 +445,14 @@
       "our_sku": "91000-002-22",
       "our_product_name": "כורסת עיסוי חכמה דגם MMC600 מבית MIRA",
       "title": "MIRA מבית MMC600 כורסת עיסוי חכמה דגם",
-      "price": 7999.0,
+      "price": 3899.0,
       "url": "https://www.ace.co.il/4482933",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "91000-002-22",
       "barcodes": [],
-      "scraped_at": "2026-12-07"
+      "scraped_at": "2026-12-08 05:11"
     },
     {
       "store_id": "ace",
@@ -460,14 +460,14 @@
       "our_sku": "99219-001-15",
       "our_product_name": "מכונת קפה אוטומטית טוחנת עם סנן בצבע שחור MCM1000 מבית MIRA",
       "title": "MIRA מבית MCM1000 מכונת קפה אוטומטית טוחנת עם סנן בצבע שחור",
-      "price": 1999.0,
+      "price": 1149.0,
       "url": "https://www.ace.co.il/4500391",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "99219-001-15",
       "barcodes": [],
-      "scraped_at": "2026-12-07"
+      "scraped_at": "2026-12-08 09:15"
     },
     {
       "store_id": "ace",
@@ -475,14 +475,14 @@
       "our_sku": "99219-001-19",
       "our_product_name": "מכונת קפה אוטומטית BTB-203 בצבע שחור מבית MIRA",
       "title": "MIRA בצבע שחור מבית BTB-203 מכונת קפה אוטומטית",
-      "price": 2499.0,
+      "price": 1399.0,
       "url": "https://www.ace.co.il/4414582",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "99219-001-19",
       "barcodes": [],
-      "scraped_at": "2026-12-07"
+      "scraped_at": "2026-12-08 06:13"
     },
     {
       "store_id": "ace",
@@ -490,14 +490,14 @@
       "our_sku": "99219-001-20",
       "our_product_name": "מכונת קפה אוטומטית BTB-203 בצבע לבן מבית MIRA",
       "title": "MIRA בצבע לבן מבית BTB-203 מכונת קפה אוטומטית",
-      "price": 2499.0,
+      "price": 1399.0,
       "url": "https://www.ace.co.il/4500392",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "99219-001-20",
       "barcodes": [],
-      "scraped_at": "2026-12-07"
+      "scraped_at": "2026-12-08 07:13"
     },
     {
       "store_id": "ace",
@@ -505,14 +505,14 @@
       "our_sku": "99219-001-16",
       "our_product_name": "מכונת קפה אוטומטית BTB-202 בצבע שחור מבית MIRA",
       "title": "MIRA בצבע שחור מבית BTB-202 מכונת קפה אוטומטית",
-      "price": 1999.0,
+      "price": 1349.0,
       "url": "https://www.ace.co.il/4414579",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "99219-001-16",
       "barcodes": [],
-      "scraped_at": "2026-12-07"
+      "scraped_at": "2026-12-08 07:13"
     },
     {
       "store_id": "ace",
@@ -520,14 +520,14 @@
       "our_sku": "99219-001-17",
       "our_product_name": "מכונת קפה אוטומטית BTB-202 בצבע לבן מבית MIRA",
       "title": "MIRA בצבע לבן מבית BTB-202 מכונת קפה אוטומטית",
-      "price": 1999.0,
+      "price": 1349.0,
       "url": "https://www.ace.co.il/4414581",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "99219-001-17",
       "barcodes": [],
-      "scraped_at": "2026-12-07"
+      "scraped_at": "2026-12-08 09:15"
     },
     {
       "store_id": "ace",
@@ -535,14 +535,14 @@
       "our_sku": "99219-001-18",
       "our_product_name": "מכונת קפה אוטומטית BTB-202 בצבע אדום מבית MIRA",
       "title": "MIRA בצבע אדום מבית BTB-202 מכונת קפה אוטומטית",
-      "price": 1999.0,
+      "price": 1349.0,
       "url": "https://www.ace.co.il/4499056",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "99219-001-18",
       "barcodes": [],
-      "scraped_at": "2026-12-07"
+      "scraped_at": "2026-12-08 09:15"
     },
     {
       "store_id": "ace",
@@ -557,7 +557,7 @@
       "importer_text": "official",
       "sku": "99216-008-25",
       "barcodes": [],
-      "scraped_at": "2026-12-07"
+      "scraped_at": "2026-12-08 14:17"
     },
     {
       "store_id": "ace",
@@ -565,14 +565,14 @@
       "our_sku": "99219-000-03",
       "our_product_name": "מפזר חום קרמיק PTC שחור MIRA MPTCH810",
       "title": "MIRA בצבע שחור מבית MPTCH810 מפזר חום עומד דגם",
-      "price": 399.0,
+      "price": 209.0,
       "url": "https://www.ace.co.il/4468030",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "99219-000-03",
       "barcodes": [],
-      "scraped_at": "2026-12-07"
+      "scraped_at": "2026-12-08 15:17"
     },
     {
       "store_id": "ace",
@@ -580,14 +580,14 @@
       "our_sku": "99219-000-12",
       "our_product_name": "מפזר חום קרמיק PTC שחור MIRA MPTCH610",
       "title": "MIRA בצבע שחור מבית MPTCH610 קרמיק דגם PTC מפזר חום",
-      "price": 399.0,
+      "price": 199.0,
       "url": "https://www.ace.co.il/4468034",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "99219-000-12",
       "barcodes": [],
-      "scraped_at": "2026-12-07"
+      "scraped_at": "2026-12-08 15:17"
     },
     {
       "store_id": "ace",
@@ -617,7 +617,7 @@
       "importer_text": "official",
       "sku": "90905-005-02",
       "barcodes": [],
-      "scraped_at": "2026-12-07"
+      "scraped_at": "2026-12-08 12:19"
     },
     {
       "store_id": "ace",
@@ -692,7 +692,7 @@
       "importer_text": "official",
       "sku": "36207-272-27",
       "barcodes": [],
-      "scraped_at": "2026-12-07"
+      "scraped_at": "2026-12-08 12:19"
     },
     {
       "store_id": "ace",
@@ -992,7 +992,7 @@
       "importer_text": "official",
       "sku": "81000-005-01",
       "barcodes": [],
-      "scraped_at": "2026-12-05T03:52:00+02:00"
+      "scraped_at": "2026-12-08 13:18"
     },
     {
       "store_id": "ace",
@@ -1007,7 +1007,7 @@
       "importer_text": "official",
       "sku": "91000-002-14",
       "barcodes": [],
-      "scraped_at": "2026-12-05T03:52:00+02:00"
+      "scraped_at": "2026-12-08 10:17"
     },
     {
       "store_id": "ace",
@@ -1157,7 +1157,7 @@
       "importer_text": "official",
       "sku": "99218-001-34",
       "barcodes": [],
-      "scraped_at": "2026-12-06T07:57:00+02:00"
+      "scraped_at": "2026-12-08 06:13"
     },
     {
       "store_id": "ace",
@@ -1172,7 +1172,7 @@
       "importer_text": "official",
       "sku": "99218-000-12",
       "barcodes": [],
-      "scraped_at": "2026-12-06T07:57:00+02:00"
+      "scraped_at": "2026-12-08 07:13"
     },
     {
       "store_id": "ace",
@@ -1187,7 +1187,7 @@
       "importer_text": "official",
       "sku": "77001-001-99",
       "barcodes": [],
-      "scraped_at": "2026-12-06T07:57:00+02:00"
+      "scraped_at": "2026-12-08 06:13"
     },
     {
       "store_id": "ace",
@@ -1202,7 +1202,7 @@
       "importer_text": "official",
       "sku": "77001-001-98",
       "barcodes": [],
-      "scraped_at": "2026-12-07T05:04:00+02:00"
+      "scraped_at": "2026-12-08 14:17"
     },
     {
       "store_id": "ace",
@@ -1277,7 +1277,7 @@
       "importer_text": "official",
       "sku": "99607-870-26",
       "barcodes": [],
-      "scraped_at": "2026-12-06T19:00:00+02:00"
+      "scraped_at": "2026-12-08 11:17"
     },
     {
       "store_id": "ace",
@@ -1285,14 +1285,14 @@
       "our_sku": "99607-870-25",
       "our_product_name": "טאבלט OUKITEL OT6 SIM 10.1 PRO אפור 4+128 סוללה 8000mAh",
       "title": "טאבלט OUKITEL OT6 SIM 10.1 PRO אפור 4+128 סוללה 8000mAh",
-      "price": 699.0,
+      "price": 629.0,
       "url": "https://www.ace.co.il/4499106",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "99607-870-25",
       "barcodes": [],
-      "scraped_at": "2026-12-06T19:00:00+02:00"
+      "scraped_at": "2026-12-08 10:17"
     },
     {
       "store_id": "ace",
@@ -1307,7 +1307,7 @@
       "importer_text": "official",
       "sku": "99607-870-16",
       "barcodes": [],
-      "scraped_at": "2026-12-06T19:00:00+02:00"
+      "scraped_at": "2026-12-08 13:18"
     },
     {
       "store_id": "ace",
@@ -1315,14 +1315,14 @@
       "our_sku": "55555-014-01",
       "our_product_name": "מכונת שטיפה MICHELIN בלחץ 110 באר מדגם MPX14E",
       "title": "Michelin MPX14E 110 Bar מכונת שטיפה בלחץ",
-      "price": 629.0,
+      "price": 249.0,
       "url": "https://www.ace.co.il/4432590",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "55555-014-01",
       "barcodes": [],
-      "scraped_at": "2026-12-06T19:00:00+02:00"
+      "scraped_at": "2026-12-08 15:17"
     },
     {
       "store_id": "ace",
@@ -1390,14 +1390,14 @@
       "our_sku": "55555-160-05",
       "our_product_name": "מכונת שטיפה משאבה כפולה ARXP160DTS BOX5 160BAR",
       "title": "ARXP BOX5 160DTS מכונת שטיפה בלחץ",
-      "price": 899.0,
+      "price": 649.0,
       "url": "https://www.ace.co.il/4465171",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "55555-160-05",
       "barcodes": [],
-      "scraped_at": "2026-12-06T22:00:00+02:00"
+      "scraped_at": "2026-12-08 10:17"
     },
     {
       "store_id": "ace",
@@ -1405,14 +1405,14 @@
       "our_sku": "55555-180-04",
       "our_product_name": "מכונת שטיפה ARXP180DSS BOX4 180BAR",
       "title": "ARXP BOX4 180DSS מכונת שטיפה בלחץ",
-      "price": 799.0,
+      "price": 549.0,
       "url": "https://www.ace.co.il/4465170",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "55555-180-04",
       "barcodes": [],
-      "scraped_at": "2026-12-06T22:00:00+02:00"
+      "scraped_at": "2026-12-08 13:18"
     },
     {
       "store_id": "ace",
@@ -1420,14 +1420,14 @@
       "our_sku": "55555-150-03",
       "our_product_name": "מכונת שטיפה ARXP150LHT BOX3 150BAR",
       "title": "ARXP BOX3 150LHT מכונת שטיפה בלחץ",
-      "price": 579.0,
+      "price": 399.0,
       "url": "https://www.ace.co.il/4465169",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "55555-150-03",
       "barcodes": [],
-      "scraped_at": "2026-12-06T22:00:00+02:00"
+      "scraped_at": "2026-12-08 14:17"
     },
     {
       "store_id": "ace",

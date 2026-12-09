@@ -27,12 +27,20 @@ on:
 permissions:
   contents: write
 
+# Duplicate dispatches (manual + scheduled) must queue, never race the push.
+concurrency:
+  group: daily-sync-${{ github.ref }}
+  cancel-in-progress: false
+
 jobs:
   sync:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
+        with:
+          # Full history so the commit step can rebase onto the latest branch tip.
+          fetch-depth: 0
 
       - name: Set up Python
         uses: actions/setup-python@v5
@@ -57,5 +65,18 @@ jobs:
           git config user.name "price-match-bot"
           git config user.email "actions@github.com"
           git add data/cache docs/data/prices.json
-          git diff --staged --quiet || git commit -m "chore: daily price sync ($(date -u +'%Y-%m-%d %H:%M UTC'))"
-          git push
+          if git diff --staged --quiet; then
+            echo "No data changes; nothing to commit."
+          else
+            git commit -m "chore: daily price sync ($(date -u +'%Y-%m-%d %H:%M UTC'))"
+          fi
+          # Rebase onto the latest branch tip so a concurrently pushed run cannot
+          # make this push fail. An identical change already landed makes our
+          # commit empty; rebase drops it and the push becomes a no-op.
+          git fetch origin "${GITHUB_REF_NAME}"
+          if ! git rebase "origin/${GITHUB_REF_NAME}"; then
+            git rebase --abort
+            echo "Rebase onto origin/${GITHUB_REF_NAME} failed; refusing to force-push."
+            exit 1
+          fi
+          git push origin "HEAD:${GITHUB_REF_NAME}"

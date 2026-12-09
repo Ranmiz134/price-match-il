@@ -1,8 +1,8 @@
 {
   "store_id": "sheet_ace",
   "store_name": "ACE",
-  "last_ok_at": "2026-12-08T15:00:37.158012+00:00",
-  "count": 99,
+  "last_ok_at": "2026-12-09T02:27:32.321144+00:00",
+  "count": 105,
   "items": [
     {
       "store_id": "ace",
@@ -122,7 +122,7 @@
       "importer_text": "official",
       "sku": "99226-000-11",
       "barcodes": [],
-      "scraped_at": "2026-12-07T08:03:00+02:00"
+      "scraped_at": "2026-12-09 03:20"
     },
     {
       "store_id": "ace",
@@ -257,7 +257,7 @@
       "importer_text": "official",
       "sku": "99226-000-32",
       "barcodes": [],
-      "scraped_at": "2026-12-07"
+      "scraped_at": "2026-12-09 00:20"
     },
     {
       "store_id": "ace",
@@ -415,14 +415,14 @@
       "our_sku": "99216-008-22",
       "our_product_name": "פח רגלית מלבני 40 ליטר HANNA לבן מט – מבית EKO",
       "title": "EKO לבן מט – מבית HANNA פח רגלית מלבני 40 ליטר  - ACE",
-      "price": 399.0,
+      "price": 199.0,
       "url": "https://www.ace.co.il/4493608",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "99216-008-22",
       "barcodes": [],
-      "scraped_at": "2026-12-07T05:04:00+02:00"
+      "scraped_at": "2026-12-08 17:18"
     },
     {
       "store_id": "ace",
@@ -430,14 +430,14 @@
       "our_sku": "99219-000-15",
       "our_product_name": "מפזר חום דגם MPTCH710 בצבע לבן מבית MIRA",
       "title": "MIRA בצבע לבן מבית MPTCH710 מפזר חום דגם",
-      "price": 199.0,
+      "price": 109.0,
       "url": "https://www.ace.co.il/4468031",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "99219-000-15",
       "barcodes": [],
-      "scraped_at": "2026-12-07T05:04:00+02:00"
+      "scraped_at": "2026-12-08 17:18"
     },
     {
       "store_id": "ace",
@@ -452,7 +452,7 @@
       "importer_text": "official",
       "sku": "91000-002-22",
       "barcodes": [],
-      "scraped_at": "2026-12-08 05:11"
+      "scraped_at": "2026-12-09 00:20"
     },
     {
       "store_id": "ace",
@@ -1060,14 +1060,14 @@
       "our_sku": "77001-001-92",
       "our_product_name": "סאפ+משוט  BT-23MOP MONSTER 3.66M חדש",
       "title": "AQUA MARINA מבית MONSTER BT-23MOP סאפ+משוט דגם",
-      "price": 1899.0,
+      "price": 1299.0,
       "url": "https://www.ace.co.il/4468640",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "77001-001-92",
       "barcodes": [],
-      "scraped_at": "2026-12-07T05:04:00+02:00"
+      "scraped_at": "2026-12-08 17:18"
     },
     {
       "store_id": "ace",
@@ -1487,7 +1487,97 @@
       "importer_text": "official",
       "sku": "90902-808-04",
       "barcodes": [],
-      "scraped_at": "2026-12-07T07:04:00+02:00"
+      "scraped_at": "2026-12-09 03:20"
+    },
+    {
+      "store_id": "ace",
+      "store_name": "ACE",
+      "our_sku": "77001-003-09",
+      "our_product_name": "סאפ מתנפח+משוט דגם Coast PA-25C366 מבית AQUA MARINA",
+      "title": "סאפ מתנפח+משוט דגם Coast PA-25C366 מבית AQUA MARINA  - ACE",
+      "price": 899.0,
+      "url": "https://www.ace.co.il/4502532",
+      "in_stock": true,
+      "importer_status": "official",
+      "importer_text": "official",
+      "sku": "77001-003-09",
+      "barcodes": [],
+      "scraped_at": "2026-12-08 18:19"
+    },
+    {
+      "store_id": "ace",
+      "store_name": "ACE",
+      "our_sku": "99219-000-14",
+      "our_product_name": "מפזר חום קרמיק PTC שחור MIRA MPTCH710",
+      "title": "מפזר חום דגם MPTCH710 מבית MIRA בצבע שחור  - ACE",
+      "price": 109.0,
+      "url": "https://www.ace.co.il/4468032",
+      "in_stock": true,
+      "importer_status": "official",
+      "importer_text": "official",
+      "sku": "99219-000-14",
+      "barcodes": [],
+      "scraped_at": "2026-12-08 18:19"
+    },
+    {
+      "store_id": "ace",
+      "store_name": "ACE",
+      "our_sku": "99700-900-34",
+      "our_product_name": "בידורית + מיקרופון W-KING T9 S",
+      "title": "בידורית עם מיקרופון דגם T9 S מבית W-King  - ACE",
+      "price": 329.0,
+      "url": "https://www.ace.co.il/4420689",
+      "in_stock": true,
+      "importer_status": "official",
+      "importer_text": "official",
+      "sku": "99700-900-34",
+      "barcodes": [],
+      "scraped_at": "2026-12-08 19:23"
+    },
+    {
+      "store_id": "ace",
+      "store_name": "ACE",
+      "our_sku": "99216-008-26",
+      "our_product_name": "פח מרובע 50 ליטר HANNA סנסור שחור מט – מבית EKO",
+      "title": "פח אלקטרוני עם מצב שבת 50 ליטר שחור hanna   - ACE",
+      "price": 389.0,
+      "url": "https://www.ace.co.il/9908556",
+      "in_stock": true,
+      "importer_status": "unverified",
+      "importer_text": "unverified",
+      "sku": "99216-008-26",
+      "barcodes": [],
+      "scraped_at": "2026-12-08 19:23"
+    },
+    {
+      "store_id": "ace",
+      "store_name": "ACE",
+      "our_sku": "77000-001-47",
+      "our_product_name": "ג'קוזי מתנפח MSPA דגם Carlton",
+      "title": "MSPA CARLTON M-CA062 2022  ג'קוזי 6 מקומות דגם  - ACE",
+      "price": 2299.0,
+      "url": "https://www.ace.co.il/4420322",
+      "in_stock": true,
+      "importer_status": "official",
+      "importer_text": "official",
+      "sku": "77000-001-47",
+      "barcodes": [],
+      "scraped_at": "2026-12-09 00:20"
+    },
+    {
+      "store_id": "ace",
+      "store_name": "ACE",
+      "our_sku": "77000-000-95",
+      "our_product_name": "ג'קוזי מתנפח MSPA דגם Tekapo",
+      "title": "Mspa מבית Tekapo Comfort CTE062 ג'קוזי 6 מקומות דגם  - ACE",
+      "price": 5690.0,
+      "url": "https://www.ace.co.il/4422558",
+      "in_stock": true,
+      "importer_status": "official",
+      "importer_text": "official",
+      "sku": "77000-000-95",
+      "barcodes": [],
+      "scraped_at": "2026-12-08 20:19"
     }
   ]
 }

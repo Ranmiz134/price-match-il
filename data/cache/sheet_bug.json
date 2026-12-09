@@ -1,8 +1,8 @@
 {
   "store_id": "sheet_bug",
   "store_name": "באג (Bug)",
-  "last_ok_at": "2026-12-09T02:27:32.322505+00:00",
-  "count": 248,
+  "last_ok_at": "2026-12-09T17:29:57.606536+00:00",
+  "count": 259,
   "items": [
     {
       "store_id": "bug",
@@ -17,7 +17,7 @@
       "importer_text": "unverified",
       "sku": "99999-958-91",
       "barcodes": [],
-      "scraped_at": "2026-12-08 03:08"
+      "scraped_at": "2026-12-09 15:26"
     },
     {
       "store_id": "bug",
@@ -32,7 +32,7 @@
       "importer_text": "official",
       "sku": "99999-958-90",
       "barcodes": [],
-      "scraped_at": "2026-12-07"
+      "scraped_at": "2026-12-09 15:26"
     },
     {
       "store_id": "bug",
@@ -47,7 +47,7 @@
       "importer_text": "official",
       "sku": "99999-958-88",
       "barcodes": [],
-      "scraped_at": "2026-12-07"
+      "scraped_at": "2026-12-09 15:26"
     },
     {
       "store_id": "bug",
@@ -62,7 +62,7 @@
       "importer_text": "official",
       "sku": "99999-958-89",
       "barcodes": [],
-      "scraped_at": "2026-12-07"
+      "scraped_at": "2026-12-09 15:26"
     },
     {
       "store_id": "bug",
@@ -92,7 +92,7 @@
       "importer_text": "official",
       "sku": "99999-956-23",
       "barcodes": [],
-      "scraped_at": "2026-12-07"
+      "scraped_at": "2026-12-09 15:26"
     },
     {
       "store_id": "bug",
@@ -107,7 +107,7 @@
       "importer_text": "official",
       "sku": "99999-951-94",
       "barcodes": [],
-      "scraped_at": "2026-12-07"
+      "scraped_at": "2026-12-09 15:26"
     },
     {
       "store_id": "bug",
@@ -122,7 +122,7 @@
       "importer_text": "official",
       "sku": "99999-956-24",
       "barcodes": [],
-      "scraped_at": "2026-12-07"
+      "scraped_at": "2026-12-09 15:26"
     },
     {
       "store_id": "bug",
@@ -130,14 +130,14 @@
       "our_sku": "99999-958-73",
       "our_product_name": "מייצב לסמארטפון Osmo Mobile 8P AdvancedTracking Combo",
       "title": "מייצב Osmo Mobile 8P - Advanced Tracking Combo DJI",
-      "price": 799.0,
+      "price": 699.0,
       "url": "https://www.bug.co.il/brand/dji/osmo/mobile/8p/advanced/tracking/combo",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "99999-958-73",
       "barcodes": [],
-      "scraped_at": "2026-12-07"
+      "scraped_at": "2026-12-09 15:26"
     },
     {
       "store_id": "bug",
@@ -152,7 +152,7 @@
       "importer_text": "official",
       "sku": "99999-958-72",
       "barcodes": [],
-      "scraped_at": "2026-12-07"
+      "scraped_at": "2026-12-09 15:26"
     },
     {
       "store_id": "bug",
@@ -197,7 +197,7 @@
       "importer_text": "official",
       "sku": "99999-958-66",
       "barcodes": [],
-      "scraped_at": "2026-12-07"
+      "scraped_at": "2026-12-09 15:26"
     },
     {
       "store_id": "bug",
@@ -212,7 +212,7 @@
       "importer_text": "official",
       "sku": "99999-958-42",
       "barcodes": [],
-      "scraped_at": "2026-12-07"
+      "scraped_at": "2026-12-09 15:26"
     },
     {
       "store_id": "bug",
@@ -227,7 +227,7 @@
       "importer_text": "official",
       "sku": "99999-958-67",
       "barcodes": [],
-      "scraped_at": "2026-12-07"
+      "scraped_at": "2026-12-09 15:26"
     },
     {
       "store_id": "bug",
@@ -242,7 +242,7 @@
       "importer_text": "official",
       "sku": "99999-958-43",
       "barcodes": [],
-      "scraped_at": "2026-12-07"
+      "scraped_at": "2026-12-09 15:26"
     },
     {
       "store_id": "bug",
@@ -250,14 +250,14 @@
       "our_sku": "99999-958-40",
       "our_product_name": "רחפן – (DJI Avata 360 Motion Fly More Combo (DJI Goggles N3",
       "title": "רחפן Avata 360 Motion Fly More Combo DJI",
-      "price": 4399.0,
+      "price": 3499.0,
       "url": "https://www.bug.co.il/brand/dji/avata/360/motion/fly/more/combo",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "99999-958-40",
       "barcodes": [],
-      "scraped_at": "2026-12-07"
+      "scraped_at": "2026-12-09 15:26"
     },
     {
       "store_id": "bug",
@@ -272,7 +272,7 @@
       "importer_text": "official",
       "sku": "99999-958-45",
       "barcodes": [],
-      "scraped_at": "2026-12-07"
+      "scraped_at": "2026-12-09 15:26"
     },
     {
       "store_id": "bug",
@@ -280,14 +280,14 @@
       "our_sku": "99999-958-41",
       "our_product_name": "רחפן – (DJI Avata 360 Fly More Combo (DJI RC 2",
       "title": "רחפן Avata 360 Fly More Combo (DJI RC 2) DJI",
-      "price": 4399.0,
+      "price": 3499.0,
       "url": "https://www.bug.co.il/brand/dji/avata/360/fly/more/combo/dji/rc/2/",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "99999-958-41",
       "barcodes": [],
-      "scraped_at": "2026-12-07"
+      "scraped_at": "2026-12-09 04:30"
     },
     {
       "store_id": "bug",
@@ -317,7 +317,7 @@
       "importer_text": "official",
       "sku": "99999-958-44",
       "barcodes": [],
-      "scraped_at": "2026-12-07"
+      "scraped_at": "2026-12-09 15:26"
     },
     {
       "store_id": "bug",
@@ -332,7 +332,7 @@
       "importer_text": "official",
       "sku": "99999-955-06",
       "barcodes": [],
-      "scraped_at": "2026-12-07"
+      "scraped_at": "2026-12-09 15:26"
     },
     {
       "store_id": "bug",
@@ -347,7 +347,7 @@
       "importer_text": "official",
       "sku": "99999-952-78",
       "barcodes": [],
-      "scraped_at": "2026-12-07"
+      "scraped_at": "2026-12-09 15:26"
     },
     {
       "store_id": "bug",
@@ -362,7 +362,7 @@
       "importer_text": "official",
       "sku": "99999-955-11",
       "barcodes": [],
-      "scraped_at": "2026-12-07"
+      "scraped_at": "2026-12-09 15:26"
     },
     {
       "store_id": "bug",
@@ -377,7 +377,7 @@
       "importer_text": "official",
       "sku": "99999-955-16",
       "barcodes": [],
-      "scraped_at": "2026-12-07"
+      "scraped_at": "2026-12-09 15:26"
     },
     {
       "store_id": "bug",
@@ -392,7 +392,7 @@
       "importer_text": "official",
       "sku": "99999-955-10",
       "barcodes": [],
-      "scraped_at": "2026-12-07"
+      "scraped_at": "2026-12-09 15:26"
     },
     {
       "store_id": "bug",
@@ -407,7 +407,7 @@
       "importer_text": "official",
       "sku": "99999-955-15",
       "barcodes": [],
-      "scraped_at": "2026-12-07"
+      "scraped_at": "2026-12-09 15:26"
     },
     {
       "store_id": "bug",
@@ -415,14 +415,14 @@
       "our_sku": "99999-955-09",
       "our_product_name": "מייצב OSMO   MOBILE 8",
       "title": "מייצב Osmo Mobile 8 DJI",
-      "price": 599.0,
+      "price": 499.0,
       "url": "https://www.bug.co.il/brand/dji/osmo/mobile/8",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "99999-955-09",
       "barcodes": [],
-      "scraped_at": "2026-12-08 14:17"
+      "scraped_at": "2026-12-09 15:26"
     },
     {
       "store_id": "bug",
@@ -437,7 +437,7 @@
       "importer_text": "official",
       "sku": "99999-955-17",
       "barcodes": [],
-      "scraped_at": "2026-12-08 03:08"
+      "scraped_at": "2026-12-09 15:26"
     },
     {
       "store_id": "bug",
@@ -452,7 +452,7 @@
       "importer_text": "official",
       "sku": "99999-955-18",
       "barcodes": [],
-      "scraped_at": "2026-12-08 03:08"
+      "scraped_at": "2026-12-09 15:26"
     },
     {
       "store_id": "bug",
@@ -467,7 +467,7 @@
       "importer_text": "official",
       "sku": "99999-954-12",
       "barcodes": [],
-      "scraped_at": "2026-12-08 08:15"
+      "scraped_at": "2026-12-09 15:26"
     },
     {
       "store_id": "bug",
@@ -482,7 +482,7 @@
       "importer_text": "official",
       "sku": "99999-955-04",
       "barcodes": [],
-      "scraped_at": "2026-12-08 04:09"
+      "scraped_at": "2026-12-09 15:26"
     },
     {
       "store_id": "bug",
@@ -490,14 +490,14 @@
       "our_sku": "99999-955-05",
       "our_product_name": "DJI Mini 5 Pro Fly More Combo Plus",
       "title": "רחפן Mini 5 Pro Fly More Combo Plus DJI",
-      "price": 4799.0,
+      "price": 3999.0,
       "url": "https://www.bug.co.il/brand/dji/mini/5/pro/fly/more/combo/plus",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "99999-955-05",
       "barcodes": [],
-      "scraped_at": "2026-12-08 02:08"
+      "scraped_at": "2026-12-09 15:26"
     },
     {
       "store_id": "bug",
@@ -512,7 +512,7 @@
       "importer_text": "official",
       "sku": "99999-954-11",
       "barcodes": [],
-      "scraped_at": "2026-12-08 08:15"
+      "scraped_at": "2026-12-09 15:26"
     },
     {
       "store_id": "bug",
@@ -520,14 +520,14 @@
       "our_sku": "99999-954-01",
       "our_product_name": "DJI Osmo 360 Adventure Combo",
       "title": "מצלמה Osmo 360 Adventure Combo DJI",
-      "price": 2349.0,
+      "price": 1499.0,
       "url": "https://www.bug.co.il/brand/dji/osmo/360/adventure/combo",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "99999-954-01",
       "barcodes": [],
-      "scraped_at": "2026-12-08 03:08"
+      "scraped_at": "2026-12-09 15:26"
     },
     {
       "store_id": "bug",
@@ -535,14 +535,14 @@
       "our_sku": "99999-952-79",
       "our_product_name": "DJI Osmo 360",
       "title": "מצלמה Osmo 360 Standard Combo DJI",
-      "price": 1749.0,
+      "price": 899.0,
       "url": "https://www.bug.co.il/brand/dji/osmo/360/standard/combo",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "99999-952-79",
       "barcodes": [],
-      "scraped_at": "2026-12-08 04:09"
+      "scraped_at": "2026-12-09 15:26"
     },
     {
       "store_id": "bug",
@@ -557,7 +557,7 @@
       "importer_text": "official",
       "sku": "99999-952-76",
       "barcodes": [],
-      "scraped_at": "2026-12-08 02:08"
+      "scraped_at": "2026-12-09 15:26"
     },
     {
       "store_id": "bug",
@@ -572,7 +572,7 @@
       "importer_text": "official",
       "sku": "99999-952-77",
       "barcodes": [],
-      "scraped_at": "2026-12-08 02:08"
+      "scraped_at": "2026-12-09 15:26"
     },
     {
       "store_id": "bug",
@@ -580,14 +580,14 @@
       "our_sku": "99999-951-91",
       "our_product_name": "מייצב Osmo Mobile 7",
       "title": "מייצב Osmo Mobile 7 DJI",
-      "price": 279.0,
+      "price": 329.0,
       "url": "https://www.bug.co.il/brand/dji/osmo/mobile/7",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "99999-951-91",
       "barcodes": [],
-      "scraped_at": "2026-11-30 10:15"
+      "scraped_at": "2026-12-09 15:26"
     },
     {
       "store_id": "bug",
@@ -595,14 +595,14 @@
       "our_sku": "99999-951-92",
       "our_product_name": "מייצב Osmo Mobile 7P",
       "title": "מייצב Osmo Mobile 7P DJI",
-      "price": 364.0,
+      "price": 429.0,
       "url": "https://www.bug.co.il/brand/dji/osmo/mobile/7p",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "99999-951-92",
       "barcodes": [],
-      "scraped_at": "2026-11-30 09:14"
+      "scraped_at": "2026-12-09 15:26"
     },
     {
       "store_id": "bug",
@@ -617,7 +617,7 @@
       "importer_text": "official",
       "sku": "99999-601-16",
       "barcodes": [],
-      "scraped_at": "2026-12-08 02:08"
+      "scraped_at": "2026-12-09 15:26"
     },
     {
       "store_id": "bug",
@@ -625,14 +625,14 @@
       "our_sku": "99999-951-66",
       "our_product_name": "רחפן DJI Flip Fly More Combo",
       "title": "רחפן Flip Fly More Combo DJI",
-      "price": 3399.0,
+      "price": 1999.0,
       "url": "https://www.bug.co.il/brand/dji/flip/fly/more/combo",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "99999-951-66",
       "barcodes": [],
-      "scraped_at": "2026-12-08 03:08"
+      "scraped_at": "2026-12-09 15:26"
     },
     {
       "store_id": "bug",
@@ -647,7 +647,7 @@
       "importer_text": "official",
       "sku": "99999-951-67",
       "barcodes": [],
-      "scraped_at": "2026-12-08 03:08"
+      "scraped_at": "2026-12-09 15:26"
     },
     {
       "store_id": "bug",
@@ -677,7 +677,7 @@
       "importer_text": "official",
       "sku": "99999-601-12",
       "barcodes": [],
-      "scraped_at": "2026-12-08 04:09"
+      "scraped_at": "2026-12-09 15:26"
     },
     {
       "store_id": "bug",
@@ -692,7 +692,7 @@
       "importer_text": "official",
       "sku": "99999-600-68",
       "barcodes": [],
-      "scraped_at": "2026-12-08 04:09"
+      "scraped_at": "2026-12-09 15:26"
     },
     {
       "store_id": "bug",
@@ -707,7 +707,7 @@
       "importer_text": "official",
       "sku": "99999-600-59",
       "barcodes": [],
-      "scraped_at": "2026-12-08 03:08"
+      "scraped_at": "2026-12-09 15:26"
     },
     {
       "store_id": "bug",
@@ -722,7 +722,7 @@
       "importer_text": "official",
       "sku": "99999-488-91",
       "barcodes": [],
-      "scraped_at": "2026-12-08 08:15"
+      "scraped_at": "2026-12-09 15:26"
     },
     {
       "store_id": "bug",
@@ -820,14 +820,14 @@
       "our_sku": "90904-911-30",
       "our_product_name": "מקלדת גיימינג מכנית K70 CORE TKL RGB קצרה",
       "title": "קורסר - Corsair מקלדת מכנית קצרה K70 Core Tkl RGB",
-      "price": 319.0,
+      "price": 589.0,
       "url": "https://www.bug.co.il/brand/corsair/k70/core/tkl/rgb",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "90904-911-30",
       "barcodes": [],
-      "scraped_at": "2026-11-30 09:14"
+      "scraped_at": "2026-12-09 19:26"
     },
     {
       "store_id": "bug",
@@ -842,7 +842,7 @@
       "importer_text": "official",
       "sku": "91000-002-27",
       "barcodes": [],
-      "scraped_at": "2026-12-08 05:11"
+      "scraped_at": "2026-12-09 19:25"
     },
     {
       "store_id": "bug",
@@ -1037,7 +1037,7 @@
       "importer_text": "official",
       "sku": "99999-958-74",
       "barcodes": [],
-      "scraped_at": "2026-12-07"
+      "scraped_at": "2026-12-09 15:26"
     },
     {
       "store_id": "bug",
@@ -1562,7 +1562,7 @@
       "importer_text": "unverified",
       "sku": "36206-346-34",
       "barcodes": [],
-      "scraped_at": "2026-12-08 11:17"
+      "scraped_at": "2026-12-09 08:21"
     },
     {
       "store_id": "bug",
@@ -1592,7 +1592,7 @@
       "importer_text": "official",
       "sku": "99317-000-62",
       "barcodes": [],
-      "scraped_at": "2026-12-07"
+      "scraped_at": "2026-12-09 19:25"
     },
     {
       "store_id": "bug",
@@ -1937,7 +1937,7 @@
       "importer_text": "official",
       "sku": "99218-001-03",
       "barcodes": [],
-      "scraped_at": "2026-12-08 10:17"
+      "scraped_at": "2026-12-09 19:25"
     },
     {
       "store_id": "bug",
@@ -1952,7 +1952,7 @@
       "importer_text": "official",
       "sku": "99218-001-01",
       "barcodes": [],
-      "scraped_at": "2026-12-08 10:17"
+      "scraped_at": "2026-12-09 19:25"
     },
     {
       "store_id": "bug",
@@ -2050,14 +2050,14 @@
       "our_sku": "90904-112-95",
       "our_product_name": "אוזניות גיימינג אלחוטיות CORSAIR HS80 MAX WIRELESS",
       "title": "אוזניות גיימינג אלחוטיות HS80 MAX WIRELESS - שחור קורסר - Corsair",
-      "price": 699.0,
+      "price": 1099.0,
       "url": "https://www.bug.co.il/brand/corsair/hs80/max/wireless/black",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "90904-112-95",
       "barcodes": [],
-      "scraped_at": "2026-11-30 08:14"
+      "scraped_at": "2026-12-09 19:26"
     },
     {
       "store_id": "bug",
@@ -2065,14 +2065,14 @@
       "our_sku": "90904-112-96",
       "our_product_name": "אוזניות גיימינג אלחוטיות CORSAIR HS80 MAX WIRELESS White",
       "title": "אוזניות גיימינג אלחוטיות HS80 MAX WIRELESS - לבן קורסר - Corsair",
-      "price": 699.0,
+      "price": 1099.0,
       "url": "https://www.bug.co.il/brand/corsair/hs80/max/wireless/",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "90904-112-96",
       "barcodes": [],
-      "scraped_at": "2026-11-30 08:14"
+      "scraped_at": "2026-12-09 19:26"
     },
     {
       "store_id": "bug",
@@ -2352,12 +2352,12 @@
       "title": "מייצב Osmo Pocket 3 די ג'יי איי - DJI",
       "price": 1699.0,
       "url": "https://www.bug.co.il/brand/dji/osmo/pocket/3",
-      "in_stock": false,
+      "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "99999-600-67",
       "barcodes": [],
-      "scraped_at": "2026-12-08 04:09"
+      "scraped_at": "2026-12-09 15:26"
     },
     {
       "store_id": "bug",
@@ -2592,12 +2592,12 @@
       "title": "די ג'יי איי - DJI רחפן Air 3",
       "price": 3999.0,
       "url": "https://www.bug.co.il/brand/dji/drone/air/3",
-      "in_stock": false,
+      "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "99999-600-49",
       "barcodes": [],
-      "scraped_at": "2026-12-08 03:08"
+      "scraped_at": "2026-12-09 15:26"
     },
     {
       "store_id": "bug",
@@ -2672,7 +2672,7 @@
       "importer_text": "official",
       "sku": "77001-001-98",
       "barcodes": [],
-      "scraped_at": "2026-12-08 14:17"
+      "scraped_at": "2026-12-09 08:21"
     },
     {
       "store_id": "bug",
@@ -2747,7 +2747,7 @@
       "importer_text": "official",
       "sku": "99216-008-22",
       "barcodes": [],
-      "scraped_at": "2026-12-08 15:17"
+      "scraped_at": "2026-12-09 10:23"
     },
     {
       "store_id": "bug",
@@ -2762,7 +2762,7 @@
       "importer_text": "official",
       "sku": "99216-008-23",
       "barcodes": [],
-      "scraped_at": "2026-12-08 13:18"
+      "scraped_at": "2026-12-09 10:23"
     },
     {
       "store_id": "bug",
@@ -2867,7 +2867,7 @@
       "importer_text": "official",
       "sku": "99999-020-91",
       "barcodes": [],
-      "scraped_at": "2026-12-04T08:42:00+02:00"
+      "scraped_at": "2026-12-09 15:26"
     },
     {
       "store_id": "bug",
@@ -2882,7 +2882,7 @@
       "importer_text": "official",
       "sku": "90902-801-78",
       "barcodes": [],
-      "scraped_at": "2026-12-08 12:19"
+      "scraped_at": "2026-12-09 09:24"
     },
     {
       "store_id": "bug",
@@ -3092,7 +3092,7 @@
       "importer_text": "official",
       "sku": "90909-124-05",
       "barcodes": [],
-      "scraped_at": "2026-12-08 11:17"
+      "scraped_at": "2026-12-09 08:21"
     },
     {
       "store_id": "bug",
@@ -3107,7 +3107,7 @@
       "importer_text": "official",
       "sku": "99216-008-28",
       "barcodes": [],
-      "scraped_at": "2026-12-09 03:20"
+      "scraped_at": "2026-12-09 12:24"
     },
     {
       "store_id": "bug",
@@ -3167,7 +3167,7 @@
       "importer_text": "official",
       "sku": "99700-900-57",
       "barcodes": [],
-      "scraped_at": "2026-12-08 09:15"
+      "scraped_at": "2026-12-09 12:24"
     },
     {
       "store_id": "bug",
@@ -3182,7 +3182,7 @@
       "importer_text": "official",
       "sku": "99700-900-58",
       "barcodes": [],
-      "scraped_at": "2026-12-08 09:15"
+      "scraped_at": "2026-12-09 12:24"
     },
     {
       "store_id": "bug",
@@ -3197,7 +3197,7 @@
       "importer_text": "official",
       "sku": "99700-900-61",
       "barcodes": [],
-      "scraped_at": "2026-12-08 07:13"
+      "scraped_at": "2026-12-09 10:23"
     },
     {
       "store_id": "bug",
@@ -3212,7 +3212,7 @@
       "importer_text": "official",
       "sku": "99700-900-62",
       "barcodes": [],
-      "scraped_at": "2026-12-08 07:13"
+      "scraped_at": "2026-12-09 10:23"
     },
     {
       "store_id": "bug",
@@ -3542,7 +3542,7 @@
       "importer_text": "official",
       "sku": "99216-008-21",
       "barcodes": [],
-      "scraped_at": "2026-12-08 13:18"
+      "scraped_at": "2026-12-09 09:24"
     },
     {
       "store_id": "bug",
@@ -3557,7 +3557,7 @@
       "importer_text": "official",
       "sku": "77000-000-77",
       "barcodes": [],
-      "scraped_at": "2026-12-08 13:18"
+      "scraped_at": "2026-12-09 09:24"
     },
     {
       "store_id": "bug",
@@ -3572,7 +3572,7 @@
       "importer_text": "official",
       "sku": "81000-201-04",
       "barcodes": [],
-      "scraped_at": "2026-12-08 13:18"
+      "scraped_at": "2026-12-09 05:21"
     },
     {
       "store_id": "bug",
@@ -3587,7 +3587,7 @@
       "importer_text": "official",
       "sku": "77001-001-99",
       "barcodes": [],
-      "scraped_at": "2026-12-08 16:19"
+      "scraped_at": "2026-12-09 06:21"
     },
     {
       "store_id": "bug",
@@ -3647,7 +3647,7 @@
       "importer_text": "official",
       "sku": "91000-002-22",
       "barcodes": [],
-      "scraped_at": "2026-12-08 21:25"
+      "scraped_at": "2026-12-09 05:21"
     },
     {
       "store_id": "bug",
@@ -3677,7 +3677,7 @@
       "importer_text": "official",
       "sku": "99218-001-34",
       "barcodes": [],
-      "scraped_at": "2026-12-08 21:25"
+      "scraped_at": "2026-12-09 06:21"
     },
     {
       "store_id": "bug",
@@ -3692,7 +3692,7 @@
       "importer_text": "unverified",
       "sku": "99218-000-12",
       "barcodes": [],
-      "scraped_at": "2026-12-08 22:19"
+      "scraped_at": "2026-12-09 06:21"
     },
     {
       "store_id": "bug",
@@ -3707,7 +3707,7 @@
       "importer_text": "official",
       "sku": "99218-001-35",
       "barcodes": [],
-      "scraped_at": "2026-12-08 22:19"
+      "scraped_at": "2026-12-09 08:21"
     },
     {
       "store_id": "bug",
@@ -3723,6 +3723,171 @@
       "sku": "99219-000-13",
       "barcodes": [],
       "scraped_at": "2026-12-08 22:19"
+    },
+    {
+      "store_id": "bug",
+      "store_name": "באג (Bug)",
+      "our_sku": "99216-008-25",
+      "our_product_name": "פח רגלית חצי עיגול 55 ליטר HANNA לבן מט – מבית EKO",
+      "title": "פח רגלית חצי עיגול HANNA EK6221 55L לבן אקו - EKO",
+      "price": 329.0,
+      "url": "https://www.bug.co.il/brand/eko/hanna/55l/white",
+      "in_stock": true,
+      "importer_status": "unverified",
+      "importer_text": "unverified",
+      "sku": "99216-008-25",
+      "barcodes": [],
+      "scraped_at": "2026-12-09 07:22"
+    },
+    {
+      "store_id": "bug",
+      "store_name": "באג (Bug)",
+      "our_sku": "99226-000-01",
+      "our_product_name": "Jackery Explorer 240",
+      "title": "תחנת כוח ניידת Explorer 240 Jackery",
+      "price": 1499.0,
+      "url": "https://www.bug.co.il/brand/jackery/explorer/240",
+      "in_stock": true,
+      "importer_status": "unverified",
+      "importer_text": "unverified",
+      "sku": "99226-000-01",
+      "barcodes": [],
+      "scraped_at": "2026-12-09 07:22"
+    },
+    {
+      "store_id": "bug",
+      "store_name": "באג (Bug)",
+      "our_sku": "99226-000-04",
+      "our_product_name": "פאנל טעינה סולארית  JACKERY 100W",
+      "title": "פאנל סולארי SolarSaga 100W Jackery",
+      "price": 1989.0,
+      "url": "https://www.bug.co.il/brand/jackery/solarsaga/100w",
+      "in_stock": true,
+      "importer_status": "unverified",
+      "importer_text": "unverified",
+      "sku": "99226-000-04",
+      "barcodes": [],
+      "scraped_at": "2026-12-09 07:22"
+    },
+    {
+      "store_id": "bug",
+      "store_name": "באג (Bug)",
+      "our_sku": "99226-000-17",
+      "our_product_name": "פאנל טעינה סולארית  JACKERY 200W",
+      "title": "פאנל טעינה סולארית 200W Jackery SolarSaga",
+      "price": 3989.0,
+      "url": "https://www.bug.co.il/brand/jackery/solarsaga/200w",
+      "in_stock": true,
+      "importer_status": "unverified",
+      "importer_text": "unverified",
+      "sku": "99226-000-17",
+      "barcodes": [],
+      "scraped_at": "2026-12-09 07:22"
+    },
+    {
+      "store_id": "bug",
+      "store_name": "באג (Bug)",
+      "our_sku": "99226-000-36",
+      "our_product_name": "פאנל סולארי Jackery solarsaga 80W",
+      "title": "פאנל סולארי נייד SolarSaga 80W Jackery",
+      "price": 1079.0,
+      "url": "https://www.bug.co.il/brand/jackery/protable/solar/panel/solarsaga/80w",
+      "in_stock": true,
+      "importer_status": "unverified",
+      "importer_text": "unverified",
+      "sku": "99226-000-36",
+      "barcodes": [],
+      "scraped_at": "2026-12-09 07:22"
+    },
+    {
+      "store_id": "bug",
+      "store_name": "באג (Bug)",
+      "our_sku": "99226-000-33",
+      "our_product_name": "סוללת הרחבה Jackery 1000 Plus",
+      "title": "סוללת הרחבה Explorer 1000 Plus 1264WH Jackery",
+      "price": 4290.0,
+      "url": "https://www.bug.co.il/brand/jackery/explorer/1000/plus/1264wh",
+      "in_stock": true,
+      "importer_status": "unverified",
+      "importer_text": "unverified",
+      "sku": "99226-000-33",
+      "barcodes": [],
+      "scraped_at": "2026-12-09 07:22"
+    },
+    {
+      "store_id": "bug",
+      "store_name": "באג (Bug)",
+      "our_sku": "77000-001-47",
+      "our_product_name": "ג'קוזי דגם CARLTON M-CA062",
+      "title": "אמבט בבל +Carlton M-CA062 JET MSPA",
+      "price": 2799.0,
+      "url": "https://www.bug.co.il/brand/mspa/22/carlton/m/ca062/jet/plus",
+      "in_stock": true,
+      "importer_status": "official",
+      "importer_text": "official",
+      "sku": "77000-001-47",
+      "barcodes": [],
+      "scraped_at": "2026-12-09 07:22"
+    },
+    {
+      "store_id": "bug",
+      "store_name": "באג (Bug)",
+      "our_sku": "77000-000-95",
+      "our_product_name": "ג’קוזי ל-6 אנשים C-TE062 TEKAPO מסדרת COMFORT היוקרתית!",
+      "title": "ג'קוזי 6 אנשים Comfort Tekapo C-TE062 MSPA",
+      "price": 1999.0,
+      "url": "https://www.bug.co.il/brand/mspa/6/comfort/tekapo/cte062",
+      "in_stock": true,
+      "importer_status": "unverified",
+      "importer_text": "unverified",
+      "sku": "77000-000-95",
+      "barcodes": [],
+      "scraped_at": "2026-12-09 07:22"
+    },
+    {
+      "store_id": "bug",
+      "store_name": "באג (Bug)",
+      "our_sku": "77001-002-02",
+      "our_product_name": "ג'קוזי מתנפח Cloud LR062-NA מבית MSpa – מתאים ל־6 אנשים",
+      "title": "ג'קוזי מתנפח Cloud LR062-NA MSPA",
+      "price": 1799.0,
+      "url": "https://www.bug.co.il/brand/mspa/cloud/lr062/na",
+      "in_stock": true,
+      "importer_status": "unverified",
+      "importer_text": "unverified",
+      "sku": "77001-002-02",
+      "barcodes": [],
+      "scraped_at": "2026-12-09 07:22"
+    },
+    {
+      "store_id": "bug",
+      "store_name": "באג (Bug)",
+      "our_sku": "77001-002-03",
+      "our_product_name": "ג'קוזי מרובע מסדרת FRAME דגם OSLO Aero PLUS מבית MSPA F-OS063WAP",
+      "title": "ג'קוזי מרובע FRAME OSLO Aero PLUS F-OS063WAP MSPA",
+      "price": 14990.0,
+      "url": "https://www.bug.co.il/brand/mspa/oslo/aero/plus/f/os063wap",
+      "in_stock": true,
+      "importer_status": "official",
+      "importer_text": "official",
+      "sku": "77001-002-03",
+      "barcodes": [],
+      "scraped_at": "2026-12-09 07:22"
+    },
+    {
+      "store_id": "bug",
+      "store_name": "באג (Bug)",
+      "our_sku": "77001-002-05",
+      "our_product_name": "ג'קוזי עגול מסדרת FRAME דגם DENVER F-DE066W מבית MSPA",
+      "title": "ג'קוזי עגול FRAME DENVER F-DE066W MSPA",
+      "price": 14990.0,
+      "url": "https://www.bug.co.il/brand/mspa/frame/denver/f/de066w",
+      "in_stock": true,
+      "importer_status": "official",
+      "importer_text": "official",
+      "sku": "77001-002-05",
+      "barcodes": [],
+      "scraped_at": "2026-12-09 07:22"
     }
   ]
 }

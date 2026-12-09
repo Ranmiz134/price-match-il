@@ -1,7 +1,7 @@
 {
   "store_id": "sheet_ace",
   "store_name": "ACE",
-  "last_ok_at": "2026-12-09T02:27:32.321144+00:00",
+  "last_ok_at": "2026-12-09T17:29:57.604806+00:00",
   "count": 105,
   "items": [
     {
@@ -392,7 +392,7 @@
       "importer_text": "official",
       "sku": "99216-011-07",
       "barcodes": [],
-      "scraped_at": "2026-12-08 11:17"
+      "scraped_at": "2026-12-09 10:23"
     },
     {
       "store_id": "ace",
@@ -407,7 +407,7 @@
       "importer_text": "official",
       "sku": "99216-001-06",
       "barcodes": [],
-      "scraped_at": "2026-12-08 11:17"
+      "scraped_at": "2026-12-09 10:23"
     },
     {
       "store_id": "ace",
@@ -437,7 +437,7 @@
       "importer_text": "official",
       "sku": "99219-000-15",
       "barcodes": [],
-      "scraped_at": "2026-12-08 17:18"
+      "scraped_at": "2026-12-09 16:24"
     },
     {
       "store_id": "ace",
@@ -467,7 +467,7 @@
       "importer_text": "official",
       "sku": "99219-001-15",
       "barcodes": [],
-      "scraped_at": "2026-12-08 09:15"
+      "scraped_at": "2026-12-09 08:21"
     },
     {
       "store_id": "ace",
@@ -482,7 +482,7 @@
       "importer_text": "official",
       "sku": "99219-001-19",
       "barcodes": [],
-      "scraped_at": "2026-12-08 06:13"
+      "scraped_at": "2026-12-09 06:21"
     },
     {
       "store_id": "ace",
@@ -497,7 +497,7 @@
       "importer_text": "official",
       "sku": "99219-001-20",
       "barcodes": [],
-      "scraped_at": "2026-12-08 07:13"
+      "scraped_at": "2026-12-09 06:21"
     },
     {
       "store_id": "ace",
@@ -512,7 +512,7 @@
       "importer_text": "official",
       "sku": "99219-001-16",
       "barcodes": [],
-      "scraped_at": "2026-12-08 07:13"
+      "scraped_at": "2026-12-09 06:21"
     },
     {
       "store_id": "ace",
@@ -557,7 +557,7 @@
       "importer_text": "official",
       "sku": "99216-008-25",
       "barcodes": [],
-      "scraped_at": "2026-12-08 14:17"
+      "scraped_at": "2026-12-09 13:24"
     },
     {
       "store_id": "ace",
@@ -572,7 +572,7 @@
       "importer_text": "official",
       "sku": "99219-000-03",
       "barcodes": [],
-      "scraped_at": "2026-12-08 15:17"
+      "scraped_at": "2026-12-09 16:24"
     },
     {
       "store_id": "ace",
@@ -587,7 +587,7 @@
       "importer_text": "official",
       "sku": "99219-000-12",
       "barcodes": [],
-      "scraped_at": "2026-12-08 15:17"
+      "scraped_at": "2026-12-09 16:24"
     },
     {
       "store_id": "ace",
@@ -887,7 +887,7 @@
       "importer_text": "official",
       "sku": "99226-000-47",
       "barcodes": [],
-      "scraped_at": "2026-12-05T03:52:00+02:00"
+      "scraped_at": "2026-12-09 18:25"
     },
     {
       "store_id": "ace",
@@ -902,7 +902,7 @@
       "importer_text": "official",
       "sku": "99226-000-01",
       "barcodes": [],
-      "scraped_at": "2026-12-05T03:52:00+02:00"
+      "scraped_at": "2026-12-09 18:25"
     },
     {
       "store_id": "ace",
@@ -917,7 +917,7 @@
       "importer_text": "official",
       "sku": "99227-300-05",
       "barcodes": [],
-      "scraped_at": "2026-12-05T03:52:00+02:00"
+      "scraped_at": "2026-12-09 18:25"
     },
     {
       "store_id": "ace",
@@ -932,7 +932,7 @@
       "importer_text": "official",
       "sku": "88100-388-40",
       "barcodes": [],
-      "scraped_at": "2026-12-05T03:52:00+02:00"
+      "scraped_at": "2026-12-09 18:25"
     },
     {
       "store_id": "ace",
@@ -940,14 +940,14 @@
       "our_sku": "80803-001-07",
       "our_product_name": "Creality Falcon2 Pro 60W מכשיר חריטת לייזר",
       "title": "Creality Falcon2 Pro 60W מכשיר חריטת לייזר",
-      "price": 9099.0,
+      "price": 13999.0,
       "url": "https://www.ace.co.il/4467376",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "80803-001-07",
       "barcodes": [],
-      "scraped_at": "2026-12-05T03:52:00+02:00"
+      "scraped_at": "2026-12-09 18:25"
     },
     {
       "store_id": "ace",
@@ -985,14 +985,14 @@
       "our_sku": "81000-005-01",
       "our_product_name": "מסך LED בגודל '24 דגם MD24IST מבית MIRACASE",
       "title": "MIRACASE MD24IST מסך LED בגודל 24",
-      "price": 499.0,
+      "price": 399.0,
       "url": "https://www.ace.co.il/4492939",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "81000-005-01",
       "barcodes": [],
-      "scraped_at": "2026-12-08 13:18"
+      "scraped_at": "2026-12-09 13:24"
     },
     {
       "store_id": "ace",
@@ -1000,14 +1000,14 @@
       "our_sku": "91000-002-14",
       "our_product_name": "מושב עם גב רשת MPMS400 מבית MIRACASE",
       "title": "MIRACASE MPMS400 מושב עם גב רשת",
-      "price": 990.0,
+      "price": 800.0,
       "url": "https://www.ace.co.il/4476252",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "91000-002-14",
       "barcodes": [],
-      "scraped_at": "2026-12-08 10:17"
+      "scraped_at": "2026-12-09 09:24"
     },
     {
       "store_id": "ace",
@@ -1067,7 +1067,7 @@
       "importer_text": "official",
       "sku": "77001-001-92",
       "barcodes": [],
-      "scraped_at": "2026-12-08 17:18"
+      "scraped_at": "2026-12-09 08:21"
     },
     {
       "store_id": "ace",
@@ -1202,7 +1202,7 @@
       "importer_text": "official",
       "sku": "77001-001-98",
       "barcodes": [],
-      "scraped_at": "2026-12-08 14:17"
+      "scraped_at": "2026-12-09 08:21"
     },
     {
       "store_id": "ace",
@@ -1277,7 +1277,7 @@
       "importer_text": "official",
       "sku": "99607-870-26",
       "barcodes": [],
-      "scraped_at": "2026-12-08 11:17"
+      "scraped_at": "2026-12-09 12:24"
     },
     {
       "store_id": "ace",
@@ -1292,7 +1292,7 @@
       "importer_text": "official",
       "sku": "99607-870-25",
       "barcodes": [],
-      "scraped_at": "2026-12-08 10:17"
+      "scraped_at": "2026-12-09 10:23"
     },
     {
       "store_id": "ace",
@@ -1307,7 +1307,7 @@
       "importer_text": "official",
       "sku": "99607-870-16",
       "barcodes": [],
-      "scraped_at": "2026-12-08 13:18"
+      "scraped_at": "2026-12-09 12:24"
     },
     {
       "store_id": "ace",
@@ -1322,7 +1322,7 @@
       "importer_text": "official",
       "sku": "55555-014-01",
       "barcodes": [],
-      "scraped_at": "2026-12-08 15:17"
+      "scraped_at": "2026-12-09 14:24"
     },
     {
       "store_id": "ace",
@@ -1397,7 +1397,7 @@
       "importer_text": "official",
       "sku": "55555-160-05",
       "barcodes": [],
-      "scraped_at": "2026-12-08 10:17"
+      "scraped_at": "2026-12-09 09:24"
     },
     {
       "store_id": "ace",
@@ -1412,7 +1412,7 @@
       "importer_text": "official",
       "sku": "55555-180-04",
       "barcodes": [],
-      "scraped_at": "2026-12-08 13:18"
+      "scraped_at": "2026-12-09 12:24"
     },
     {
       "store_id": "ace",
@@ -1427,7 +1427,7 @@
       "importer_text": "official",
       "sku": "55555-150-03",
       "barcodes": [],
-      "scraped_at": "2026-12-08 14:17"
+      "scraped_at": "2026-12-09 13:24"
     },
     {
       "store_id": "ace",
@@ -1502,7 +1502,7 @@
       "importer_text": "official",
       "sku": "77001-003-09",
       "barcodes": [],
-      "scraped_at": "2026-12-08 18:19"
+      "scraped_at": "2026-12-09 09:24"
     },
     {
       "store_id": "ace",
@@ -1517,7 +1517,7 @@
       "importer_text": "official",
       "sku": "99219-000-14",
       "barcodes": [],
-      "scraped_at": "2026-12-08 18:19"
+      "scraped_at": "2026-12-09 17:25"
     },
     {
       "store_id": "ace",
@@ -1532,7 +1532,7 @@
       "importer_text": "official",
       "sku": "99700-900-34",
       "barcodes": [],
-      "scraped_at": "2026-12-08 19:23"
+      "scraped_at": "2026-12-09 14:24"
     },
     {
       "store_id": "ace",
@@ -1547,7 +1547,7 @@
       "importer_text": "unverified",
       "sku": "99216-008-26",
       "barcodes": [],
-      "scraped_at": "2026-12-08 19:23"
+      "scraped_at": "2026-12-09 14:24"
     },
     {
       "store_id": "ace",

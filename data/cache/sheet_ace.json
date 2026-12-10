@@ -1,7 +1,7 @@
 {
   "store_id": "sheet_ace",
   "store_name": "ACE",
-  "last_ok_at": "2026-12-10T02:24:27.274965+00:00",
+  "last_ok_at": "2026-12-10T19:02:36.686183+00:00",
   "count": 105,
   "items": [
     {
@@ -392,7 +392,7 @@
       "importer_text": "official",
       "sku": "99216-011-07",
       "barcodes": [],
-      "scraped_at": "2026-12-09 10:23"
+      "scraped_at": "2026-12-10 12:30"
     },
     {
       "store_id": "ace",
@@ -407,7 +407,7 @@
       "importer_text": "official",
       "sku": "99216-001-06",
       "barcodes": [],
-      "scraped_at": "2026-12-09 10:23"
+      "scraped_at": "2026-12-10 12:30"
     },
     {
       "store_id": "ace",
@@ -452,7 +452,7 @@
       "importer_text": "official",
       "sku": "91000-002-22",
       "barcodes": [],
-      "scraped_at": "2026-12-09 00:20"
+      "scraped_at": "2026-12-10 04:29"
     },
     {
       "store_id": "ace",
@@ -467,7 +467,7 @@
       "importer_text": "official",
       "sku": "99219-001-15",
       "barcodes": [],
-      "scraped_at": "2026-12-09 08:21"
+      "scraped_at": "2026-12-10 08:29"
     },
     {
       "store_id": "ace",
@@ -482,7 +482,7 @@
       "importer_text": "official",
       "sku": "99219-001-19",
       "barcodes": [],
-      "scraped_at": "2026-12-09 06:21"
+      "scraped_at": "2026-12-10 06:28"
     },
     {
       "store_id": "ace",
@@ -497,7 +497,7 @@
       "importer_text": "official",
       "sku": "99219-001-20",
       "barcodes": [],
-      "scraped_at": "2026-12-09 06:21"
+      "scraped_at": "2026-12-10 06:28"
     },
     {
       "store_id": "ace",
@@ -512,7 +512,7 @@
       "importer_text": "official",
       "sku": "99219-001-16",
       "barcodes": [],
-      "scraped_at": "2026-12-09 06:21"
+      "scraped_at": "2026-12-10 08:29"
     },
     {
       "store_id": "ace",
@@ -527,7 +527,7 @@
       "importer_text": "official",
       "sku": "99219-001-17",
       "barcodes": [],
-      "scraped_at": "2026-12-08 09:15"
+      "scraped_at": "2026-12-10 08:29"
     },
     {
       "store_id": "ace",
@@ -542,7 +542,7 @@
       "importer_text": "official",
       "sku": "99219-001-18",
       "barcodes": [],
-      "scraped_at": "2026-12-08 09:15"
+      "scraped_at": "2026-12-10 09:29"
     },
     {
       "store_id": "ace",
@@ -557,7 +557,7 @@
       "importer_text": "official",
       "sku": "99216-008-25",
       "barcodes": [],
-      "scraped_at": "2026-12-09 13:24"
+      "scraped_at": "2026-12-10 13:31"
     },
     {
       "store_id": "ace",
@@ -572,7 +572,7 @@
       "importer_text": "official",
       "sku": "99219-000-03",
       "barcodes": [],
-      "scraped_at": "2026-12-09 16:24"
+      "scraped_at": "2026-12-10 16:32"
     },
     {
       "store_id": "ace",
@@ -587,7 +587,7 @@
       "importer_text": "official",
       "sku": "99219-000-12",
       "barcodes": [],
-      "scraped_at": "2026-12-09 16:24"
+      "scraped_at": "2026-12-10 17:32"
     },
     {
       "store_id": "ace",
@@ -962,7 +962,7 @@
       "importer_text": "official",
       "sku": "37000-130-02",
       "barcodes": [],
-      "scraped_at": "2026-12-05T03:52:00+02:00"
+      "scraped_at": "2026-12-10 15:32"
     },
     {
       "store_id": "ace",
@@ -977,7 +977,7 @@
       "importer_text": "official",
       "sku": "10362-001-23",
       "barcodes": [],
-      "scraped_at": "2026-12-05T03:52:00+02:00"
+      "scraped_at": "2026-12-10 15:32"
     },
     {
       "store_id": "ace",
@@ -992,7 +992,7 @@
       "importer_text": "official",
       "sku": "81000-005-01",
       "barcodes": [],
-      "scraped_at": "2026-12-09 13:24"
+      "scraped_at": "2026-12-10 14:31"
     },
     {
       "store_id": "ace",
@@ -1007,7 +1007,7 @@
       "importer_text": "official",
       "sku": "91000-002-14",
       "barcodes": [],
-      "scraped_at": "2026-12-09 09:24"
+      "scraped_at": "2026-12-10 10:30"
     },
     {
       "store_id": "ace",
@@ -1022,7 +1022,7 @@
       "importer_text": "official",
       "sku": "90903-011-50",
       "barcodes": [],
-      "scraped_at": "2026-12-05T03:52:00+02:00"
+      "scraped_at": "2026-12-10 15:32"
     },
     {
       "store_id": "ace",
@@ -1037,7 +1037,7 @@
       "importer_text": "official",
       "sku": "90903-001-40",
       "barcodes": [],
-      "scraped_at": "2026-12-05T03:52:00+02:00"
+      "scraped_at": "2026-12-10 15:32"
     },
     {
       "store_id": "ace",
@@ -1052,7 +1052,7 @@
       "importer_text": "official",
       "sku": "90903-002-18",
       "barcodes": [],
-      "scraped_at": "2026-12-05T03:52:00+02:00"
+      "scraped_at": "2026-12-10 15:32"
     },
     {
       "store_id": "ace",
@@ -1067,7 +1067,7 @@
       "importer_text": "official",
       "sku": "77001-001-92",
       "barcodes": [],
-      "scraped_at": "2026-12-09 08:21"
+      "scraped_at": "2026-12-10 09:29"
     },
     {
       "store_id": "ace",
@@ -1082,7 +1082,7 @@
       "importer_text": "official",
       "sku": "77000-000-17",
       "barcodes": [],
-      "scraped_at": "2026-12-05T11:52:00+02:00"
+      "scraped_at": "2026-12-10 15:32"
     },
     {
       "store_id": "ace",
@@ -1097,7 +1097,7 @@
       "importer_text": "official",
       "sku": "77000-000-13",
       "barcodes": [],
-      "scraped_at": "2026-12-05T11:52:00+02:00"
+      "scraped_at": "2026-12-10 15:32"
     },
     {
       "store_id": "ace",
@@ -1112,7 +1112,7 @@
       "importer_text": "official",
       "sku": "77000-000-30",
       "barcodes": [],
-      "scraped_at": "2026-12-05T19:53:00+02:00"
+      "scraped_at": "2026-12-10 15:32"
     },
     {
       "store_id": "ace",
@@ -1150,14 +1150,14 @@
       "our_sku": "99218-001-34",
       "our_product_name": "מתקן מתנפח לגינה עולם המגלשות דגם MJ70 מבית MIRAJUMP",
       "title": "MIRAJUMP מבית MJ70 מתקן מתנפח לגינה עולם המגלשות דגם",
-      "price": 2499.0,
+      "price": 1499.0,
       "url": "https://www.ace.co.il/4498872",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "99218-001-34",
       "barcodes": [],
-      "scraped_at": "2026-12-08 06:13"
+      "scraped_at": "2026-12-10 05:29"
     },
     {
       "store_id": "ace",
@@ -1165,14 +1165,14 @@
       "our_sku": "99218-000-12",
       "our_product_name": "מתנפח לגינה-עולם הדינוזאוריםMJ05",
       "title": "MiraJump מבית MJ05 מתנפח לילדים דגם עולם הדינוזאורים",
-      "price": 3799.0,
+      "price": 1399.0,
       "url": "https://www.ace.co.il/4422717",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "99218-000-12",
       "barcodes": [],
-      "scraped_at": "2026-12-08 07:13"
+      "scraped_at": "2026-12-10 06:28"
     },
     {
       "store_id": "ace",
@@ -1180,14 +1180,14 @@
       "our_sku": "77001-001-99",
       "our_product_name": "סאפ AMgo 366PFS+מנוע סנפיר בצבע כחול מבית AQUA MARINA",
       "title": "AQUA MARINA מבית+AMgo 366PFS סאפ מנוע סנפיר בצבע כחול",
-      "price": 2999.0,
+      "price": 1599.0,
       "url": "https://www.ace.co.il/4491192",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "77001-001-99",
       "barcodes": [],
-      "scraped_at": "2026-12-08 06:13"
+      "scraped_at": "2026-12-10 05:29"
     },
     {
       "store_id": "ace",
@@ -1277,7 +1277,7 @@
       "importer_text": "official",
       "sku": "99607-870-26",
       "barcodes": [],
-      "scraped_at": "2026-12-09 12:24"
+      "scraped_at": "2026-12-10 12:30"
     },
     {
       "store_id": "ace",
@@ -1292,7 +1292,7 @@
       "importer_text": "official",
       "sku": "99607-870-25",
       "barcodes": [],
-      "scraped_at": "2026-12-09 10:23"
+      "scraped_at": "2026-12-10 10:30"
     },
     {
       "store_id": "ace",
@@ -1307,7 +1307,7 @@
       "importer_text": "official",
       "sku": "99607-870-16",
       "barcodes": [],
-      "scraped_at": "2026-12-09 12:24"
+      "scraped_at": "2026-12-10 13:31"
     },
     {
       "store_id": "ace",
@@ -1315,14 +1315,14 @@
       "our_sku": "55555-014-01",
       "our_product_name": "מכונת שטיפה MICHELIN בלחץ 110 באר מדגם MPX14E",
       "title": "Michelin MPX14E 110 Bar מכונת שטיפה בלחץ",
-      "price": 249.0,
+      "price": 239.0,
       "url": "https://www.ace.co.il/4432590",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "55555-014-01",
       "barcodes": [],
-      "scraped_at": "2026-12-09 14:24"
+      "scraped_at": "2026-12-10 16:32"
     },
     {
       "store_id": "ace",
@@ -1397,7 +1397,7 @@
       "importer_text": "official",
       "sku": "55555-160-05",
       "barcodes": [],
-      "scraped_at": "2026-12-09 09:24"
+      "scraped_at": "2026-12-10 10:30"
     },
     {
       "store_id": "ace",
@@ -1412,7 +1412,7 @@
       "importer_text": "official",
       "sku": "55555-180-04",
       "barcodes": [],
-      "scraped_at": "2026-12-09 12:24"
+      "scraped_at": "2026-12-10 13:31"
     },
     {
       "store_id": "ace",
@@ -1427,7 +1427,7 @@
       "importer_text": "official",
       "sku": "55555-150-03",
       "barcodes": [],
-      "scraped_at": "2026-12-09 13:24"
+      "scraped_at": "2026-12-10 14:31"
     },
     {
       "store_id": "ace",
@@ -1502,7 +1502,7 @@
       "importer_text": "official",
       "sku": "77001-003-09",
       "barcodes": [],
-      "scraped_at": "2026-12-09 09:24"
+      "scraped_at": "2026-12-10 09:29"
     },
     {
       "store_id": "ace",
@@ -1517,7 +1517,7 @@
       "importer_text": "official",
       "sku": "99219-000-14",
       "barcodes": [],
-      "scraped_at": "2026-12-09 17:25"
+      "scraped_at": "2026-12-10 17:32"
     },
     {
       "store_id": "ace",
@@ -1532,7 +1532,7 @@
       "importer_text": "official",
       "sku": "99700-900-34",
       "barcodes": [],
-      "scraped_at": "2026-12-09 14:24"
+      "scraped_at": "2026-12-10 14:31"
     },
     {
       "store_id": "ace",
@@ -1547,7 +1547,7 @@
       "importer_text": "unverified",
       "sku": "99216-008-26",
       "barcodes": [],
-      "scraped_at": "2026-12-09 14:24"
+      "scraped_at": "2026-12-10 16:32"
     },
     {
       "store_id": "ace",
@@ -1562,7 +1562,7 @@
       "importer_text": "official",
       "sku": "77000-001-47",
       "barcodes": [],
-      "scraped_at": "2026-12-09 00:20"
+      "scraped_at": "2026-12-10 04:29"
     },
     {
       "store_id": "ace",
@@ -1570,14 +1570,14 @@
       "our_sku": "77000-000-95",
       "our_product_name": "ג'קוזי מתנפח MSPA דגם Tekapo",
       "title": "Mspa מבית Tekapo Comfort CTE062 ג'קוזי 6 מקומות דגם  - ACE",
-      "price": 5690.0,
+      "price": 1899.0,
       "url": "https://www.ace.co.il/4422558",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "77000-000-95",
       "barcodes": [],
-      "scraped_at": "2026-12-08 20:19"
+      "scraped_at": "2026-12-10 05:29"
     }
   ]
 }

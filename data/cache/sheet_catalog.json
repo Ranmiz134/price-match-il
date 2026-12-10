@@ -1,7 +1,7 @@
 {
   "store_id": "sheet_catalog",
   "store_name": "DJI / בנדא (Sheets)",
-  "last_ok_at": "2026-12-10T02:24:27.013213+00:00",
+  "last_ok_at": "2026-12-10T19:02:36.455162+00:00",
   "count": 1955,
   "items": [
     {
@@ -2010,13 +2010,13 @@
       "barcodes": [
         "6937224126817"
       ],
-      "our_price": 399.0,
+      "our_price": 499.0,
       "regular_price": null,
       "is_on_sale": true,
       "in_stock": true,
-      "source_id": "benda_store",
-      "source_name": "בנדא סטור",
-      "source_url": "https://www.bendastore.co.il/product/99999-955-09/",
+      "source_id": "dji_israel",
+      "source_name": "DJI ישראל",
+      "source_url": "https://www.djistore.benda.co.il/product/99999-955-09/",
       "category": "",
       "image_url": "",
       "secondary_sources": []
@@ -16209,7 +16209,7 @@
       "barcodes": [
         "6954521608891"
       ],
-      "our_price": 799.0,
+      "our_price": 1199.0,
       "regular_price": null,
       "is_on_sale": true,
       "in_stock": true,

@@ -1,8 +1,8 @@
 {
   "store_id": "sheet_bug",
   "store_name": "באג (Bug)",
-  "last_ok_at": "2026-12-11T13:06:40.329656+00:00",
-  "count": 255,
+  "last_ok_at": "2026-12-11T20:17:37.692654+00:00",
+  "count": 283,
   "items": [
     {
       "store_id": "bug",
@@ -32,7 +32,7 @@
       "importer_text": "official",
       "sku": "99999-958-90",
       "barcodes": [],
-      "scraped_at": "2026-12-09 15:26"
+      "scraped_at": "2026-12-11 15:50"
     },
     {
       "store_id": "bug",
@@ -47,7 +47,7 @@
       "importer_text": "official",
       "sku": "99999-958-88",
       "barcodes": [],
-      "scraped_at": "2026-12-09 15:26"
+      "scraped_at": "2026-12-11 15:50"
     },
     {
       "store_id": "bug",
@@ -62,7 +62,7 @@
       "importer_text": "official",
       "sku": "99999-958-89",
       "barcodes": [],
-      "scraped_at": "2026-12-09 15:26"
+      "scraped_at": "2026-12-11 15:50"
     },
     {
       "store_id": "bug",
@@ -77,7 +77,7 @@
       "importer_text": "official",
       "sku": "99999-958-81",
       "barcodes": [],
-      "scraped_at": "2026-12-07"
+      "scraped_at": "2026-12-11 15:50"
     },
     {
       "store_id": "bug",
@@ -92,7 +92,7 @@
       "importer_text": "official",
       "sku": "99999-956-23",
       "barcodes": [],
-      "scraped_at": "2026-12-09 15:26"
+      "scraped_at": "2026-12-11 15:50"
     },
     {
       "store_id": "bug",
@@ -107,7 +107,7 @@
       "importer_text": "official",
       "sku": "99999-951-94",
       "barcodes": [],
-      "scraped_at": "2026-12-09 15:26"
+      "scraped_at": "2026-12-11 15:50"
     },
     {
       "store_id": "bug",
@@ -122,7 +122,7 @@
       "importer_text": "official",
       "sku": "99999-956-24",
       "barcodes": [],
-      "scraped_at": "2026-12-10 03:28"
+      "scraped_at": "2026-12-11 15:50"
     },
     {
       "store_id": "bug",
@@ -137,7 +137,7 @@
       "importer_text": "official",
       "sku": "99999-958-73",
       "barcodes": [],
-      "scraped_at": "2026-12-11 09:37"
+      "scraped_at": "2026-12-11 15:50"
     },
     {
       "store_id": "bug",
@@ -152,7 +152,7 @@
       "importer_text": "official",
       "sku": "99999-958-72",
       "barcodes": [],
-      "scraped_at": "2026-12-09 15:26"
+      "scraped_at": "2026-12-11 15:50"
     },
     {
       "store_id": "bug",
@@ -197,7 +197,7 @@
       "importer_text": "official",
       "sku": "99999-958-66",
       "barcodes": [],
-      "scraped_at": "2026-12-09 15:26"
+      "scraped_at": "2026-12-11 15:50"
     },
     {
       "store_id": "bug",
@@ -212,7 +212,7 @@
       "importer_text": "official",
       "sku": "99999-958-42",
       "barcodes": [],
-      "scraped_at": "2026-12-09 15:26"
+      "scraped_at": "2026-12-11 15:50"
     },
     {
       "store_id": "bug",
@@ -227,7 +227,7 @@
       "importer_text": "official",
       "sku": "99999-958-67",
       "barcodes": [],
-      "scraped_at": "2026-12-09 15:26"
+      "scraped_at": "2026-12-11 15:50"
     },
     {
       "store_id": "bug",
@@ -242,7 +242,7 @@
       "importer_text": "official",
       "sku": "99999-958-43",
       "barcodes": [],
-      "scraped_at": "2026-12-09 15:26"
+      "scraped_at": "2026-12-11 15:50"
     },
     {
       "store_id": "bug",
@@ -257,7 +257,7 @@
       "importer_text": "official",
       "sku": "99999-958-40",
       "barcodes": [],
-      "scraped_at": "2026-12-11 04:37"
+      "scraped_at": "2026-12-11 15:50"
     },
     {
       "store_id": "bug",
@@ -272,7 +272,7 @@
       "importer_text": "official",
       "sku": "99999-958-45",
       "barcodes": [],
-      "scraped_at": "2026-12-09 15:26"
+      "scraped_at": "2026-12-11 15:50"
     },
     {
       "store_id": "bug",
@@ -287,7 +287,7 @@
       "importer_text": "official",
       "sku": "99999-958-41",
       "barcodes": [],
-      "scraped_at": "2026-12-11 04:37"
+      "scraped_at": "2026-12-11 15:50"
     },
     {
       "store_id": "bug",
@@ -302,7 +302,7 @@
       "importer_text": "official",
       "sku": "99999-958-39",
       "barcodes": [],
-      "scraped_at": "2026-12-07"
+      "scraped_at": "2026-12-11 15:50"
     },
     {
       "store_id": "bug",
@@ -317,7 +317,7 @@
       "importer_text": "official",
       "sku": "99999-958-44",
       "barcodes": [],
-      "scraped_at": "2026-12-09 15:26"
+      "scraped_at": "2026-12-11 15:50"
     },
     {
       "store_id": "bug",
@@ -332,7 +332,7 @@
       "importer_text": "official",
       "sku": "99999-955-06",
       "barcodes": [],
-      "scraped_at": "2026-12-09 15:26"
+      "scraped_at": "2026-12-11 15:50"
     },
     {
       "store_id": "bug",
@@ -347,7 +347,7 @@
       "importer_text": "official",
       "sku": "99999-952-78",
       "barcodes": [],
-      "scraped_at": "2026-12-09 15:26"
+      "scraped_at": "2026-12-11 15:50"
     },
     {
       "store_id": "bug",
@@ -362,7 +362,7 @@
       "importer_text": "official",
       "sku": "99999-955-11",
       "barcodes": [],
-      "scraped_at": "2026-12-09 15:26"
+      "scraped_at": "2026-12-11 15:50"
     },
     {
       "store_id": "bug",
@@ -377,7 +377,7 @@
       "importer_text": "official",
       "sku": "99999-955-16",
       "barcodes": [],
-      "scraped_at": "2026-12-09 15:26"
+      "scraped_at": "2026-12-11 15:50"
     },
     {
       "store_id": "bug",
@@ -392,7 +392,7 @@
       "importer_text": "official",
       "sku": "99999-955-10",
       "barcodes": [],
-      "scraped_at": "2026-12-09 15:26"
+      "scraped_at": "2026-12-11 15:50"
     },
     {
       "store_id": "bug",
@@ -407,7 +407,7 @@
       "importer_text": "official",
       "sku": "99999-955-15",
       "barcodes": [],
-      "scraped_at": "2026-12-09 15:26"
+      "scraped_at": "2026-12-11 15:50"
     },
     {
       "store_id": "bug",
@@ -422,7 +422,7 @@
       "importer_text": "official",
       "sku": "99999-955-09",
       "barcodes": [],
-      "scraped_at": "2026-12-11 10:37"
+      "scraped_at": "2026-12-11 15:50"
     },
     {
       "store_id": "bug",
@@ -437,7 +437,7 @@
       "importer_text": "official",
       "sku": "99999-955-17",
       "barcodes": [],
-      "scraped_at": "2026-12-09 15:26"
+      "scraped_at": "2026-12-11 15:50"
     },
     {
       "store_id": "bug",
@@ -452,7 +452,7 @@
       "importer_text": "official",
       "sku": "99999-955-18",
       "barcodes": [],
-      "scraped_at": "2026-12-09 15:26"
+      "scraped_at": "2026-12-11 15:50"
     },
     {
       "store_id": "bug",
@@ -467,7 +467,7 @@
       "importer_text": "official",
       "sku": "99999-954-12",
       "barcodes": [],
-      "scraped_at": "2026-12-09 15:26"
+      "scraped_at": "2026-12-11 15:50"
     },
     {
       "store_id": "bug",
@@ -482,7 +482,7 @@
       "importer_text": "official",
       "sku": "99999-955-04",
       "barcodes": [],
-      "scraped_at": "2026-12-09 15:26"
+      "scraped_at": "2026-12-11 15:50"
     },
     {
       "store_id": "bug",
@@ -497,7 +497,7 @@
       "importer_text": "official",
       "sku": "99999-955-05",
       "barcodes": [],
-      "scraped_at": "2026-12-11 04:37"
+      "scraped_at": "2026-12-11 15:50"
     },
     {
       "store_id": "bug",
@@ -512,7 +512,7 @@
       "importer_text": "official",
       "sku": "99999-954-11",
       "barcodes": [],
-      "scraped_at": "2026-12-09 15:26"
+      "scraped_at": "2026-12-11 15:50"
     },
     {
       "store_id": "bug",
@@ -527,7 +527,7 @@
       "importer_text": "official",
       "sku": "99999-954-01",
       "barcodes": [],
-      "scraped_at": "2026-12-11 05:36"
+      "scraped_at": "2026-12-11 15:50"
     },
     {
       "store_id": "bug",
@@ -542,7 +542,7 @@
       "importer_text": "official",
       "sku": "99999-952-79",
       "barcodes": [],
-      "scraped_at": "2026-12-11 09:37"
+      "scraped_at": "2026-12-11 15:50"
     },
     {
       "store_id": "bug",
@@ -557,7 +557,7 @@
       "importer_text": "official",
       "sku": "99999-952-76",
       "barcodes": [],
-      "scraped_at": "2026-12-09 15:26"
+      "scraped_at": "2026-12-11 15:50"
     },
     {
       "store_id": "bug",
@@ -572,7 +572,7 @@
       "importer_text": "official",
       "sku": "99999-952-77",
       "barcodes": [],
-      "scraped_at": "2026-12-09 15:26"
+      "scraped_at": "2026-12-11 15:50"
     },
     {
       "store_id": "bug",
@@ -587,7 +587,7 @@
       "importer_text": "official",
       "sku": "99999-951-91",
       "barcodes": [],
-      "scraped_at": "2026-12-09 15:26"
+      "scraped_at": "2026-12-11 15:50"
     },
     {
       "store_id": "bug",
@@ -602,7 +602,7 @@
       "importer_text": "official",
       "sku": "99999-951-92",
       "barcodes": [],
-      "scraped_at": "2026-12-09 15:26"
+      "scraped_at": "2026-12-11 15:50"
     },
     {
       "store_id": "bug",
@@ -617,7 +617,7 @@
       "importer_text": "official",
       "sku": "99999-601-16",
       "barcodes": [],
-      "scraped_at": "2026-12-09 15:26"
+      "scraped_at": "2026-12-11 15:50"
     },
     {
       "store_id": "bug",
@@ -632,7 +632,7 @@
       "importer_text": "official",
       "sku": "99999-951-66",
       "barcodes": [],
-      "scraped_at": "2026-12-11 05:36"
+      "scraped_at": "2026-12-11 15:50"
     },
     {
       "store_id": "bug",
@@ -647,7 +647,7 @@
       "importer_text": "official",
       "sku": "99999-951-67",
       "barcodes": [],
-      "scraped_at": "2026-12-09 15:26"
+      "scraped_at": "2026-12-11 15:50"
     },
     {
       "store_id": "bug",
@@ -662,7 +662,7 @@
       "importer_text": "official",
       "sku": "99999-601-11",
       "barcodes": [],
-      "scraped_at": "2026-12-08 08:15"
+      "scraped_at": "2026-12-11 15:50"
     },
     {
       "store_id": "bug",
@@ -677,7 +677,7 @@
       "importer_text": "official",
       "sku": "99999-601-12",
       "barcodes": [],
-      "scraped_at": "2026-12-09 15:26"
+      "scraped_at": "2026-12-11 15:50"
     },
     {
       "store_id": "bug",
@@ -692,7 +692,7 @@
       "importer_text": "official",
       "sku": "99999-600-68",
       "barcodes": [],
-      "scraped_at": "2026-12-09 15:26"
+      "scraped_at": "2026-12-11 15:50"
     },
     {
       "store_id": "bug",
@@ -707,7 +707,7 @@
       "importer_text": "official",
       "sku": "99999-600-59",
       "barcodes": [],
-      "scraped_at": "2026-12-09 15:26"
+      "scraped_at": "2026-12-11 15:50"
     },
     {
       "store_id": "bug",
@@ -722,7 +722,7 @@
       "importer_text": "official",
       "sku": "99999-488-91",
       "barcodes": [],
-      "scraped_at": "2026-12-09 15:26"
+      "scraped_at": "2026-12-11 15:50"
     },
     {
       "store_id": "bug",
@@ -1037,7 +1037,7 @@
       "importer_text": "official",
       "sku": "99999-958-74",
       "barcodes": [],
-      "scraped_at": "2026-12-09 15:26"
+      "scraped_at": "2026-12-11 15:50"
     },
     {
       "store_id": "bug",
@@ -1232,7 +1232,7 @@
       "importer_text": "official",
       "sku": "99999-958-69",
       "barcodes": [],
-      "scraped_at": "2026-12-07"
+      "scraped_at": "2026-12-11 15:50"
     },
     {
       "store_id": "bug",
@@ -2822,7 +2822,7 @@
       "importer_text": "official",
       "sku": "99999-020-91",
       "barcodes": [],
-      "scraped_at": "2026-12-09 15:26"
+      "scraped_at": "2026-12-11 15:50"
     },
     {
       "store_id": "bug",
@@ -3828,6 +3828,426 @@
       "sku": "77001-002-05",
       "barcodes": [],
       "scraped_at": "2026-12-11 04:37"
+    },
+    {
+      "store_id": "bug",
+      "store_name": "באג (Bug)",
+      "our_sku": "99999-601-14",
+      "our_product_name": "Osmo Action 5 Pro Standard Combo",
+      "title": "מצלמת אקסטרים Action 5 Standard די ג'יי איי",
+      "price": 1299.0,
+      "url": "https://www.bug.co.il/brand/dji/action/5/standard",
+      "in_stock": true,
+      "importer_status": "official",
+      "importer_text": "official",
+      "sku": "99999-601-14",
+      "barcodes": [],
+      "scraped_at": "2026-12-11 15:50"
+    },
+    {
+      "store_id": "bug",
+      "store_name": "באג (Bug)",
+      "our_sku": "99999-601-15",
+      "our_product_name": "Osmo Action 5 Pro Adventure Combo",
+      "title": "מצלמת אקסטרים Action 5 Adventure די ג'יי איי",
+      "price": 1699.0,
+      "url": "https://www.bug.co.il/brand/dji/action/5/adventure",
+      "in_stock": true,
+      "importer_status": "official",
+      "importer_text": "official",
+      "sku": "99999-601-15",
+      "barcodes": [],
+      "scraped_at": "2026-12-11 15:50"
+    },
+    {
+      "store_id": "bug",
+      "store_name": "באג (Bug)",
+      "our_sku": "99999-958-59",
+      "our_product_name": "קייס צלילה- Osmo Action 6 Waterproof Case",
+      "title": "מארז צלילה Osmo Action 6 Waterproof Case די ג'יי איי",
+      "price": 269.0,
+      "url": "https://www.bug.co.il/brand/dji/osmo/action/6/waterproof/case",
+      "in_stock": true,
+      "importer_status": "unverified",
+      "importer_text": "unverified",
+      "sku": "99999-958-59",
+      "barcodes": [],
+      "scraped_at": "2026-12-11 15:50"
+    },
+    {
+      "store_id": "bug",
+      "store_name": "באג (Bug)",
+      "our_sku": "77001-001-95",
+      "our_product_name": "אמבט בועות MS23 FRAME OSLO F-OS063WP",
+      "title": "ג'קוזי מרובע FRAME OSLO PLUS F-OS063WP",
+      "price": 11999.0,
+      "url": "https://www.bug.co.il/brand/mspa/oslo/plus/f/os063wp",
+      "in_stock": true,
+      "importer_status": "official",
+      "importer_text": "official",
+      "sku": "77001-001-95",
+      "barcodes": [],
+      "scraped_at": "2026-12-11 16:52"
+    },
+    {
+      "store_id": "bug",
+      "store_name": "באג (Bug)",
+      "our_sku": "77000-001-76",
+      "our_product_name": "אמבט בועות MS23 FRAME OSLO F-OS063W",
+      "title": "ג'קוזי מרובע MSPA F-OL063W OSLO קומפורט",
+      "price": 9999.0,
+      "url": "https://www.bug.co.il/brand/comfort/mspa/f/ol063w/oslo",
+      "in_stock": true,
+      "importer_status": "official",
+      "importer_text": "official",
+      "sku": "77000-001-76",
+      "barcodes": [],
+      "scraped_at": "2026-12-11 16:52"
+    },
+    {
+      "store_id": "bug",
+      "store_name": "באג (Bug)",
+      "our_sku": "99607-870-35",
+      "our_product_name": "טאבלט מוקשח OUKITEL RT11 8+128G שחור",
+      "title": "טאבלט מוקשח 5G בגודל 8\" RT11 אוקיטל",
+      "price": 1299.0,
+      "url": "https://www.bug.co.il/brand/oukitel/rt11",
+      "in_stock": true,
+      "importer_status": "official",
+      "importer_text": "official",
+      "sku": "99607-870-35",
+      "barcodes": [],
+      "scraped_at": "2026-12-11 16:52"
+    },
+    {
+      "store_id": "bug",
+      "store_name": "באג (Bug)",
+      "our_sku": "99700-900-65",
+      "our_product_name": "בידורית + 2 מיקרופונים W-KING T12+ 370W",
+      "title": "רמקול בידורית T12 דאבליו קינג",
+      "price": 1849.0,
+      "url": "https://www.bug.co.il/brand/w/king/t12",
+      "in_stock": true,
+      "importer_status": "official",
+      "importer_text": "official",
+      "sku": "99700-900-65",
+      "barcodes": [],
+      "scraped_at": "2026-12-11 16:52"
+    },
+    {
+      "store_id": "bug",
+      "store_name": "באג (Bug)",
+      "our_sku": "99216-010-02",
+      "our_product_name": "טאבון פיצה P-140 14' כתום MIRA",
+      "title": "טאבון פיצה ביתי \"14 P-140 מירה",
+      "price": 649.0,
+      "url": "https://www.bug.co.il/brand/mira/p/140",
+      "in_stock": true,
+      "importer_status": "official",
+      "importer_text": "official",
+      "sku": "99216-010-02",
+      "barcodes": [],
+      "scraped_at": "2026-12-11 17:52"
+    },
+    {
+      "store_id": "bug",
+      "store_name": "באג (Bug)",
+      "our_sku": "91000-002-24",
+      "our_product_name": "כסא משרדי Miracase MeshLoop",
+      "title": "כסא משרדי MeshLoop מיראקייס",
+      "price": 299.0,
+      "url": "https://www.bug.co.il/brand/miracase/meshloop",
+      "in_stock": true,
+      "importer_status": "official",
+      "importer_text": "official",
+      "sku": "91000-002-24",
+      "barcodes": [],
+      "scraped_at": "2026-12-11 17:52"
+    },
+    {
+      "store_id": "bug",
+      "store_name": "באג (Bug)",
+      "our_sku": "91000-002-25",
+      "our_product_name": "כסא משרדי ארגונומי Miracase Urbanwhite",
+      "title": "כסא משרדי ארגונומי Urbanwhite מיראקייס",
+      "price": 579.0,
+      "url": "https://www.bug.co.il/brand/miracase/urbanwhite",
+      "in_stock": true,
+      "importer_status": "official",
+      "importer_text": "official",
+      "sku": "91000-002-25",
+      "barcodes": [],
+      "scraped_at": "2026-12-11 17:52"
+    },
+    {
+      "store_id": "bug",
+      "store_name": "באג (Bug)",
+      "our_sku": "91000-002-26",
+      "our_product_name": "כסא משרדי ארגונומי Miracase Ergoboost",
+      "title": "כסא משרדי ארגונומי Ergoboost מיראקייס",
+      "price": 749.0,
+      "url": "https://www.bug.co.il/brand/miracase/ergoboost",
+      "in_stock": true,
+      "importer_status": "official",
+      "importer_text": "official",
+      "sku": "91000-002-26",
+      "barcodes": [],
+      "scraped_at": "2026-12-11 17:52"
+    },
+    {
+      "store_id": "bug",
+      "store_name": "באג (Bug)",
+      "our_sku": "91000-002-15",
+      "our_product_name": "מושב עם גב רשת MWMS500",
+      "title": "כיסא מנהלים ארגונומי MWMS500 מיראקייס",
+      "price": 1350.0,
+      "url": "https://www.bug.co.il/brand/miracase/mwms500",
+      "in_stock": true,
+      "importer_status": "official",
+      "importer_text": "official",
+      "sku": "91000-002-15",
+      "barcodes": [],
+      "scraped_at": "2026-12-11 17:52"
+    },
+    {
+      "store_id": "bug",
+      "store_name": "באג (Bug)",
+      "our_sku": "99700-900-63",
+      "our_product_name": "רמקול W-KING X10S 50W",
+      "title": "רמקול בידורית X10S דאבליו קינג",
+      "price": 349.0,
+      "url": "https://www.bug.co.il/brand/w/king/x10s",
+      "in_stock": true,
+      "importer_status": "official",
+      "importer_text": "official",
+      "sku": "99700-900-63",
+      "barcodes": [],
+      "scraped_at": "2026-12-11 17:52"
+    },
+    {
+      "store_id": "bug",
+      "store_name": "באג (Bug)",
+      "our_sku": "99219-000-24",
+      "our_product_name": "סט 3 מזוודות לבן MIR MLS700",
+      "title": "סט 3 מזוודות MLS700 לבן מיראקייס",
+      "price": 599.0,
+      "url": "https://www.bug.co.il/brand/miracase/mls700/white",
+      "in_stock": true,
+      "importer_status": "official",
+      "importer_text": "official",
+      "sku": "99219-000-24",
+      "barcodes": [],
+      "scraped_at": "2026-12-11 18:54"
+    },
+    {
+      "store_id": "bug",
+      "store_name": "באג (Bug)",
+      "our_sku": "99219-000-25",
+      "our_product_name": "סט 3 מזוודות שחור MIR MLS700",
+      "title": "סט 3 מזוודות MLS700 שחור מיראקייס",
+      "price": 599.0,
+      "url": "https://www.bug.co.il/brand/miracase/mls700/black",
+      "in_stock": true,
+      "importer_status": "official",
+      "importer_text": "official",
+      "sku": "99219-000-25",
+      "barcodes": [],
+      "scraped_at": "2026-12-11 18:54"
+    },
+    {
+      "store_id": "bug",
+      "store_name": "באג (Bug)",
+      "our_sku": "99219-000-26",
+      "our_product_name": "סט 3 מזוודות כחול MIR MLS700",
+      "title": "סט 3 מזוודות MLS700 כחול מיראקייס",
+      "price": 599.0,
+      "url": "https://www.bug.co.il/brand/miracase/mls700/blue",
+      "in_stock": true,
+      "importer_status": "official",
+      "importer_text": "official",
+      "sku": "99219-000-26",
+      "barcodes": [],
+      "scraped_at": "2026-12-11 18:54"
+    },
+    {
+      "store_id": "bug",
+      "store_name": "באג (Bug)",
+      "our_sku": "91000-002-12",
+      "our_product_name": "מושב עם גב רשת MWMS200",
+      "title": "כיסא מנהלים ארגונומי MWMS200 מיראקייס",
+      "price": 989.0,
+      "url": "https://www.bug.co.il/brand/miracase/mwms200/black",
+      "in_stock": true,
+      "importer_status": "official",
+      "importer_text": "official",
+      "sku": "91000-002-12",
+      "barcodes": [],
+      "scraped_at": "2026-12-11 18:54"
+    },
+    {
+      "store_id": "bug",
+      "store_name": "באג (Bug)",
+      "our_sku": "91000-002-18",
+      "our_product_name": "כסא ארגונומי מנהלים עם משענת לרגליים, כסא שחור מסגרת אפורה MWMS200",
+      "title": "כיסא מנהלים ארגונומי MWMS200 מיראקייס",
+      "price": 989.0,
+      "url": "https://www.bug.co.il/brand/miracase/mwms200/black/gray",
+      "in_stock": true,
+      "importer_status": "official",
+      "importer_text": "official",
+      "sku": "91000-002-18",
+      "barcodes": [],
+      "scraped_at": "2026-12-11 18:54"
+    },
+    {
+      "store_id": "bug",
+      "store_name": "באג (Bug)",
+      "our_sku": "91000-002-19",
+      "our_product_name": "כסא ארגונומי מנהלים עם משענת לרגליים, כסא אפור מסגרת אפורה MWMS200",
+      "title": "כיסא מנהלים ארגונומי MWMS200 מיראקייס",
+      "price": 989.0,
+      "url": "https://www.bug.co.il/brand/miracase/mwms200/gray",
+      "in_stock": true,
+      "importer_status": "official",
+      "importer_text": "official",
+      "sku": "91000-002-19",
+      "barcodes": [],
+      "scraped_at": "2026-12-11 18:54"
+    },
+    {
+      "store_id": "bug",
+      "store_name": "באג (Bug)",
+      "our_sku": "91000-002-20",
+      "our_product_name": "כסא שחור מסגרת אפור כהה MWMS200 עם מושב בד",
+      "title": "כיסא מנהלים ארגונומי MWMS200 מיראקייס",
+      "price": 989.0,
+      "url": "https://www.bug.co.il/brand/miracase/mwms200/black/dark/gray",
+      "in_stock": true,
+      "importer_status": "official",
+      "importer_text": "official",
+      "sku": "91000-002-20",
+      "barcodes": [],
+      "scraped_at": "2026-12-11 21:00"
+    },
+    {
+      "store_id": "bug",
+      "store_name": "באג (Bug)",
+      "our_sku": "91000-002-10",
+      "our_product_name": "כורסא מתכוונת עם ריקליינר BRC710 בצבע לבן",
+      "title": "כורסא נפתחת מתכווננת BRC710 מירה",
+      "price": 999.0,
+      "url": "https://www.bug.co.il/brand/benda/brc710/white",
+      "in_stock": true,
+      "importer_status": "official",
+      "importer_text": "official",
+      "sku": "91000-002-10",
+      "barcodes": [],
+      "scraped_at": "2026-12-11 21:02"
+    },
+    {
+      "store_id": "bug",
+      "store_name": "באג (Bug)",
+      "our_sku": "99216-008-29",
+      "our_product_name": "פח סנסור נירוסטה 60 ליטר ECONOVA דגם EK9578",
+      "title": "פח סנסור נירוסטה ECONOVA EK9578 60L אקו",
+      "price": 359.0,
+      "url": "https://www.bug.co.il/brand/eko/ek9578",
+      "in_stock": true,
+      "importer_status": "official",
+      "importer_text": "official",
+      "sku": "99216-008-29",
+      "barcodes": [],
+      "scraped_at": "2026-12-11 21:02"
+    },
+    {
+      "store_id": "bug",
+      "store_name": "באג (Bug)",
+      "our_sku": "99216-008-30",
+      "our_product_name": "פח סנסור נירוסטה 50 ליטר Phantom pro פרפר EK9577",
+      "title": "פח סנסור נירוסטה Phantom Pro פרפר EK9577 50L אקו",
+      "price": 369.0,
+      "url": "https://www.bug.co.il/brand/eko/ek9577/50l",
+      "in_stock": true,
+      "importer_status": "official",
+      "importer_text": "official",
+      "sku": "99216-008-30",
+      "barcodes": [],
+      "scraped_at": "2026-12-11 21:02"
+    },
+    {
+      "store_id": "bug",
+      "store_name": "באג (Bug)",
+      "our_sku": "99914-014-11",
+      "our_product_name": "עגלת משא מתקפלת כושר משיאה 75קג GLAMP FHT75",
+      "title": "עגלת משא מתקפלת FHT75 גלמפ",
+      "price": 169.0,
+      "url": "https://www.bug.co.il/brand/glamp/fht75",
+      "in_stock": true,
+      "importer_status": "official",
+      "importer_text": "official",
+      "sku": "99914-014-11",
+      "barcodes": [],
+      "scraped_at": "2026-12-11 21:02"
+    },
+    {
+      "store_id": "bug",
+      "store_name": "באג (Bug)",
+      "our_sku": "99607-870-34",
+      "our_product_name": "טאבלט מוקשח OUKITEL RT3 Plus 4+128G שחור",
+      "title": "טאבלט מוקשח 8\" 4G RT3 Plus אוקיטל",
+      "price": 1149.0,
+      "url": "https://www.bug.co.il/brand/oukitel/rt3/plus",
+      "in_stock": true,
+      "importer_status": "official",
+      "importer_text": "official",
+      "sku": "99607-870-34",
+      "barcodes": [],
+      "scraped_at": "2026-12-11 22:07"
+    },
+    {
+      "store_id": "bug",
+      "store_name": "באג (Bug)",
+      "our_sku": "99607-870-26",
+      "our_product_name": "טאבלט ילדים KIDS OUKITEL OT6 4+64 10.1 אפור + כיסוי כחול",
+      "title": "טאבלט ילדים \"10.1 + כיסוי OT6 4GB+64GB אוקיטל",
+      "price": 659.0,
+      "url": "https://www.bug.co.il/brand/oukitel/ot6/4gb/64gb/gray/cover/blue",
+      "in_stock": true,
+      "importer_status": "official",
+      "importer_text": "official",
+      "sku": "99607-870-26",
+      "barcodes": [],
+      "scraped_at": "2026-12-11 22:07"
+    },
+    {
+      "store_id": "bug",
+      "store_name": "באג (Bug)",
+      "our_sku": "99607-870-25",
+      "our_product_name": "טאבלט OUKITEL OT6 PRO SIM 4+128 10.1 אפור סוללה 8000mAh",
+      "title": "טאבלט \"10.1 OT6 Pro SIM 4GB+128GB אוקיטל",
+      "price": 699.0,
+      "url": "https://www.bug.co.il/brand/oukitel/10/1/ot6/pro/sim/4gb/128gb",
+      "in_stock": true,
+      "importer_status": "official",
+      "importer_text": "official",
+      "sku": "99607-870-25",
+      "barcodes": [],
+      "scraped_at": "2026-12-11 22:07"
+    },
+    {
+      "store_id": "bug",
+      "store_name": "באג (Bug)",
+      "our_sku": "99607-870-16",
+      "our_product_name": "טאבלט OUKITEL OT6 4+64 10.1 אפור סוללה 8000mAh",
+      "title": "טאבלט \"10.1 OT6 4G אוקיטל",
+      "price": 629.0,
+      "url": "https://www.bug.co.il/brand/oukitel/ot6/4gb/64gb/gray",
+      "in_stock": true,
+      "importer_status": "official",
+      "importer_text": "official",
+      "sku": "99607-870-16",
+      "barcodes": [],
+      "scraped_at": "2026-12-11 22:07"
     }
   ]
 }

@@ -1,0 +1,37 @@
+{
+ "version": 2,
+ "updated": "2026-12-12",
+ "description": "Internal eligibility hold. Held offers keep their Sheet rows and price records untouched, but are excluded at match time from site best-price selection and eligible comparisons, and from alerting. Rollback: empty held_urls (or delete this file); next sync restores full behavior.",
+ "rules": [],
+ "ace_verified_urls": [],
+ "held_urls": [
+  {
+   "store": "ace",
+   "url": "https://www.ace.co.il/4500391",
+   "row": 487,
+   "reason": "confirmed unnamed external seller (מוכר חיצוני badge, seller not disclosed; Ran Dec 7 rule)",
+   "since": "2026-12-12"
+  },
+  {
+   "store": "ace",
+   "url": "https://www.ace.co.il/4468640",
+   "row": 583,
+   "reason": "confirmed unnamed external seller",
+   "since": "2026-12-12"
+  },
+  {
+   "store": "ace",
+   "url": "https://www.ace.co.il/4422717",
+   "row": 599,
+   "reason": "confirmed unnamed external seller",
+   "since": "2026-12-12"
+  },
+  {
+   "store": "ace",
+   "url": "https://www.ace.co.il/4467375",
+   "row": 349,
+   "reason": "confirmed unnamed external seller",
+   "since": "2026-12-12"
+  }
+ ]
+}

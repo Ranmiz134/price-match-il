@@ -1,7 +1,7 @@
 {
   "store_id": "sheet_dugit",
   "store_name": "Dugit",
-  "last_ok_at": "2026-12-12T02:29:19.138964+00:00",
+  "last_ok_at": "2026-12-12T19:06:15.330274+00:00",
   "count": 99,
   "items": [
     {
@@ -407,7 +407,7 @@
       "importer_text": "official",
       "sku": "77001-003-03",
       "barcodes": [],
-      "scraped_at": "2026-12-12 02:20"
+      "scraped_at": "2026-12-12 10:22"
     },
     {
       "store_id": "dugit",
@@ -422,7 +422,7 @@
       "importer_text": "official",
       "sku": "77001-001-90",
       "barcodes": [],
-      "scraped_at": "2026-12-12 02:20"
+      "scraped_at": "2026-12-12 10:22"
     },
     {
       "store_id": "dugit",
@@ -437,7 +437,7 @@
       "importer_text": "official",
       "sku": "77001-002-02",
       "barcodes": [],
-      "scraped_at": "2026-12-12 02:20"
+      "scraped_at": "2026-12-12 07:21"
     },
     {
       "store_id": "dugit",
@@ -452,7 +452,7 @@
       "importer_text": "official",
       "sku": "77001-002-04",
       "barcodes": [],
-      "scraped_at": "2026-12-12 02:20"
+      "scraped_at": "2026-12-12 05:21"
     },
     {
       "store_id": "dugit",
@@ -467,7 +467,7 @@
       "importer_text": "official",
       "sku": "77001-002-05",
       "barcodes": [],
-      "scraped_at": "2026-12-12 02:20"
+      "scraped_at": "2026-12-12 05:21"
     },
     {
       "store_id": "dugit",
@@ -482,7 +482,7 @@
       "importer_text": "official",
       "sku": "77001-002-03",
       "barcodes": [],
-      "scraped_at": "2026-12-12 02:20"
+      "scraped_at": "2026-12-12 05:21"
     },
     {
       "store_id": "dugit",
@@ -497,7 +497,7 @@
       "importer_text": "official",
       "sku": "77000-001-47",
       "barcodes": [],
-      "scraped_at": "2026-12-12 02:20"
+      "scraped_at": "2026-12-12 06:21"
     },
     {
       "store_id": "dugit",
@@ -512,7 +512,7 @@
       "importer_text": "official",
       "sku": "77000-000-95",
       "barcodes": [],
-      "scraped_at": "2026-12-12 02:20"
+      "scraped_at": "2026-12-12 06:21"
     },
     {
       "store_id": "dugit",
@@ -632,7 +632,7 @@
       "importer_text": "official",
       "sku": "99218-001-35",
       "barcodes": [],
-      "scraped_at": "2026-12-12 02:20"
+      "scraped_at": "2026-12-12 11:24"
     },
     {
       "store_id": "dugit",
@@ -707,7 +707,7 @@
       "importer_text": "official",
       "sku": "99999-958-73",
       "barcodes": [],
-      "scraped_at": "2026-12-12 02:20"
+      "scraped_at": "2026-12-12 14:26"
     },
     {
       "store_id": "dugit",
@@ -722,7 +722,7 @@
       "importer_text": "official",
       "sku": "99999-958-40",
       "barcodes": [],
-      "scraped_at": "2026-12-12 02:20"
+      "scraped_at": "2026-12-12 11:24"
     },
     {
       "store_id": "dugit",
@@ -737,7 +737,7 @@
       "importer_text": "official",
       "sku": "99999-958-41",
       "barcodes": [],
-      "scraped_at": "2026-12-12 02:20"
+      "scraped_at": "2026-12-12 11:24"
     },
     {
       "store_id": "dugit",
@@ -1007,7 +1007,7 @@
       "importer_text": "official",
       "sku": "99999-955-05",
       "barcodes": [],
-      "scraped_at": "2026-12-12 02:20"
+      "scraped_at": "2026-12-12 11:24"
     },
     {
       "store_id": "dugit",
@@ -1067,7 +1067,7 @@
       "importer_text": "official",
       "sku": "99999-955-09",
       "barcodes": [],
-      "scraped_at": "2026-12-12 02:20"
+      "scraped_at": "2026-12-12 19:29"
     },
     {
       "store_id": "dugit",
@@ -1202,7 +1202,7 @@
       "importer_text": "official",
       "sku": "99999-954-01",
       "barcodes": [],
-      "scraped_at": "2026-12-12 02:20"
+      "scraped_at": "2026-12-12 11:24"
     },
     {
       "store_id": "dugit",
@@ -1217,7 +1217,7 @@
       "importer_text": "official",
       "sku": "99999-952-79",
       "barcodes": [],
-      "scraped_at": "2026-12-12 02:20"
+      "scraped_at": "2026-12-12 14:26"
     },
     {
       "store_id": "dugit",
@@ -1277,7 +1277,7 @@
       "importer_text": "official",
       "sku": "99999-951-66",
       "barcodes": [],
-      "scraped_at": "2026-12-12 02:20"
+      "scraped_at": "2026-12-12 06:21"
     },
     {
       "store_id": "dugit",
@@ -1292,7 +1292,7 @@
       "importer_text": "official",
       "sku": "77001-001-95",
       "barcodes": [],
-      "scraped_at": "2026-12-12 02:20"
+      "scraped_at": "2026-12-12 05:21"
     },
     {
       "store_id": "dugit",
@@ -1307,7 +1307,7 @@
       "importer_text": "official",
       "sku": "77000-001-76",
       "barcodes": [],
-      "scraped_at": "2026-12-12 02:20"
+      "scraped_at": "2026-12-12 05:21"
     },
     {
       "store_id": "dugit",
@@ -1367,7 +1367,7 @@
       "importer_text": "official",
       "sku": "99218-001-34",
       "barcodes": [],
-      "scraped_at": "2026-12-12 02:20"
+      "scraped_at": "2026-12-12 09:22"
     },
     {
       "store_id": "dugit",
@@ -1442,7 +1442,7 @@
       "importer_text": "official",
       "sku": "99700-900-62",
       "barcodes": [],
-      "scraped_at": "2026-12-12 02:20"
+      "scraped_at": "2026-12-12 19:29"
     },
     {
       "store_id": "dugit",
@@ -1457,7 +1457,7 @@
       "importer_text": "official",
       "sku": "99700-900-58",
       "barcodes": [],
-      "scraped_at": "2026-12-12 02:20"
+      "scraped_at": "2026-12-12 19:29"
     },
     {
       "store_id": "dugit",

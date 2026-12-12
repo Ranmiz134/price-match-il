@@ -1,8 +1,8 @@
 {
   "store_id": "sheet_bug",
   "store_name": "באג (Bug)",
-  "last_ok_at": "2026-12-12T02:29:19.136467+00:00",
-  "count": 294,
+  "last_ok_at": "2026-12-12T19:06:15.327633+00:00",
+  "count": 289,
   "items": [
     {
       "store_id": "bug",
@@ -137,7 +137,7 @@
       "importer_text": "official",
       "sku": "99999-958-73",
       "barcodes": [],
-      "scraped_at": "2026-12-11 15:50"
+      "scraped_at": "2026-12-12 14:26"
     },
     {
       "store_id": "bug",
@@ -257,7 +257,7 @@
       "importer_text": "official",
       "sku": "99999-958-40",
       "barcodes": [],
-      "scraped_at": "2026-12-11 15:50"
+      "scraped_at": "2026-12-12 11:24"
     },
     {
       "store_id": "bug",
@@ -287,7 +287,7 @@
       "importer_text": "official",
       "sku": "99999-958-41",
       "barcodes": [],
-      "scraped_at": "2026-12-11 15:50"
+      "scraped_at": "2026-12-12 11:24"
     },
     {
       "store_id": "bug",
@@ -422,7 +422,7 @@
       "importer_text": "official",
       "sku": "99999-955-09",
       "barcodes": [],
-      "scraped_at": "2026-12-11 15:50"
+      "scraped_at": "2026-12-12 18:29"
     },
     {
       "store_id": "bug",
@@ -497,7 +497,7 @@
       "importer_text": "official",
       "sku": "99999-955-05",
       "barcodes": [],
-      "scraped_at": "2026-12-11 15:50"
+      "scraped_at": "2026-12-12 11:24"
     },
     {
       "store_id": "bug",
@@ -527,7 +527,7 @@
       "importer_text": "official",
       "sku": "99999-954-01",
       "barcodes": [],
-      "scraped_at": "2026-12-11 15:50"
+      "scraped_at": "2026-12-12 11:24"
     },
     {
       "store_id": "bug",
@@ -542,7 +542,7 @@
       "importer_text": "official",
       "sku": "99999-952-79",
       "barcodes": [],
-      "scraped_at": "2026-12-11 15:50"
+      "scraped_at": "2026-12-12 14:26"
     },
     {
       "store_id": "bug",
@@ -632,7 +632,7 @@
       "importer_text": "official",
       "sku": "99999-951-66",
       "barcodes": [],
-      "scraped_at": "2026-12-11 15:50"
+      "scraped_at": "2026-12-12 06:21"
     },
     {
       "store_id": "bug",
@@ -842,7 +842,7 @@
       "importer_text": "official",
       "sku": "91000-002-27",
       "barcodes": [],
-      "scraped_at": "2026-12-11 05:36"
+      "scraped_at": "2026-12-12 07:21"
     },
     {
       "store_id": "bug",
@@ -1562,7 +1562,7 @@
       "importer_text": "official",
       "sku": "36206-346-34",
       "barcodes": [],
-      "scraped_at": "2026-12-09 08:21"
+      "scraped_at": "2026-12-12 13:23"
     },
     {
       "store_id": "bug",
@@ -1937,7 +1937,7 @@
       "importer_text": "official",
       "sku": "99218-001-03",
       "barcodes": [],
-      "scraped_at": "2026-12-11 14:43"
+      "scraped_at": "2026-12-12 17:28"
     },
     {
       "store_id": "bug",
@@ -1952,7 +1952,7 @@
       "importer_text": "official",
       "sku": "99218-001-01",
       "barcodes": [],
-      "scraped_at": "2026-12-11 14:43"
+      "scraped_at": "2026-12-12 17:28"
     },
     {
       "store_id": "bug",
@@ -3032,7 +3032,7 @@
       "importer_text": "official",
       "sku": "90909-124-05",
       "barcodes": [],
-      "scraped_at": "2026-12-11 06:36"
+      "scraped_at": "2026-12-12 10:22"
     },
     {
       "store_id": "bug",
@@ -3047,7 +3047,7 @@
       "importer_text": "official",
       "sku": "99216-008-28",
       "barcodes": [],
-      "scraped_at": "2026-12-11 14:43"
+      "scraped_at": "2026-12-12 17:28"
     },
     {
       "store_id": "bug",
@@ -3107,7 +3107,7 @@
       "importer_text": "official",
       "sku": "99700-900-57",
       "barcodes": [],
-      "scraped_at": "2026-12-11 14:43"
+      "scraped_at": "2026-12-12 17:28"
     },
     {
       "store_id": "bug",
@@ -3122,7 +3122,7 @@
       "importer_text": "official",
       "sku": "99700-900-58",
       "barcodes": [],
-      "scraped_at": "2026-12-11 13:40"
+      "scraped_at": "2026-12-12 18:29"
     },
     {
       "store_id": "bug",
@@ -3137,7 +3137,7 @@
       "importer_text": "official",
       "sku": "99700-900-61",
       "barcodes": [],
-      "scraped_at": "2026-12-11 13:40"
+      "scraped_at": "2026-12-12 17:28"
     },
     {
       "store_id": "bug",
@@ -3152,7 +3152,7 @@
       "importer_text": "official",
       "sku": "99700-900-62",
       "barcodes": [],
-      "scraped_at": "2026-12-11 12:38"
+      "scraped_at": "2026-12-12 18:29"
     },
     {
       "store_id": "bug",
@@ -3482,7 +3482,7 @@
       "importer_text": "official",
       "sku": "99216-008-21",
       "barcodes": [],
-      "scraped_at": "2026-12-11 10:37"
+      "scraped_at": "2026-12-12 15:26"
     },
     {
       "store_id": "bug",
@@ -3497,7 +3497,7 @@
       "importer_text": "official",
       "sku": "77000-000-77",
       "barcodes": [],
-      "scraped_at": "2026-12-11 12:38"
+      "scraped_at": "2026-12-12 15:26"
     },
     {
       "store_id": "bug",
@@ -3512,7 +3512,7 @@
       "importer_text": "official",
       "sku": "81000-201-04",
       "barcodes": [],
-      "scraped_at": "2026-12-11 05:36"
+      "scraped_at": "2026-12-12 07:21"
     },
     {
       "store_id": "bug",
@@ -3527,7 +3527,7 @@
       "importer_text": "official",
       "sku": "77001-001-99",
       "barcodes": [],
-      "scraped_at": "2026-12-11 05:36"
+      "scraped_at": "2026-12-12 07:21"
     },
     {
       "store_id": "bug",
@@ -3587,7 +3587,7 @@
       "importer_text": "official",
       "sku": "91000-002-22",
       "barcodes": [],
-      "scraped_at": "2026-12-11 04:37"
+      "scraped_at": "2026-12-12 05:21"
     },
     {
       "store_id": "bug",
@@ -3602,7 +3602,7 @@
       "importer_text": "official",
       "sku": "99219-001-15",
       "barcodes": [],
-      "scraped_at": "2026-12-11 08:37"
+      "scraped_at": "2026-12-12 11:24"
     },
     {
       "store_id": "bug",
@@ -3617,7 +3617,7 @@
       "importer_text": "official",
       "sku": "99218-001-34",
       "barcodes": [],
-      "scraped_at": "2026-12-11 05:36"
+      "scraped_at": "2026-12-12 09:22"
     },
     {
       "store_id": "bug",
@@ -3632,7 +3632,7 @@
       "importer_text": "unverified",
       "sku": "99218-000-12",
       "barcodes": [],
-      "scraped_at": "2026-12-11 06:36"
+      "scraped_at": "2026-12-12 11:24"
     },
     {
       "store_id": "bug",
@@ -3647,7 +3647,7 @@
       "importer_text": "official",
       "sku": "99218-001-35",
       "barcodes": [],
-      "scraped_at": "2026-12-10 08:29"
+      "scraped_at": "2026-12-12 11:24"
     },
     {
       "store_id": "bug",
@@ -3673,11 +3673,11 @@
       "price": 329.0,
       "url": "https://www.bug.co.il/brand/eko/hanna/55l/white",
       "in_stock": true,
-      "importer_status": "unverified",
-      "importer_text": "unverified",
+      "importer_status": "official",
+      "importer_text": "official",
       "sku": "99216-008-25",
       "barcodes": [],
-      "scraped_at": "2026-12-11 12:38"
+      "scraped_at": "2026-12-12 18:29"
     },
     {
       "store_id": "bug",
@@ -3767,7 +3767,7 @@
       "importer_text": "official",
       "sku": "77000-001-47",
       "barcodes": [],
-      "scraped_at": "2026-12-11 04:37"
+      "scraped_at": "2026-12-12 06:21"
     },
     {
       "store_id": "bug",
@@ -3782,7 +3782,7 @@
       "importer_text": "official",
       "sku": "77000-000-95",
       "barcodes": [],
-      "scraped_at": "2026-12-11 05:36"
+      "scraped_at": "2026-12-12 06:21"
     },
     {
       "store_id": "bug",
@@ -3797,7 +3797,7 @@
       "importer_text": "unverified",
       "sku": "77001-002-02",
       "barcodes": [],
-      "scraped_at": "2026-12-11 05:36"
+      "scraped_at": "2026-12-12 07:21"
     },
     {
       "store_id": "bug",
@@ -3812,7 +3812,7 @@
       "importer_text": "official",
       "sku": "77001-002-03",
       "barcodes": [],
-      "scraped_at": "2026-12-11 04:37"
+      "scraped_at": "2026-12-12 05:21"
     },
     {
       "store_id": "bug",
@@ -3827,7 +3827,7 @@
       "importer_text": "official",
       "sku": "77001-002-05",
       "barcodes": [],
-      "scraped_at": "2026-12-11 04:37"
+      "scraped_at": "2026-12-12 05:21"
     },
     {
       "store_id": "bug",
@@ -3887,7 +3887,7 @@
       "importer_text": "official",
       "sku": "77001-001-95",
       "barcodes": [],
-      "scraped_at": "2026-12-11 16:52"
+      "scraped_at": "2026-12-12 05:21"
     },
     {
       "store_id": "bug",
@@ -3902,7 +3902,7 @@
       "importer_text": "official",
       "sku": "77000-001-76",
       "barcodes": [],
-      "scraped_at": "2026-12-11 16:52"
+      "scraped_at": "2026-12-12 05:21"
     },
     {
       "store_id": "bug",
@@ -3917,7 +3917,7 @@
       "importer_text": "official",
       "sku": "99607-870-35",
       "barcodes": [],
-      "scraped_at": "2026-12-11 16:52"
+      "scraped_at": "2026-12-12 10:22"
     },
     {
       "store_id": "bug",
@@ -3932,7 +3932,7 @@
       "importer_text": "official",
       "sku": "99700-900-65",
       "barcodes": [],
-      "scraped_at": "2026-12-11 16:52"
+      "scraped_at": "2026-12-12 09:22"
     },
     {
       "store_id": "bug",
@@ -3947,7 +3947,7 @@
       "importer_text": "official",
       "sku": "99216-010-02",
       "barcodes": [],
-      "scraped_at": "2026-12-11 17:52"
+      "scraped_at": "2026-12-12 14:26"
     },
     {
       "store_id": "bug",
@@ -3962,7 +3962,7 @@
       "importer_text": "official",
       "sku": "91000-002-24",
       "barcodes": [],
-      "scraped_at": "2026-12-11 17:52"
+      "scraped_at": "2026-12-12 17:28"
     },
     {
       "store_id": "bug",
@@ -3977,7 +3977,7 @@
       "importer_text": "official",
       "sku": "91000-002-25",
       "barcodes": [],
-      "scraped_at": "2026-12-11 17:52"
+      "scraped_at": "2026-12-12 15:26"
     },
     {
       "store_id": "bug",
@@ -3992,7 +3992,7 @@
       "importer_text": "official",
       "sku": "91000-002-26",
       "barcodes": [],
-      "scraped_at": "2026-12-11 17:52"
+      "scraped_at": "2026-12-12 14:26"
     },
     {
       "store_id": "bug",
@@ -4007,7 +4007,7 @@
       "importer_text": "official",
       "sku": "91000-002-15",
       "barcodes": [],
-      "scraped_at": "2026-12-11 17:52"
+      "scraped_at": "2026-12-12 09:22"
     },
     {
       "store_id": "bug",
@@ -4022,7 +4022,7 @@
       "importer_text": "official",
       "sku": "99700-900-63",
       "barcodes": [],
-      "scraped_at": "2026-12-11 17:52"
+      "scraped_at": "2026-12-12 17:28"
     },
     {
       "store_id": "bug",
@@ -4037,7 +4037,7 @@
       "importer_text": "official",
       "sku": "99219-000-24",
       "barcodes": [],
-      "scraped_at": "2026-12-11 18:54"
+      "scraped_at": "2026-12-12 15:26"
     },
     {
       "store_id": "bug",
@@ -4052,7 +4052,7 @@
       "importer_text": "official",
       "sku": "99219-000-25",
       "barcodes": [],
-      "scraped_at": "2026-12-11 18:54"
+      "scraped_at": "2026-12-12 15:26"
     },
     {
       "store_id": "bug",
@@ -4067,7 +4067,7 @@
       "importer_text": "official",
       "sku": "99219-000-26",
       "barcodes": [],
-      "scraped_at": "2026-12-11 18:54"
+      "scraped_at": "2026-12-12 15:26"
     },
     {
       "store_id": "bug",
@@ -4082,7 +4082,7 @@
       "importer_text": "official",
       "sku": "91000-002-12",
       "barcodes": [],
-      "scraped_at": "2026-12-11 18:54"
+      "scraped_at": "2026-12-12 13:23"
     },
     {
       "store_id": "bug",
@@ -4097,7 +4097,7 @@
       "importer_text": "official",
       "sku": "91000-002-18",
       "barcodes": [],
-      "scraped_at": "2026-12-11 18:54"
+      "scraped_at": "2026-12-12 13:23"
     },
     {
       "store_id": "bug",
@@ -4112,7 +4112,7 @@
       "importer_text": "official",
       "sku": "91000-002-19",
       "barcodes": [],
-      "scraped_at": "2026-12-11 18:54"
+      "scraped_at": "2026-12-12 13:23"
     },
     {
       "store_id": "bug",
@@ -4127,7 +4127,7 @@
       "importer_text": "official",
       "sku": "91000-002-20",
       "barcodes": [],
-      "scraped_at": "2026-12-11 21:00"
+      "scraped_at": "2026-12-12 13:23"
     },
     {
       "store_id": "bug",
@@ -4142,7 +4142,7 @@
       "importer_text": "official",
       "sku": "91000-002-10",
       "barcodes": [],
-      "scraped_at": "2026-12-11 21:02"
+      "scraped_at": "2026-12-12 13:23"
     },
     {
       "store_id": "bug",
@@ -4157,7 +4157,7 @@
       "importer_text": "official",
       "sku": "99216-008-29",
       "barcodes": [],
-      "scraped_at": "2026-12-11 21:02"
+      "scraped_at": "2026-12-12 15:26"
     },
     {
       "store_id": "bug",
@@ -4172,7 +4172,7 @@
       "importer_text": "official",
       "sku": "99216-008-30",
       "barcodes": [],
-      "scraped_at": "2026-12-11 21:02"
+      "scraped_at": "2026-12-12 15:26"
     },
     {
       "store_id": "bug",
@@ -4187,7 +4187,7 @@
       "importer_text": "official",
       "sku": "99914-014-11",
       "barcodes": [],
-      "scraped_at": "2026-12-11 21:02"
+      "scraped_at": "2026-12-12 17:28"
     },
     {
       "store_id": "bug",
@@ -4202,7 +4202,7 @@
       "importer_text": "official",
       "sku": "99607-870-34",
       "barcodes": [],
-      "scraped_at": "2026-12-11 22:07"
+      "scraped_at": "2026-12-12 13:23"
     },
     {
       "store_id": "bug",
@@ -4217,7 +4217,7 @@
       "importer_text": "official",
       "sku": "99607-870-26",
       "barcodes": [],
-      "scraped_at": "2026-12-11 22:07"
+      "scraped_at": "2026-12-12 14:26"
     },
     {
       "store_id": "bug",
@@ -4232,7 +4232,7 @@
       "importer_text": "official",
       "sku": "99607-870-25",
       "barcodes": [],
-      "scraped_at": "2026-12-11 22:07"
+      "scraped_at": "2026-12-12 14:26"
     },
     {
       "store_id": "bug",
@@ -4247,67 +4247,7 @@
       "importer_text": "official",
       "sku": "99607-870-16",
       "barcodes": [],
-      "scraped_at": "2026-12-11 22:07"
-    },
-    {
-      "store_id": "bug",
-      "store_name": "באג (Bug)",
-      "our_sku": "77001-002-05",
-      "our_product_name": "ג'קוזי עגול מסדרת FRAME דגם DENVER F-DE066W מבית MSPA",
-      "title": "ג'קוזי עגול FRAME DENVER F-DE066W",
-      "price": 14990.0,
-      "url": "https://www.bug.co.il/brand/mspa/frame/denver/f/de066w",
-      "in_stock": true,
-      "importer_status": "official",
-      "importer_text": "official",
-      "sku": "77001-002-05",
-      "barcodes": [],
-      "scraped_at": "2026-12-12 01:20"
-    },
-    {
-      "store_id": "bug",
-      "store_name": "באג (Bug)",
-      "our_sku": "77000-001-47",
-      "our_product_name": "ג'קוזי דגם CARLTON M-CA062",
-      "title": "אמבט בבל +Carlton M-CA062 JET",
-      "price": 2799.0,
-      "url": "https://www.bug.co.il/brand/mspa/22/carlton/m/ca062/jet/plus",
-      "in_stock": true,
-      "importer_status": "official",
-      "importer_text": "official",
-      "sku": "77000-001-47",
-      "barcodes": [],
-      "scraped_at": "2026-12-12 01:20"
-    },
-    {
-      "store_id": "bug",
-      "store_name": "באג (Bug)",
-      "our_sku": "77000-000-95",
-      "our_product_name": "ג'קוזי ל-6 אנשים C-TE062 TEKAPO מסדרת COMFORT",
-      "title": "ג'קוזי 6 אנשים Comfort Tekapo C-TE062",
-      "price": 1999.0,
-      "url": "https://www.bug.co.il/brand/mspa/6/comfort/tekapo/cte062",
-      "in_stock": true,
-      "importer_status": "official",
-      "importer_text": "official",
-      "sku": "77000-000-95",
-      "barcodes": [],
-      "scraped_at": "2026-12-12 01:20"
-    },
-    {
-      "store_id": "bug",
-      "store_name": "באג (Bug)",
-      "our_sku": "77001-002-02",
-      "our_product_name": "ג'קוזי מתנפח Cloud LR062-NA מבית MSpa",
-      "title": "ג'קוזי מתנפח Cloud LR062-NA",
-      "price": 1799.0,
-      "url": "https://www.bug.co.il/brand/mspa/cloud/lr062/na",
-      "in_stock": true,
-      "importer_status": "official",
-      "importer_text": "official",
-      "sku": "77001-002-02",
-      "barcodes": [],
-      "scraped_at": "2026-12-12 01:20"
+      "scraped_at": "2026-12-12 18:29"
     },
     {
       "store_id": "bug",
@@ -4322,22 +4262,7 @@
       "importer_text": "official",
       "sku": "77001-001-90",
       "barcodes": [],
-      "scraped_at": "2026-12-12 03:20"
-    },
-    {
-      "store_id": "bug",
-      "store_name": "באג (Bug)",
-      "our_sku": "77001-001-99",
-      "our_product_name": "סאפ AMgo 366PFS+מנוע סנפיר בצבע כחול מבית AQUA MARINA",
-      "title": "סאפ + מנוע סנפיר AMgo 366PFS אקווה מרינה",
-      "price": 1599.0,
-      "url": "https://www.bug.co.il/brand/aquamarina/amgo/366pfs",
-      "in_stock": true,
-      "importer_status": "official",
-      "importer_text": "official",
-      "sku": "77001-001-99",
-      "barcodes": [],
-      "scraped_at": "2026-12-12 03:20"
+      "scraped_at": "2026-12-12 10:22"
     },
     {
       "store_id": "bug",
@@ -4367,7 +4292,7 @@
       "importer_text": "official",
       "sku": "99216-001-06",
       "barcodes": [],
-      "scraped_at": "2026-12-12 04:20"
+      "scraped_at": "2026-12-12 14:26"
     },
     {
       "store_id": "bug",
@@ -4382,7 +4307,7 @@
       "importer_text": "official",
       "sku": "99216-011-07",
       "barcodes": [],
-      "scraped_at": "2026-12-12 04:20"
+      "scraped_at": "2026-12-12 14:26"
     },
     {
       "store_id": "bug",

@@ -1,7 +1,7 @@
 {
   "store_id": "sheet_kravitz",
   "store_name": "Kravitz",
-  "last_ok_at": "2026-12-12T02:29:19.140058+00:00",
+  "last_ok_at": "2026-12-12T19:06:15.331423+00:00",
   "count": 177,
   "items": [
     {
@@ -55,7 +55,7 @@
       "our_sku": "99999-955-09",
       "our_product_name": "מייצב OSMO   MOBILE 8",
       "title": "Osmo Mobile 8 - מייצב לטלפון",
-      "price": 599.0,
+      "price": 499.0,
       "url": "https://www.kravitz.co.il/products/osmo-mobile-8-%D7%9E%D7%99%D7%99%D7%A6%D7%91-%D7%9C%D7%98%D7%9C%D7%A4%D7%95%D7%9F?variant=52105625764136",
       "in_stock": true,
       "importer_status": "official",

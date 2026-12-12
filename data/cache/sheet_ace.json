@@ -1,7 +1,7 @@
 {
   "store_id": "sheet_ace",
   "store_name": "ACE",
-  "last_ok_at": "2026-12-12T02:29:19.135168+00:00",
+  "last_ok_at": "2026-12-12T19:06:15.326229+00:00",
   "count": 105,
   "items": [
     {
@@ -13,8 +13,8 @@
       "price": 499.0,
       "url": "https://www.ace.co.il/4499117",
       "in_stock": true,
-      "importer_status": "official",
-      "importer_text": "official",
+      "importer_status": "unverified",
+      "importer_text": "unverified",
       "sku": "41209-652-53",
       "barcodes": [],
       "scraped_at": "2026-12-07T08:03:00+02:00"
@@ -43,8 +43,8 @@
       "price": 799.0,
       "url": "https://www.ace.co.il/4499110",
       "in_stock": true,
-      "importer_status": "official",
-      "importer_text": "official",
+      "importer_status": "unverified",
+      "importer_text": "unverified",
       "sku": "41209-652-58",
       "barcodes": [],
       "scraped_at": "2026-12-07T08:03:00+02:00"
@@ -58,8 +58,8 @@
       "price": 699.0,
       "url": "https://www.ace.co.il/4499103",
       "in_stock": true,
-      "importer_status": "official",
-      "importer_text": "official",
+      "importer_status": "unverified",
+      "importer_text": "unverified",
       "sku": "41209-652-50",
       "barcodes": [],
       "scraped_at": "2026-12-07T08:03:00+02:00"
@@ -73,8 +73,8 @@
       "price": 799.0,
       "url": "https://www.ace.co.il/4499109",
       "in_stock": true,
-      "importer_status": "official",
-      "importer_text": "official",
+      "importer_status": "unverified",
+      "importer_text": "unverified",
       "sku": "41209-652-59",
       "barcodes": [],
       "scraped_at": "2026-12-07T08:03:00+02:00"
@@ -88,8 +88,8 @@
       "price": 799.0,
       "url": "https://www.ace.co.il/4499111",
       "in_stock": true,
-      "importer_status": "official",
-      "importer_text": "official",
+      "importer_status": "unverified",
+      "importer_text": "unverified",
       "sku": "41209-652-60",
       "barcodes": [],
       "scraped_at": "2026-12-07T08:03:00+02:00"
@@ -103,8 +103,8 @@
       "price": 799.0,
       "url": "https://www.ace.co.il/4499112",
       "in_stock": true,
-      "importer_status": "official",
-      "importer_text": "official",
+      "importer_status": "unverified",
+      "importer_text": "unverified",
       "sku": "41209-652-61",
       "barcodes": [],
       "scraped_at": "2026-12-07T08:03:00+02:00"
@@ -118,8 +118,8 @@
       "price": 6990.0,
       "url": "https://www.ace.co.il/4437144",
       "in_stock": true,
-      "importer_status": "official",
-      "importer_text": "official",
+      "importer_status": "unverified",
+      "importer_text": "unverified",
       "sku": "99226-000-11",
       "barcodes": [],
       "scraped_at": "2026-12-09 03:20"
@@ -253,8 +253,8 @@
       "price": 7450.0,
       "url": "https://www.ace.co.il/4455978",
       "in_stock": true,
-      "importer_status": "official",
-      "importer_text": "official",
+      "importer_status": "unverified",
+      "importer_text": "unverified",
       "sku": "99226-000-32",
       "barcodes": [],
       "scraped_at": "2026-12-09 00:20"
@@ -295,14 +295,14 @@
       "our_sku": "80803-001-06",
       "our_product_name": "CR-Scan Raptorסורק תלת מימד",
       "title": "Creality מבית CR-Scan Raptor סורק תלת מימד",
-      "price": 5479.0,
+      "price": 8429.0,
       "url": "https://www.ace.co.il/4467375",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "80803-001-06",
       "barcodes": [],
-      "scraped_at": "2026-12-07"
+      "scraped_at": "2026-12-12 12:31"
     },
     {
       "store_id": "ace",
@@ -328,8 +328,8 @@
       "price": 3299.0,
       "url": "https://www.ace.co.il/4439755",
       "in_stock": true,
-      "importer_status": "official",
-      "importer_text": "official",
+      "importer_status": "unverified",
+      "importer_text": "unverified",
       "sku": "80803-001-03",
       "barcodes": [],
       "scraped_at": "2026-12-07"
@@ -373,8 +373,8 @@
       "price": 6690.0,
       "url": "https://www.ace.co.il/4441975",
       "in_stock": true,
-      "importer_status": "official",
-      "importer_text": "official",
+      "importer_status": "unverified",
+      "importer_text": "unverified",
       "sku": "99226-000-23",
       "barcodes": [],
       "scraped_at": "2026-12-07"
@@ -418,8 +418,8 @@
       "price": 199.0,
       "url": "https://www.ace.co.il/4493608",
       "in_stock": true,
-      "importer_status": "official",
-      "importer_text": "official",
+      "importer_status": "unverified",
+      "importer_text": "unverified",
       "sku": "99216-008-22",
       "barcodes": [],
       "scraped_at": "2026-12-11 17:51"
@@ -433,8 +433,8 @@
       "price": 109.0,
       "url": "https://www.ace.co.il/4468031",
       "in_stock": true,
-      "importer_status": "official",
-      "importer_text": "official",
+      "importer_status": "unverified",
+      "importer_text": "unverified",
       "sku": "99219-000-15",
       "barcodes": [],
       "scraped_at": "2026-12-11 17:51"
@@ -452,7 +452,7 @@
       "importer_text": "official",
       "sku": "91000-002-22",
       "barcodes": [],
-      "scraped_at": "2026-12-11 04:37"
+      "scraped_at": "2026-12-12 05:21"
     },
     {
       "store_id": "ace",
@@ -467,7 +467,7 @@
       "importer_text": "official",
       "sku": "99219-001-15",
       "barcodes": [],
-      "scraped_at": "2026-12-11 09:37"
+      "scraped_at": "2026-12-12 11:24"
     },
     {
       "store_id": "ace",
@@ -482,7 +482,7 @@
       "importer_text": "official",
       "sku": "99219-001-19",
       "barcodes": [],
-      "scraped_at": "2026-12-11 06:36"
+      "scraped_at": "2026-12-12 07:21"
     },
     {
       "store_id": "ace",
@@ -497,7 +497,7 @@
       "importer_text": "official",
       "sku": "99219-001-20",
       "barcodes": [],
-      "scraped_at": "2026-12-11 06:36"
+      "scraped_at": "2026-12-12 09:22"
     },
     {
       "store_id": "ace",
@@ -512,7 +512,7 @@
       "importer_text": "official",
       "sku": "99219-001-16",
       "barcodes": [],
-      "scraped_at": "2026-12-11 08:37"
+      "scraped_at": "2026-12-12 10:22"
     },
     {
       "store_id": "ace",
@@ -527,7 +527,7 @@
       "importer_text": "official",
       "sku": "99219-001-17",
       "barcodes": [],
-      "scraped_at": "2026-12-11 08:37"
+      "scraped_at": "2026-12-12 10:22"
     },
     {
       "store_id": "ace",
@@ -542,7 +542,7 @@
       "importer_text": "official",
       "sku": "99219-001-18",
       "barcodes": [],
-      "scraped_at": "2026-12-11 08:37"
+      "scraped_at": "2026-12-12 10:22"
     },
     {
       "store_id": "ace",
@@ -688,8 +688,8 @@
       "price": 639.0,
       "url": "https://www.ace.co.il/4424416",
       "in_stock": true,
-      "importer_status": "official",
-      "importer_text": "official",
+      "importer_status": "unverified",
+      "importer_text": "unverified",
       "sku": "36207-272-27",
       "barcodes": [],
       "scraped_at": "2026-12-08 12:19"
@@ -703,8 +703,8 @@
       "price": 489.0,
       "url": "https://www.ace.co.il/4491195",
       "in_stock": true,
-      "importer_status": "official",
-      "importer_text": "official",
+      "importer_status": "unverified",
+      "importer_text": "unverified",
       "sku": "36208-272-27",
       "barcodes": [],
       "scraped_at": "2026-12-07"
@@ -718,8 +718,8 @@
       "price": 1009.0,
       "url": "https://www.ace.co.il/4491200",
       "in_stock": true,
-      "importer_status": "official",
-      "importer_text": "official",
+      "importer_status": "unverified",
+      "importer_text": "unverified",
       "sku": "36208-498-32",
       "barcodes": [],
       "scraped_at": "2026-12-07"
@@ -733,8 +733,8 @@
       "price": 799.0,
       "url": "https://www.ace.co.il/4498883",
       "in_stock": true,
-      "importer_status": "official",
-      "importer_text": "official",
+      "importer_status": "unverified",
+      "importer_text": "unverified",
       "sku": "30212-002-41",
       "barcodes": [],
       "scraped_at": "2026-12-07"
@@ -748,8 +748,8 @@
       "price": 575.0,
       "url": "https://www.ace.co.il/4498882",
       "in_stock": true,
-      "importer_status": "official",
-      "importer_text": "official",
+      "importer_status": "unverified",
+      "importer_text": "unverified",
       "sku": "30212-002-40",
       "barcodes": [],
       "scraped_at": "2026-12-07"
@@ -763,8 +763,8 @@
       "price": 575.0,
       "url": "https://www.ace.co.il/4498881",
       "in_stock": true,
-      "importer_status": "official",
-      "importer_text": "official",
+      "importer_status": "unverified",
+      "importer_text": "unverified",
       "sku": "30212-002-39",
       "barcodes": [],
       "scraped_at": "2026-12-08 01:09"
@@ -778,8 +778,8 @@
       "price": 415.0,
       "url": "https://www.ace.co.il/4498880",
       "in_stock": true,
-      "importer_status": "official",
-      "importer_text": "official",
+      "importer_status": "unverified",
+      "importer_text": "unverified",
       "sku": "30212-002-18",
       "barcodes": [],
       "scraped_at": "2026-12-08 01:09"
@@ -793,8 +793,8 @@
       "price": 249.0,
       "url": "https://www.ace.co.il/4405498",
       "in_stock": true,
-      "importer_status": "official",
-      "importer_text": "official",
+      "importer_status": "unverified",
+      "importer_text": "unverified",
       "sku": "99223-600-02",
       "barcodes": [],
       "scraped_at": "2026-12-08 01:09"
@@ -808,8 +808,8 @@
       "price": 449.0,
       "url": "https://www.ace.co.il/4405499",
       "in_stock": true,
-      "importer_status": "official",
-      "importer_text": "official",
+      "importer_status": "unverified",
+      "importer_text": "unverified",
       "sku": "99223-100-02",
       "barcodes": [],
       "scraped_at": "2026-12-08 01:09"
@@ -823,8 +823,8 @@
       "price": 590.0,
       "url": "https://www.ace.co.il/4405500",
       "in_stock": true,
-      "importer_status": "official",
-      "importer_text": "official",
+      "importer_status": "unverified",
+      "importer_text": "unverified",
       "sku": "99223-150-02",
       "barcodes": [],
       "scraped_at": "2026-12-08 01:09"
@@ -838,8 +838,8 @@
       "price": 499.0,
       "url": "https://www.ace.co.il/4500390",
       "in_stock": true,
-      "importer_status": "official",
-      "importer_text": "official",
+      "importer_status": "unverified",
+      "importer_text": "unverified",
       "sku": "38168-001-10",
       "barcodes": [],
       "scraped_at": "2026-12-08 01:09"
@@ -853,8 +853,8 @@
       "price": 945.0,
       "url": "https://www.ace.co.il/4505055",
       "in_stock": true,
-      "importer_status": "official",
-      "importer_text": "official",
+      "importer_status": "unverified",
+      "importer_text": "unverified",
       "sku": "38168-002-33",
       "barcodes": [],
       "scraped_at": "2026-12-08 01:09"
@@ -868,8 +868,8 @@
       "price": 1350.0,
       "url": "https://www.ace.co.il/4486228",
       "in_stock": true,
-      "importer_status": "official",
-      "importer_text": "official",
+      "importer_status": "unverified",
+      "importer_text": "unverified",
       "sku": "90902-807-70",
       "barcodes": [],
       "scraped_at": "2026-12-08 01:09"
@@ -883,8 +883,8 @@
       "price": 1690.0,
       "url": "https://www.ace.co.il/4506914",
       "in_stock": true,
-      "importer_status": "official",
-      "importer_text": "official",
+      "importer_status": "unverified",
+      "importer_text": "unverified",
       "sku": "99226-000-47",
       "barcodes": [],
       "scraped_at": "2026-12-09 18:25"
@@ -898,8 +898,8 @@
       "price": 1490.0,
       "url": "https://www.ace.co.il/4424369",
       "in_stock": true,
-      "importer_status": "official",
-      "importer_text": "official",
+      "importer_status": "unverified",
+      "importer_text": "unverified",
       "sku": "99226-000-01",
       "barcodes": [],
       "scraped_at": "2026-12-09 18:25"
@@ -913,8 +913,8 @@
       "price": 1899.0,
       "url": "https://www.ace.co.il/4506915",
       "in_stock": true,
-      "importer_status": "official",
-      "importer_text": "official",
+      "importer_status": "unverified",
+      "importer_text": "unverified",
       "sku": "99227-300-05",
       "barcodes": [],
       "scraped_at": "2026-12-09 18:25"
@@ -928,8 +928,8 @@
       "price": 1790.0,
       "url": "https://www.ace.co.il/4486679",
       "in_stock": true,
-      "importer_status": "official",
-      "importer_text": "official",
+      "importer_status": "unverified",
+      "importer_text": "unverified",
       "sku": "88100-388-40",
       "barcodes": [],
       "scraped_at": "2026-12-09 18:25"
@@ -943,8 +943,8 @@
       "price": 13999.0,
       "url": "https://www.ace.co.il/4467376",
       "in_stock": true,
-      "importer_status": "official",
-      "importer_text": "official",
+      "importer_status": "unverified",
+      "importer_text": "unverified",
       "sku": "80803-001-07",
       "barcodes": [],
       "scraped_at": "2026-12-09 18:25"
@@ -958,8 +958,8 @@
       "price": 939.0,
       "url": "https://www.ace.co.il/4429930",
       "in_stock": true,
-      "importer_status": "official",
-      "importer_text": "official",
+      "importer_status": "unverified",
+      "importer_text": "unverified",
       "sku": "37000-130-02",
       "barcodes": [],
       "scraped_at": "2026-12-10 15:32"
@@ -973,8 +973,8 @@
       "price": 769.0,
       "url": "https://www.ace.co.il/4439789",
       "in_stock": true,
-      "importer_status": "official",
-      "importer_text": "official",
+      "importer_status": "unverified",
+      "importer_text": "unverified",
       "sku": "10362-001-23",
       "barcodes": [],
       "scraped_at": "2026-12-10 15:32"
@@ -988,8 +988,8 @@
       "price": 399.0,
       "url": "https://www.ace.co.il/4492939",
       "in_stock": true,
-      "importer_status": "official",
-      "importer_text": "official",
+      "importer_status": "unverified",
+      "importer_text": "unverified",
       "sku": "81000-005-01",
       "barcodes": [],
       "scraped_at": "2026-12-11 14:43"
@@ -1003,8 +1003,8 @@
       "price": 800.0,
       "url": "https://www.ace.co.il/4476252",
       "in_stock": true,
-      "importer_status": "official",
-      "importer_text": "official",
+      "importer_status": "unverified",
+      "importer_text": "unverified",
       "sku": "91000-002-14",
       "barcodes": [],
       "scraped_at": "2026-12-11 10:37"
@@ -1018,8 +1018,8 @@
       "price": 319.0,
       "url": "https://www.ace.co.il/4502466",
       "in_stock": true,
-      "importer_status": "official",
-      "importer_text": "official",
+      "importer_status": "unverified",
+      "importer_text": "unverified",
       "sku": "90903-011-50",
       "barcodes": [],
       "scraped_at": "2026-12-10 15:32"
@@ -1033,8 +1033,8 @@
       "price": 239.0,
       "url": "https://www.ace.co.il/4502463",
       "in_stock": true,
-      "importer_status": "official",
-      "importer_text": "official",
+      "importer_status": "unverified",
+      "importer_text": "unverified",
       "sku": "90903-001-40",
       "barcodes": [],
       "scraped_at": "2026-12-10 15:32"
@@ -1048,8 +1048,8 @@
       "price": 919.0,
       "url": "https://www.ace.co.il/4502464",
       "in_stock": true,
-      "importer_status": "official",
-      "importer_text": "official",
+      "importer_status": "unverified",
+      "importer_text": "unverified",
       "sku": "90903-002-18",
       "barcodes": [],
       "scraped_at": "2026-12-10 15:32"
@@ -1067,7 +1067,7 @@
       "importer_text": "official",
       "sku": "77001-001-92",
       "barcodes": [],
-      "scraped_at": "2026-12-11 09:37"
+      "scraped_at": "2026-12-12 11:24"
     },
     {
       "store_id": "ace",
@@ -1078,8 +1078,8 @@
       "price": 299.0,
       "url": "https://www.ace.co.il/4464775",
       "in_stock": true,
-      "importer_status": "official",
-      "importer_text": "official",
+      "importer_status": "unverified",
+      "importer_text": "unverified",
       "sku": "77000-000-17",
       "barcodes": [],
       "scraped_at": "2026-12-10 15:32"
@@ -1093,8 +1093,8 @@
       "price": 289.0,
       "url": "https://www.ace.co.il/4401487",
       "in_stock": true,
-      "importer_status": "official",
-      "importer_text": "official",
+      "importer_status": "unverified",
+      "importer_text": "unverified",
       "sku": "77000-000-13",
       "barcodes": [],
       "scraped_at": "2026-12-10 15:32"
@@ -1108,8 +1108,8 @@
       "price": 149.0,
       "url": "https://www.ace.co.il/4401499",
       "in_stock": true,
-      "importer_status": "official",
-      "importer_text": "official",
+      "importer_status": "unverified",
+      "importer_text": "unverified",
       "sku": "77000-000-30",
       "barcodes": [],
       "scraped_at": "2026-12-10 15:32"
@@ -1123,8 +1123,8 @@
       "price": 129.0,
       "url": "https://www.ace.co.il/4401494",
       "in_stock": true,
-      "importer_status": "official",
-      "importer_text": "official",
+      "importer_status": "unverified",
+      "importer_text": "unverified",
       "sku": "77000-000-20",
       "barcodes": [],
       "scraped_at": "2026-12-11 11:38"
@@ -1138,8 +1138,8 @@
       "price": 79.0,
       "url": "https://www.ace.co.il/4423639",
       "in_stock": true,
-      "importer_status": "official",
-      "importer_text": "official",
+      "importer_status": "unverified",
+      "importer_text": "unverified",
       "sku": "77000-001-66",
       "barcodes": [],
       "scraped_at": "2026-12-11 11:38"
@@ -1153,11 +1153,11 @@
       "price": 1499.0,
       "url": "https://www.ace.co.il/4498872",
       "in_stock": true,
-      "importer_status": "official",
-      "importer_text": "official",
+      "importer_status": "unverified",
+      "importer_text": "unverified",
       "sku": "99218-001-34",
       "barcodes": [],
-      "scraped_at": "2026-12-11 05:36"
+      "scraped_at": "2026-12-12 09:22"
     },
     {
       "store_id": "ace",
@@ -1172,7 +1172,7 @@
       "importer_text": "official",
       "sku": "99218-000-12",
       "barcodes": [],
-      "scraped_at": "2026-12-11 06:36"
+      "scraped_at": "2026-12-12 11:24"
     },
     {
       "store_id": "ace",
@@ -1183,11 +1183,11 @@
       "price": 1599.0,
       "url": "https://www.ace.co.il/4491192",
       "in_stock": true,
-      "importer_status": "official",
-      "importer_text": "official",
+      "importer_status": "unverified",
+      "importer_text": "unverified",
       "sku": "77001-001-99",
       "barcodes": [],
-      "scraped_at": "2026-12-11 05:36"
+      "scraped_at": "2026-12-12 07:21"
     },
     {
       "store_id": "ace",
@@ -1198,8 +1198,8 @@
       "price": 2799.0,
       "url": "https://www.ace.co.il/4486682",
       "in_stock": true,
-      "importer_status": "official",
-      "importer_text": "official",
+      "importer_status": "unverified",
+      "importer_text": "unverified",
       "sku": "77001-001-98",
       "barcodes": [],
       "scraped_at": "2026-12-11 09:37"
@@ -1213,8 +1213,8 @@
       "price": 1199.0,
       "url": "https://www.ace.co.il/4473673",
       "in_stock": true,
-      "importer_status": "official",
-      "importer_text": "official",
+      "importer_status": "unverified",
+      "importer_text": "unverified",
       "sku": "90902-818-04",
       "barcodes": [],
       "scraped_at": "2026-12-11 11:38"
@@ -1228,8 +1228,8 @@
       "price": 1099.0,
       "url": "https://www.ace.co.il/4459958",
       "in_stock": true,
-      "importer_status": "official",
-      "importer_text": "official",
+      "importer_status": "unverified",
+      "importer_text": "unverified",
       "sku": "90902-801-79",
       "barcodes": [],
       "scraped_at": "2026-12-11 11:38"
@@ -1243,8 +1243,8 @@
       "price": 699.0,
       "url": "https://www.ace.co.il/4473688",
       "in_stock": true,
-      "importer_status": "official",
-      "importer_text": "official",
+      "importer_status": "unverified",
+      "importer_text": "unverified",
       "sku": "90902-808-03",
       "barcodes": [],
       "scraped_at": "2026-12-11 11:38"
@@ -1258,8 +1258,8 @@
       "price": 69.0,
       "url": "https://www.ace.co.il/4441215",
       "in_stock": true,
-      "importer_status": "official",
-      "importer_text": "official",
+      "importer_status": "unverified",
+      "importer_text": "unverified",
       "sku": "99227-000-09",
       "barcodes": [],
       "scraped_at": "2026-12-11 11:38"
@@ -1273,8 +1273,8 @@
       "price": 599.0,
       "url": "https://www.ace.co.il/4499105",
       "in_stock": true,
-      "importer_status": "official",
-      "importer_text": "official",
+      "importer_status": "unverified",
+      "importer_text": "unverified",
       "sku": "99607-870-26",
       "barcodes": [],
       "scraped_at": "2026-12-11 13:40"
@@ -1288,8 +1288,8 @@
       "price": 629.0,
       "url": "https://www.ace.co.il/4499106",
       "in_stock": true,
-      "importer_status": "official",
-      "importer_text": "official",
+      "importer_status": "unverified",
+      "importer_text": "unverified",
       "sku": "99607-870-25",
       "barcodes": [],
       "scraped_at": "2026-12-11 12:38"
@@ -1303,8 +1303,8 @@
       "price": 499.0,
       "url": "https://www.ace.co.il/4443338",
       "in_stock": true,
-      "importer_status": "official",
-      "importer_text": "official",
+      "importer_status": "unverified",
+      "importer_text": "unverified",
       "sku": "99607-870-16",
       "barcodes": [],
       "scraped_at": "2026-12-11 13:40"
@@ -1318,8 +1318,8 @@
       "price": 239.0,
       "url": "https://www.ace.co.il/4432590",
       "in_stock": true,
-      "importer_status": "official",
-      "importer_text": "official",
+      "importer_status": "unverified",
+      "importer_text": "unverified",
       "sku": "55555-014-01",
       "barcodes": [],
       "scraped_at": "2026-12-11 16:50"
@@ -1333,8 +1333,8 @@
       "price": 729.0,
       "url": "https://www.ace.co.il/4432591",
       "in_stock": true,
-      "importer_status": "official",
-      "importer_text": "official",
+      "importer_status": "unverified",
+      "importer_text": "unverified",
       "sku": "55555-016-01",
       "barcodes": [],
       "scraped_at": "2026-12-11 11:38"
@@ -1348,8 +1348,8 @@
       "price": 4590.0,
       "url": "https://www.ace.co.il/4436188",
       "in_stock": true,
-      "importer_status": "official",
-      "importer_text": "official",
+      "importer_status": "unverified",
+      "importer_text": "unverified",
       "sku": "88200-100-07",
       "barcodes": [],
       "scraped_at": "2026-12-11 11:38"
@@ -1363,8 +1363,8 @@
       "price": 4590.0,
       "url": "https://www.ace.co.il/4436189",
       "in_stock": true,
-      "importer_status": "official",
-      "importer_text": "official",
+      "importer_status": "unverified",
+      "importer_text": "unverified",
       "sku": "88200-100-08",
       "barcodes": [],
       "scraped_at": "2026-12-12 00:20"
@@ -1378,8 +1378,8 @@
       "price": 1790.0,
       "url": "https://www.ace.co.il/4499235",
       "in_stock": true,
-      "importer_status": "official",
-      "importer_text": "official",
+      "importer_status": "unverified",
+      "importer_text": "unverified",
       "sku": "88000-850-09",
       "barcodes": [],
       "scraped_at": "2026-12-12 00:20"
@@ -1393,8 +1393,8 @@
       "price": 649.0,
       "url": "https://www.ace.co.il/4465171",
       "in_stock": true,
-      "importer_status": "official",
-      "importer_text": "official",
+      "importer_status": "unverified",
+      "importer_text": "unverified",
       "sku": "55555-160-05",
       "barcodes": [],
       "scraped_at": "2026-12-11 10:37"
@@ -1408,8 +1408,8 @@
       "price": 549.0,
       "url": "https://www.ace.co.il/4465170",
       "in_stock": true,
-      "importer_status": "official",
-      "importer_text": "official",
+      "importer_status": "unverified",
+      "importer_text": "unverified",
       "sku": "55555-180-04",
       "barcodes": [],
       "scraped_at": "2026-12-11 13:40"
@@ -1423,8 +1423,8 @@
       "price": 399.0,
       "url": "https://www.ace.co.il/4465169",
       "in_stock": true,
-      "importer_status": "official",
-      "importer_text": "official",
+      "importer_status": "unverified",
+      "importer_text": "unverified",
       "sku": "55555-150-03",
       "barcodes": [],
       "scraped_at": "2026-12-11 14:43"
@@ -1438,8 +1438,8 @@
       "price": 279.0,
       "url": "https://www.ace.co.il/4473670",
       "in_stock": true,
-      "importer_status": "official",
-      "importer_text": "official",
+      "importer_status": "unverified",
+      "importer_text": "unverified",
       "sku": "81000-011-19",
       "barcodes": [],
       "scraped_at": "2026-12-12 00:20"
@@ -1453,8 +1453,8 @@
       "price": 1099.0,
       "url": "https://www.ace.co.il/4435337",
       "in_stock": true,
-      "importer_status": "official",
-      "importer_text": "official",
+      "importer_status": "unverified",
+      "importer_text": "unverified",
       "sku": "90901-000-08",
       "barcodes": [],
       "scraped_at": "2026-12-12 00:20"
@@ -1468,8 +1468,8 @@
       "price": 4390.0,
       "url": "https://www.ace.co.il/4467373",
       "in_stock": true,
-      "importer_status": "official",
-      "importer_text": "official",
+      "importer_status": "unverified",
+      "importer_text": "unverified",
       "sku": "80803-001-04",
       "barcodes": [],
       "scraped_at": "2026-12-07T02:06:00+02:00"
@@ -1483,8 +1483,8 @@
       "price": 749.0,
       "url": "https://www.ace.co.il/4473689",
       "in_stock": true,
-      "importer_status": "official",
-      "importer_text": "official",
+      "importer_status": "unverified",
+      "importer_text": "unverified",
       "sku": "90902-808-04",
       "barcodes": [],
       "scraped_at": "2026-12-09 03:20"
@@ -1498,8 +1498,8 @@
       "price": 899.0,
       "url": "https://www.ace.co.il/4502532",
       "in_stock": true,
-      "importer_status": "official",
-      "importer_text": "official",
+      "importer_status": "unverified",
+      "importer_text": "unverified",
       "sku": "77001-003-09",
       "barcodes": [],
       "scraped_at": "2026-12-11 10:37"
@@ -1513,8 +1513,8 @@
       "price": 109.0,
       "url": "https://www.ace.co.il/4468032",
       "in_stock": true,
-      "importer_status": "official",
-      "importer_text": "official",
+      "importer_status": "unverified",
+      "importer_text": "unverified",
       "sku": "99219-000-14",
       "barcodes": [],
       "scraped_at": "2026-12-11 18:54"
@@ -1528,8 +1528,8 @@
       "price": 329.0,
       "url": "https://www.ace.co.il/4420689",
       "in_stock": true,
-      "importer_status": "official",
-      "importer_text": "official",
+      "importer_status": "unverified",
+      "importer_text": "unverified",
       "sku": "99700-900-34",
       "barcodes": [],
       "scraped_at": "2026-12-10 14:31"
@@ -1555,14 +1555,14 @@
       "our_sku": "77000-001-47",
       "our_product_name": "ג'קוזי מתנפח MSPA דגם Carlton",
       "title": "MSPA CARLTON M-CA062 2022  ג'קוזי 6 מקומות דגם  - ACE",
-      "price": 2299.0,
+      "price": 2799.0,
       "url": "https://www.ace.co.il/4420322",
       "in_stock": true,
-      "importer_status": "official",
-      "importer_text": "official",
+      "importer_status": "unverified",
+      "importer_text": "unverified",
       "sku": "77000-001-47",
       "barcodes": [],
-      "scraped_at": "2026-12-11 04:37"
+      "scraped_at": "2026-12-12 06:21"
     },
     {
       "store_id": "ace",
@@ -1573,11 +1573,11 @@
       "price": 1899.0,
       "url": "https://www.ace.co.il/4422558",
       "in_stock": true,
-      "importer_status": "official",
-      "importer_text": "official",
+      "importer_status": "unverified",
+      "importer_text": "unverified",
       "sku": "77000-000-95",
       "barcodes": [],
-      "scraped_at": "2026-12-11 05:36"
+      "scraped_at": "2026-12-12 06:21"
     }
   ]
 }

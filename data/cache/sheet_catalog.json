@@ -1,8 +1,8 @@
 {
   "store_id": "sheet_catalog",
   "store_name": "DJI / בנדא (Sheets)",
-  "last_ok_at": "2026-12-11T20:17:37.402204+00:00",
-  "count": 1987,
+  "last_ok_at": "2026-12-12T02:29:18.834785+00:00",
+  "count": 1988,
   "items": [
     {
       "id": "sheet:99999-959-03",
@@ -36117,6 +36117,23 @@
       "source_id": "benda_store",
       "source_name": "בנדא סטור",
       "source_url": "",
+      "category": "",
+      "image_url": "",
+      "secondary_sources": []
+    },
+    {
+      "id": "sheet:99365-001-76",
+      "name": "סמארטפון Y76 5G vivo בצבע שחור לילה",
+      "brand": "Vivo",
+      "sku": "99365-001-76",
+      "barcodes": [],
+      "our_price": 699.0,
+      "regular_price": null,
+      "is_on_sale": false,
+      "in_stock": true,
+      "source_id": "benda_store",
+      "source_name": "בנדא סטור",
+      "source_url": "https://www.bendastore.co.il/product/99365-001-76/",
       "category": "",
       "image_url": "",
       "secondary_sources": []

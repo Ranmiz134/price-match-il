@@ -1,7 +1,7 @@
 {
   "store_id": "sheet_ace",
   "store_name": "ACE",
-  "last_ok_at": "2026-12-11T20:17:37.691334+00:00",
+  "last_ok_at": "2026-12-12T02:29:19.135168+00:00",
   "count": 105,
   "items": [
     {
@@ -32,7 +32,7 @@
       "importer_text": "official",
       "sku": "90903-011-44",
       "barcodes": [],
-      "scraped_at": "2026-12-07"
+      "scraped_at": "2026-12-12 00:20"
     },
     {
       "store_id": "ace",
@@ -137,7 +137,7 @@
       "importer_text": "official",
       "sku": "90903-011-51",
       "barcodes": [],
-      "scraped_at": "2026-12-07"
+      "scraped_at": "2026-12-12 00:20"
     },
     {
       "store_id": "ace",
@@ -152,7 +152,7 @@
       "importer_text": "official",
       "sku": "90903-001-36",
       "barcodes": [],
-      "scraped_at": "2026-12-07"
+      "scraped_at": "2026-12-12 00:20"
     },
     {
       "store_id": "ace",
@@ -167,7 +167,7 @@
       "importer_text": "official",
       "sku": "90903-001-37",
       "barcodes": [],
-      "scraped_at": "2026-12-07"
+      "scraped_at": "2026-12-12 00:20"
     },
     {
       "store_id": "ace",
@@ -1367,7 +1367,7 @@
       "importer_text": "official",
       "sku": "88200-100-08",
       "barcodes": [],
-      "scraped_at": "2026-12-06T19:01:00+02:00"
+      "scraped_at": "2026-12-12 00:20"
     },
     {
       "store_id": "ace",
@@ -1382,7 +1382,7 @@
       "importer_text": "official",
       "sku": "88000-850-09",
       "barcodes": [],
-      "scraped_at": "2026-12-06T19:02:00+02:00"
+      "scraped_at": "2026-12-12 00:20"
     },
     {
       "store_id": "ace",
@@ -1442,7 +1442,7 @@
       "importer_text": "official",
       "sku": "81000-011-19",
       "barcodes": [],
-      "scraped_at": "2026-12-06T22:00:00+02:00"
+      "scraped_at": "2026-12-12 00:20"
     },
     {
       "store_id": "ace",
@@ -1457,7 +1457,7 @@
       "importer_text": "official",
       "sku": "90901-000-08",
       "barcodes": [],
-      "scraped_at": "2026-12-06T22:00:00+02:00"
+      "scraped_at": "2026-12-12 00:20"
     },
     {
       "store_id": "ace",

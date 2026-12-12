@@ -1,10 +1,58 @@
 from __future__ import annotations
 
+import json
+from pathlib import Path
 from typing import Any
 
 from core.normalizer import VariantSignature, barcode_variants, extract_variant_signature
 
 ANOMALY_DROP_THRESHOLD = 0.30  # >30% cheaper than our official price triggers Price Match Guard
+
+ELIGIBILITY_HOLD_PATH = Path(__file__).resolve().parent.parent / "overrides" / "eligibility-hold.json"
+
+
+def _load_eligibility_hold() -> dict[str, Any]:
+    """Internal eligibility hold (overrides/eligibility-hold.json). Missing/invalid file = no holds."""
+    try:
+        with ELIGIBILITY_HOLD_PATH.open(encoding="utf-8") as fh:
+            data = json.load(fh)
+        if isinstance(data, dict):
+            return data
+    except (OSError, ValueError):
+        pass
+    return {}
+
+
+def _is_held(offer: dict[str, Any], hold: dict[str, Any]) -> bool:
+    if not hold:
+        return False
+    store = str(offer.get("store_id") or offer.get("store_name") or "").strip().lower()
+    store_name = str(offer.get("store_name") or "").strip().lower()
+    url = str(offer.get("url") or "").strip()
+    status = str(offer.get("importer_status") or "").strip().lower()
+    for entry in hold.get("held_urls") or []:
+        if (
+            str(entry.get("store", "")).strip().lower() in (store, store_name)
+            and str(entry.get("url", "")).strip() == url
+        ):
+            return True
+    for rule in hold.get("rules") or []:
+        if str(rule.get("store", "")).strip().lower() not in (store, store_name):
+            continue
+        wanted = str(rule.get("importer_status", "")).strip().lower()
+        if wanted and status != wanted:
+            continue
+        whitelist_key = str(rule.get("unless_url_in") or "").strip()
+        whitelist = {str(u).strip() for u in (hold.get(whitelist_key) or [])} if whitelist_key else set()
+        if url and url in whitelist:
+            continue
+        return True
+    return False
+
+
+
+
+_ELIGIBILITY_HOLD = _load_eligibility_hold()
 
 
 def match_catalog_to_competitors(
@@ -14,6 +62,8 @@ def match_catalog_to_competitors(
     indexed_offers: list[tuple[dict[str, Any], VariantSignature, set[str], str]] = []
     for offer in competitor_offers:
         if offer.get("importer_status") == "parallel":
+            continue
+        if _is_held(offer, _ELIGIBILITY_HOLD):
             continue
         if float(offer.get("price", 0)) <= 0:
             continue

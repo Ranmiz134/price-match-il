@@ -1,8 +1,8 @@
 {
   "store_id": "sheet_ace",
   "store_name": "ACE",
-  "last_ok_at": "2026-12-12T19:06:15.326229+00:00",
-  "count": 105,
+  "last_ok_at": "2026-12-13T02:24:36.059994+00:00",
+  "count": 106,
   "items": [
     {
       "store_id": "ace",
@@ -392,7 +392,7 @@
       "importer_text": "official",
       "sku": "99216-011-07",
       "barcodes": [],
-      "scraped_at": "2026-12-11 12:38"
+      "scraped_at": "2026-12-13 02:31"
     },
     {
       "store_id": "ace",
@@ -407,7 +407,7 @@
       "importer_text": "official",
       "sku": "99216-001-06",
       "barcodes": [],
-      "scraped_at": "2026-12-11 12:38"
+      "scraped_at": "2026-12-13 03:31"
     },
     {
       "store_id": "ace",
@@ -1003,11 +1003,11 @@
       "price": 800.0,
       "url": "https://www.ace.co.il/4476252",
       "in_stock": true,
-      "importer_status": "unverified",
-      "importer_text": "unverified",
+      "importer_status": "official",
+      "importer_text": "official",
       "sku": "91000-002-14",
       "barcodes": [],
-      "scraped_at": "2026-12-11 10:37"
+      "scraped_at": "2026-12-13 01:31"
     },
     {
       "store_id": "ace",
@@ -1198,11 +1198,11 @@
       "price": 2799.0,
       "url": "https://www.ace.co.il/4486682",
       "in_stock": true,
-      "importer_status": "unverified",
-      "importer_text": "unverified",
+      "importer_status": "official",
+      "importer_text": "official",
       "sku": "77001-001-98",
       "barcodes": [],
-      "scraped_at": "2026-12-11 09:37"
+      "scraped_at": "2026-12-13 01:31"
     },
     {
       "store_id": "ace",
@@ -1288,11 +1288,11 @@
       "price": 629.0,
       "url": "https://www.ace.co.il/4499106",
       "in_stock": true,
-      "importer_status": "unverified",
-      "importer_text": "unverified",
+      "importer_status": "official",
+      "importer_text": "official",
       "sku": "99607-870-25",
       "barcodes": [],
-      "scraped_at": "2026-12-11 12:38"
+      "scraped_at": "2026-12-13 02:31"
     },
     {
       "store_id": "ace",
@@ -1393,11 +1393,11 @@
       "price": 649.0,
       "url": "https://www.ace.co.il/4465171",
       "in_stock": true,
-      "importer_status": "unverified",
-      "importer_text": "unverified",
+      "importer_status": "official",
+      "importer_text": "official",
       "sku": "55555-160-05",
       "barcodes": [],
-      "scraped_at": "2026-12-11 10:37"
+      "scraped_at": "2026-12-13 02:31"
     },
     {
       "store_id": "ace",
@@ -1498,11 +1498,11 @@
       "price": 899.0,
       "url": "https://www.ace.co.il/4502532",
       "in_stock": true,
-      "importer_status": "unverified",
-      "importer_text": "unverified",
+      "importer_status": "official",
+      "importer_text": "official",
       "sku": "77001-003-09",
       "barcodes": [],
-      "scraped_at": "2026-12-11 10:37"
+      "scraped_at": "2026-12-13 01:31"
     },
     {
       "store_id": "ace",
@@ -1578,6 +1578,21 @@
       "sku": "77000-000-95",
       "barcodes": [],
       "scraped_at": "2026-12-12 06:21"
+    },
+    {
+      "store_id": "ace",
+      "store_name": "ACE",
+      "our_sku": "77001-002-02",
+      "our_product_name": "ג'קוזי מתנפח Cloud LR062-NA מבית MSpa – מתאים ל־6 אנשים",
+      "title": "גקוזי מתנפח Cloud LR062-NA מבית MSpa – מתאים ל־6 אנשים",
+      "price": 1339.0,
+      "url": "https://www.ace.co.il/4486681",
+      "in_stock": true,
+      "importer_status": "official",
+      "importer_text": "official",
+      "sku": "77001-002-02",
+      "barcodes": [],
+      "scraped_at": "2026-12-13 03:59"
     }
   ]
 }

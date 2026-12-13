@@ -1,7 +1,7 @@
 {
   "store_id": "sheet_kravitz",
   "store_name": "Kravitz",
-  "last_ok_at": "2026-12-13T02:24:36.066192+00:00",
+  "last_ok_at": "2026-12-13T18:38:22.224091+00:00",
   "count": 177,
   "items": [
     {
@@ -62,7 +62,7 @@
       "importer_text": "official",
       "sku": "99999-955-09",
       "barcodes": [],
-      "scraped_at": "2026-12-12 21:30"
+      "scraped_at": "2026-12-13 08:35"
     },
     {
       "store_id": "kravitz",
@@ -70,14 +70,14 @@
       "our_sku": "41209-652-58",
       "our_product_name": "אוזניות אלחוטיות +Shokz OPENFIT 2 שחור",
       "title": "אוזניות אלחוטיות Shokz Openfit 2 Plus Open-Ear - שחור",
-      "price": 999.0,
+      "price": 799.0,
       "url": "https://www.kravitz.co.il/products/%D7%90%D7%95%D7%96%D7%A0%D7%99%D7%95%D7%AA-%D7%90%D7%9C%D7%97%D7%95%D7%98%D7%99%D7%95%D7%AA-shokz-openfit-2-plus-open-ear?variant=50910557176104",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "41209-652-58",
       "barcodes": [],
-      "scraped_at": "2026-11-22 10:39"
+      "scraped_at": "2026-12-13 16:42"
     },
     {
       "store_id": "kravitz",
@@ -85,14 +85,14 @@
       "our_sku": "41209-652-59",
       "our_product_name": "אוזניות אלחוטיות +Shokz OPENFIT 2 אפור",
       "title": "אוזניות אלחוטיות Shokz Openfit 2 Plus Open-Ear - אפור",
-      "price": 999.0,
+      "price": 799.0,
       "url": "https://www.kravitz.co.il/products/%D7%90%D7%95%D7%96%D7%A0%D7%99%D7%95%D7%AA-%D7%90%D7%9C%D7%97%D7%95%D7%98%D7%99%D7%95%D7%AA-shokz-openfit-2-plus-open-ear?variant=50910557208872",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "41209-652-59",
       "barcodes": [],
-      "scraped_at": "2026-11-22 10:39"
+      "scraped_at": "2026-12-13 16:42"
     },
     {
       "store_id": "kravitz",
@@ -100,14 +100,14 @@
       "our_sku": "41209-652-53",
       "our_product_name": "אוזניות הולכת עצם Shokz OpenRun USB-C שחור",
       "title": "אוזניות ספורט הולכת עצם Shokz Openrun USB-C - שחור",
-      "price": 699.0,
+      "price": 499.0,
       "url": "https://www.kravitz.co.il/products/%D7%90%D7%95%D7%96%D7%A0%D7%99%D7%95%D7%AA-%D7%A1%D7%A4%D7%95%D7%A8%D7%98-%D7%94%D7%95%D7%9C%D7%9B%D7%AA-%D7%A2%D7%A6%D7%9D-shokz-openrun-usb-c?variant=50906751107368",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "41209-652-53",
       "barcodes": [],
-      "scraped_at": "2026-11-22 10:39"
+      "scraped_at": "2026-12-13 16:42"
     },
     {
       "store_id": "kravitz",
@@ -1202,7 +1202,7 @@
       "importer_text": "official",
       "sku": "81000-011-03",
       "barcodes": [],
-      "scraped_at": "2026-12-12 21:30"
+      "scraped_at": "2026-12-13 08:35"
     },
     {
       "store_id": "kravitz",
@@ -1217,7 +1217,7 @@
       "importer_text": "official",
       "sku": "81000-011-04",
       "barcodes": [],
-      "scraped_at": "2026-12-12 21:30"
+      "scraped_at": "2026-12-13 08:35"
     },
     {
       "store_id": "kravitz",
@@ -1397,7 +1397,7 @@
       "importer_text": "official",
       "sku": "90905-801-34",
       "barcodes": [],
-      "scraped_at": "2026-12-12 21:30"
+      "scraped_at": "2026-12-13 08:35"
     },
     {
       "store_id": "kravitz",

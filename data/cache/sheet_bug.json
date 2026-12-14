@@ -1,8 +1,8 @@
 {
   "store_id": "sheet_bug",
   "store_name": "באג (Bug)",
-  "last_ok_at": "2026-12-13T18:38:22.220085+00:00",
-  "count": 291,
+  "last_ok_at": "2026-12-14T02:24:29.731650+00:00",
+  "count": 294,
   "items": [
     {
       "store_id": "bug",
@@ -4368,6 +4368,51 @@
       "sku": "90905-700-01",
       "barcodes": [],
       "scraped_at": "2026-12-13 12:41"
+    },
+    {
+      "store_id": "bug",
+      "store_name": "באג (Bug)",
+      "our_sku": "90905-802-12",
+      "our_product_name": "מקלדת גיימינג מכנית-אופטית דגם Vulcan II Mini מבית Turtle Beach",
+      "title": "מקלדת גיימינג קומפקטית Vulcan II Mini Turtle Beach",
+      "price": 549.0,
+      "url": "https://www.bug.co.il/brand/turtlebeach/vulcan/ii/mini",
+      "in_stock": true,
+      "importer_status": "official",
+      "importer_text": "official",
+      "sku": "90905-802-12",
+      "barcodes": [],
+      "scraped_at": "2026-12-13 20:44"
+    },
+    {
+      "store_id": "bug",
+      "store_name": "באג (Bug)",
+      "our_sku": "90905-801-61",
+      "our_product_name": "עכבר גיימינג אלחוטי דגם Burst II Pro שחור מבית Turtle Beach",
+      "title": "עכבר גיימינג אלחוטי Burst II Pro Wireless - שחור Turtle Beach",
+      "price": 499.0,
+      "url": "https://www.bug.co.il/brand/turtlebeach/burst/ii/pro/wireless/black",
+      "in_stock": true,
+      "importer_status": "official",
+      "importer_text": "official",
+      "sku": "90905-801-61",
+      "barcodes": [],
+      "scraped_at": "2026-12-13 20:44"
+    },
+    {
+      "store_id": "bug",
+      "store_name": "באג (Bug)",
+      "our_sku": "90905-001-12",
+      "our_product_name": "אוזניות גיימינג אלחוטיות Turtle Beach Atlas Air",
+      "title": "אוזניות גיימינג אלחוטיות Atlas Air Headset שחור Turtle Beach",
+      "price": 699.0,
+      "url": "https://www.bug.co.il/brand/turtlebeach/atlas/air/headset",
+      "in_stock": true,
+      "importer_status": "official",
+      "importer_text": "official",
+      "sku": "90905-001-12",
+      "barcodes": [],
+      "scraped_at": "2026-12-13 20:44"
     }
   ]
 }

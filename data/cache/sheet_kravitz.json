@@ -1,8 +1,8 @@
 {
   "store_id": "sheet_kravitz",
   "store_name": "Kravitz",
-  "last_ok_at": "2026-12-13T18:38:22.224091+00:00",
-  "count": 177,
+  "last_ok_at": "2026-12-14T02:24:29.736091+00:00",
+  "count": 179,
   "items": [
     {
       "store_id": "kravitz",
@@ -115,14 +115,14 @@
       "our_sku": "41209-652-54",
       "our_product_name": "אוזניות הולכת עצם Shokz OpenRun USB-C כחול",
       "title": "אוזניות ספורט הולכת עצם Shokz Openrun USB-C - כחול",
-      "price": 699.0,
+      "price": 499.0,
       "url": "https://www.kravitz.co.il/products/%D7%90%D7%95%D7%96%D7%A0%D7%99%D7%95%D7%AA-%D7%A1%D7%A4%D7%95%D7%A8%D7%98-%D7%94%D7%95%D7%9C%D7%9B%D7%AA-%D7%A2%D7%A6%D7%9D-shokz-openrun-usb-c?variant=50906751140136",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "41209-652-54",
       "barcodes": [],
-      "scraped_at": "2026-11-22 10:39"
+      "scraped_at": "2026-12-14 00:44"
     },
     {
       "store_id": "kravitz",
@@ -130,14 +130,14 @@
       "our_sku": "90903-001-51",
       "our_product_name": "אוזניות אלחוטיות Razer BlackShark V3 Pro – שחור",
       "title": "אוזניות אלחוטיות Razer BlackShark V3 Pro - שחור",
-      "price": 975.0,
-      "url": "https://www.kravitz.co.il/products/%D7%90%D7%95%D7%96%D7%A0%D7%99%D7%95%D7%AA-%D7%90%D7%9C%D7%97%D7%95%D7%98%D7%99%D7%95%D7%AA-razer-blackshark-v3-pro?variant=51806293098792",
-      "in_stock": true,
+      "price": 999.0,
+      "url": "https://www.kravitz.co.il/products/%D7%90%D7%95%D7%96%D7%A0%D7%99%D7%95%D7%AA-%D7%90%D7%9C%D7%97%D7%95%D7%98%D7%99%D7%95%D7%AA-razer-blackshark-v3-pro?variant=51806293131560",
+      "in_stock": false,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "90903-001-51",
       "barcodes": [],
-      "scraped_at": "2026-11-22 10:39"
+      "scraped_at": "2026-12-14 00:44"
     },
     {
       "store_id": "kravitz",
@@ -145,14 +145,14 @@
       "our_sku": "90903-001-52",
       "our_product_name": "אוזניות אלחוטיות Razer BlackShark V3 Pro – לבן",
       "title": "אוזניות אלחוטיות Razer BlackShark V3 Pro - לבן",
-      "price": 975.0,
-      "url": "https://www.kravitz.co.il/products/%D7%90%D7%95%D7%96%D7%A0%D7%99%D7%95%D7%AA-%D7%90%D7%9C%D7%97%D7%95%D7%98%D7%99%D7%95%D7%AA-razer-blackshark-v3-pro?variant=51806293131560",
-      "in_stock": true,
+      "price": 679.0,
+      "url": "https://www.kravitz.co.il/products/%D7%90%D7%95%D7%96%D7%A0%D7%99%D7%95%D7%AA-%D7%90%D7%9C%D7%97%D7%95%D7%98%D7%99%D7%95%D7%AA-razer-blackshark-v3-pro?variant=51806293098792",
+      "in_stock": false,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "90903-001-52",
       "barcodes": [],
-      "scraped_at": "2026-11-22 10:39"
+      "scraped_at": "2026-12-14 00:44"
     },
     {
       "store_id": "kravitz",
@@ -2658,6 +2658,36 @@
       "sku": "99999-958-45",
       "barcodes": [],
       "scraped_at": "2026-11-25 23:35"
+    },
+    {
+      "store_id": "kravitz",
+      "store_name": "Kravitz",
+      "our_sku": "91000-002-16",
+      "our_product_name": "כסא מנהלים פרימיום ארגונומי MWMS600 מבית MIRACASE",
+      "title": "כיסא מנהלים פרימיום ארגונומי Miracase MWMS600",
+      "price": 1850.0,
+      "url": "https://www.kravitz.co.il/products/%D7%9B%D7%A1%D7%90-%D7%9E%D7%A0%D7%94%D7%9C%D7%99%D7%9D-%D7%A4%D7%A8%D7%99%D7%9E%D7%99%D7%95%D7%9D-%D7%90%D7%A8%D7%92%D7%95%D7%A0%D7%95%D7%9E%D7%99-mc-1118e?variant=49698452111656",
+      "in_stock": false,
+      "importer_status": "official",
+      "importer_text": "official",
+      "sku": "91000-002-16",
+      "barcodes": [],
+      "scraped_at": "2026-12-13 22:44"
+    },
+    {
+      "store_id": "kravitz",
+      "store_name": "Kravitz",
+      "our_sku": "99607-870-33",
+      "our_product_name": "טאבלט ילדים KIDS OUKITEL OT6 4+64 10.1 אפור + כיסוי ורוד",
+      "title": "טאבלט Oukitel OT6 Kids WiFi 10.1\" 4+64GB אפור + כיסוי ורוד",
+      "price": 659.0,
+      "url": "https://www.kravitz.co.il/products/%D7%98%D7%90%D7%91%D7%9C%D7%98-oukitel-ot6-kids-wifi-10-1-4-64gb-%D7%90%D7%A4%D7%95%D7%A8-%D7%9B%D7%99%D7%A1%D7%95%D7%99-%D7%95%D7%A8%D7%95%D7%93?variant=52318921031976",
+      "in_stock": true,
+      "importer_status": "unverified",
+      "importer_text": "unverified",
+      "sku": "99607-870-33",
+      "barcodes": [],
+      "scraped_at": "2026-12-13 23:44"
     }
   ]
 }

@@ -1,8 +1,8 @@
 {
   "store_id": "sheet_kravitz",
   "store_name": "Kravitz",
-  "last_ok_at": "2026-12-14T02:24:29.736091+00:00",
-  "count": 179,
+  "last_ok_at": "2026-12-14T20:12:12.840432+00:00",
+  "count": 182,
   "items": [
     {
       "store_id": "kravitz",
@@ -160,14 +160,14 @@
       "our_sku": "90903-007-16",
       "our_product_name": "כיסא אפור בהיר RAZER ISKUR V2 X  FABRIC",
       "title": "מושב גיימינג בד  Razer Iskur V2 X Fabric",
-      "price": 719.0,
+      "price": 1179.0,
       "url": "https://www.kravitz.co.il/products/%D7%9E%D7%95%D7%A9%D7%91-%D7%92%D7%99%D7%99%D7%9E%D7%99%D7%A0%D7%92-%D7%91%D7%93-razer-iskur-v2-x-fabric?variant=50858412769576",
-      "in_stock": true,
+      "in_stock": false,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "90903-007-16",
       "barcodes": [],
-      "scraped_at": "2026-11-22 10:39"
+      "scraped_at": "2026-12-14 13:49"
     },
     {
       "store_id": "kravitz",
@@ -190,14 +190,14 @@
       "our_sku": "99226-000-23",
       "our_product_name": "תחנת כח ניידת  BLUETTI AC180P   1440WH",
       "title": "תחנת כוח ניידת Bluetti AC180P | 1800W | 1440Wh",
-      "price": 3999.0,
+      "price": 5599.0,
       "url": "https://www.kravitz.co.il/products/%D7%AA%D7%97%D7%A0%D7%AA-%D7%9B%D7%95%D7%97-%D7%A0%D7%99%D7%99%D7%93%D7%AA-bluetti-ac180p-1800w-1440wh?variant=47841934573864",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "99226-000-23",
       "barcodes": [],
-      "scraped_at": "2026-11-22 11:01"
+      "scraped_at": "2026-12-14 13:49"
     },
     {
       "store_id": "kravitz",
@@ -208,11 +208,11 @@
       "price": 1390.0,
       "url": "https://www.kravitz.co.il/products/%D7%A4%D7%90%D7%A0%D7%9C-%D7%A1%D7%95%D7%9C%D7%90%D7%A8%D7%99-bluetti-pv120s?variant=48463903260968",
       "in_stock": true,
-      "importer_status": "official",
-      "importer_text": "official",
+      "importer_status": "unverified",
+      "importer_text": "unverified",
       "sku": "99226-000-39",
       "barcodes": [],
-      "scraped_at": "2026-11-22 11:01"
+      "scraped_at": "2026-12-14 13:49"
     },
     {
       "store_id": "kravitz",
@@ -235,14 +235,14 @@
       "our_sku": "90903-005-50",
       "our_product_name": "עכבר אלחוטי Razer DeathAdder V4 Pro – שחור",
       "title": "עכבר אלחוטי Razer DeathAdder V4 Pro - שחור",
-      "price": 499.0,
+      "price": 690.0,
       "url": "https://www.kravitz.co.il/products/%D7%A2%D7%9B%D7%91%D7%A8-%D7%90%D7%9C%D7%97%D7%95%D7%98%D7%99-razer-deathadder-v4-pro?variant=51806319280424",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "90903-005-50",
       "barcodes": [],
-      "scraped_at": "2026-11-22 11:21"
+      "scraped_at": "2026-12-14 22:06"
     },
     {
       "store_id": "kravitz",
@@ -250,14 +250,14 @@
       "our_sku": "90903-005-51",
       "our_product_name": "עכבר אלחוטי Razer DeathAdder V4 Pro – לבן",
       "title": "עכבר אלחוטי Razer DeathAdder V4 Pro - לבן",
-      "price": 499.0,
+      "price": 690.0,
       "url": "https://www.kravitz.co.il/products/%D7%A2%D7%9B%D7%91%D7%A8-%D7%90%D7%9C%D7%97%D7%95%D7%98%D7%99-razer-deathadder-v4-pro?variant=51806319247656",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "90903-005-51",
       "barcodes": [],
-      "scraped_at": "2026-11-22 11:21"
+      "scraped_at": "2026-12-14 22:06"
     },
     {
       "store_id": "kravitz",
@@ -1202,7 +1202,7 @@
       "importer_text": "official",
       "sku": "81000-011-03",
       "barcodes": [],
-      "scraped_at": "2026-12-13 08:35"
+      "scraped_at": "2026-12-14 15:49"
     },
     {
       "store_id": "kravitz",
@@ -1217,7 +1217,7 @@
       "importer_text": "official",
       "sku": "81000-011-04",
       "barcodes": [],
-      "scraped_at": "2026-12-13 08:35"
+      "scraped_at": "2026-12-14 15:49"
     },
     {
       "store_id": "kravitz",
@@ -1397,7 +1397,7 @@
       "importer_text": "official",
       "sku": "90905-801-34",
       "barcodes": [],
-      "scraped_at": "2026-12-13 08:35"
+      "scraped_at": "2026-12-14 16:49"
     },
     {
       "store_id": "kravitz",
@@ -2672,7 +2672,7 @@
       "importer_text": "official",
       "sku": "91000-002-16",
       "barcodes": [],
-      "scraped_at": "2026-12-13 22:44"
+      "scraped_at": "2026-12-14 15:49"
     },
     {
       "store_id": "kravitz",
@@ -2687,7 +2687,52 @@
       "importer_text": "unverified",
       "sku": "99607-870-33",
       "barcodes": [],
-      "scraped_at": "2026-12-13 23:44"
+      "scraped_at": "2026-12-14 15:49"
+    },
+    {
+      "store_id": "kravitz",
+      "store_name": "Kravitz",
+      "our_sku": "90902-801-78",
+      "our_product_name": "מושב גיימינג בד-אפור בהיר SCORPIUS PERFORMANCE",
+      "title": "מושב גיימינג בד Scorpius Performance",
+      "price": 799.0,
+      "url": "https://www.kravitz.co.il/products/%D7%9E%D7%95%D7%A9%D7%91-%D7%92%D7%99%D7%99%D7%9E%D7%99%D7%A0%D7%92-%D7%91%D7%93-scorpius-performance?variant=47630064353576",
+      "in_stock": false,
+      "importer_status": "official",
+      "importer_text": "official",
+      "sku": "90902-801-78",
+      "barcodes": [],
+      "scraped_at": "2026-12-14 21:02"
+    },
+    {
+      "store_id": "kravitz",
+      "store_name": "Kravitz",
+      "our_sku": "90902-807-16",
+      "our_product_name": "כסא בר מעבדה עמידה ישיבה עגול ארגונומי כולל כיוון גובה הטיה ומנשא רגלים",
+      "title": "כסא מעבדה בר עגול ארגונומי Lumi שחור",
+      "price": 450.0,
+      "url": "https://www.kravitz.co.il/products/%D7%9B%D7%A1%D7%90-%D7%9E%D7%A2%D7%91%D7%93%D7%94-%D7%91%D7%A8-%D7%A2%D7%92%D7%95%D7%9C-%D7%90%D7%A8%D7%92%D7%95%D7%A0%D7%95%D7%9E%D7%99-lumi-%D7%A9%D7%97%D7%95%D7%A8?variant=48875493884200",
+      "in_stock": true,
+      "importer_status": "unverified",
+      "importer_text": "unverified",
+      "sku": "90902-807-16",
+      "barcodes": [],
+      "scraped_at": "2026-12-14 21:02"
+    },
+    {
+      "store_id": "kravitz",
+      "store_name": "Kravitz",
+      "our_sku": "99216-008-23",
+      "our_product_name": "פח  רגלית שחור מט 40 ליטר HANNA  EK6268",
+      "title": "פח רגלית מלבני EKO Hana Ek6268 40L",
+      "price": 399.0,
+      "url": "https://www.kravitz.co.il/products/%D7%A4%D7%97-%D7%A8%D7%92%D7%9C%D7%99%D7%AA-%D7%9E%D7%9C%D7%91%D7%A0%D7%99-eko-hana-ek6268-40l?variant=50893773799720",
+      "in_stock": false,
+      "importer_status": "official",
+      "importer_text": "official",
+      "sku": "99216-008-23",
+      "barcodes": [],
+      "scraped_at": "2026-12-14 21:02"
     }
   ]
 }

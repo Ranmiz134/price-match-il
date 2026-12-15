@@ -1,7 +1,7 @@
 {
   "store_id": "sheet_bug",
   "store_name": "באג (Bug)",
-  "last_ok_at": "2026-12-14T20:12:12.837462+00:00",
+  "last_ok_at": "2026-12-15T02:23:18.900333+00:00",
   "count": 298,
   "items": [
     {
@@ -415,14 +415,14 @@
       "our_sku": "99999-955-09",
       "our_product_name": "מייצב OSMO   MOBILE 8",
       "title": "מייצב Osmo Mobile 8 DJI",
-      "price": 499.0,
+      "price": 599.0,
       "url": "https://www.bug.co.il/brand/dji/osmo/mobile/8",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "99999-955-09",
       "barcodes": [],
-      "scraped_at": "2026-12-13 13:41"
+      "scraped_at": "2026-12-15 02:07"
     },
     {
       "store_id": "bug",
@@ -535,14 +535,14 @@
       "our_sku": "99999-952-79",
       "our_product_name": "DJI Osmo 360",
       "title": "מצלמה Osmo 360 Standard Combo DJI",
-      "price": 899.0,
+      "price": 1749.0,
       "url": "https://www.bug.co.il/brand/dji/osmo/360/standard/combo",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "99999-952-79",
       "barcodes": [],
-      "scraped_at": "2026-12-13 13:41"
+      "scraped_at": "2026-12-15 02:07"
     },
     {
       "store_id": "bug",

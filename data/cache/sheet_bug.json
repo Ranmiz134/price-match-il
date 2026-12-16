@@ -1,7 +1,7 @@
 {
   "store_id": "sheet_bug",
   "store_name": "באג (Bug)",
-  "last_ok_at": "2026-12-15T23:56:08.138065+00:00",
+  "last_ok_at": "2026-12-16T02:25:20.007077+00:00",
   "count": 297,
   "items": [
     {
@@ -1075,14 +1075,14 @@
       "our_sku": "90904-720-69",
       "our_product_name": "אוזניות גיימינג דגם Void Wireless V2 בצבע שחור מבית Corsair",
       "title": "קורסר - Corsair אוזניות גיימינג אלחוטיות VOID WIRELESS v2",
-      "price": 329.0,
+      "price": 449.0,
       "url": "https://www.bug.co.il/brand/corsair/void/wireless/v2/black",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "90904-720-69",
       "barcodes": [],
-      "scraped_at": "2026-11-30 09:14"
+      "scraped_at": "2026-12-16 02:14"
     },
     {
       "store_id": "bug",
@@ -2095,14 +2095,14 @@
       "our_sku": "90904-111-01",
       "our_product_name": "מארז גיימינג CORSAIR 4 In 1 Gaming Bundle",
       "title": "מארז גיימינג 4In 1 Gaming Bundle קורסר - Corsair",
-      "price": 349.0,
+      "price": 499.0,
       "url": "https://www.bug.co.il/brand/corsair/4/in/1/gaming/bundle",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "90904-111-01",
       "barcodes": [],
-      "scraped_at": "2026-11-30 09:14"
+      "scraped_at": "2026-12-16 02:14"
     },
     {
       "store_id": "bug",
@@ -2935,14 +2935,14 @@
       "our_sku": "90909-121-85",
       "our_product_name": "מכונת חיתוך joy 2",
       "title": "מכונת חיתוך Joy 2 + Essential Bundle קריקט",
-      "price": 664.0,
+      "price": 949.0,
       "url": "https://www.bug.co.il/brand/cricut/joy/2/essential/bundle",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "90909-121-85",
       "barcodes": [],
-      "scraped_at": "2026-12-05T05:49:00+02:00"
+      "scraped_at": "2026-12-16 02:14"
     },
     {
       "store_id": "bug",

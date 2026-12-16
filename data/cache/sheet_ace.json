@@ -1,7 +1,7 @@
 {
   "store_id": "sheet_ace",
   "store_name": "ACE",
-  "last_ok_at": "2026-12-15T23:56:08.137076+00:00",
+  "last_ok_at": "2026-12-16T02:25:20.005619+00:00",
   "count": 107,
   "items": [
     {
@@ -467,7 +467,7 @@
       "importer_text": "official",
       "sku": "99219-001-15",
       "barcodes": [],
-      "scraped_at": "2026-12-12 11:24"
+      "scraped_at": "2026-12-16 03:14"
     },
     {
       "store_id": "ace",
@@ -1067,7 +1067,7 @@
       "importer_text": "official",
       "sku": "77001-001-92",
       "barcodes": [],
-      "scraped_at": "2026-12-12 11:24"
+      "scraped_at": "2026-12-16 03:14"
     },
     {
       "store_id": "ace",

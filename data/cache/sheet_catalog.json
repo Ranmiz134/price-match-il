@@ -1,8 +1,8 @@
 {
   "store_id": "sheet_catalog",
   "store_name": "DJI / בנדא (Sheets)",
-  "last_ok_at": "2026-12-15T23:56:07.863064+00:00",
-  "count": 1989,
+  "last_ok_at": "2026-12-16T02:25:19.644428+00:00",
+  "count": 1991,
   "items": [
     {
       "id": "sheet:99999-959-03",
@@ -18105,9 +18105,9 @@
       "barcodes": [
         "0725882069661"
       ],
-      "our_price": 799.0,
+      "our_price": 599.0,
       "regular_price": null,
-      "is_on_sale": false,
+      "is_on_sale": true,
       "in_stock": true,
       "source_id": "benda_store",
       "source_name": "בנדא סטור",
@@ -18124,9 +18124,9 @@
       "barcodes": [
         "0725882069654"
       ],
-      "our_price": 799.0,
+      "our_price": 599.0,
       "regular_price": null,
-      "is_on_sale": false,
+      "is_on_sale": true,
       "in_stock": true,
       "source_id": "benda_store",
       "source_name": "בנדא סטור",
@@ -18143,9 +18143,9 @@
       "barcodes": [
         "0725882069647"
       ],
-      "our_price": 799.0,
+      "our_price": 599.0,
       "regular_price": null,
-      "is_on_sale": false,
+      "is_on_sale": true,
       "in_stock": true,
       "source_id": "benda_store",
       "source_name": "בנדא סטור",
@@ -19872,9 +19872,9 @@
       "barcodes": [
         "0725882065021"
       ],
-      "our_price": 519.0,
+      "our_price": 389.0,
       "regular_price": null,
-      "is_on_sale": false,
+      "is_on_sale": true,
       "in_stock": true,
       "source_id": "benda_store",
       "source_name": "בנדא סטור",
@@ -19891,9 +19891,9 @@
       "barcodes": [
         "0725882065151"
       ],
-      "our_price": 3949.0,
+      "our_price": 2949.0,
       "regular_price": null,
-      "is_on_sale": false,
+      "is_on_sale": true,
       "in_stock": true,
       "source_id": "benda_store",
       "source_name": "בנדא סטור",
@@ -19910,9 +19910,9 @@
       "barcodes": [
         "0725882065144"
       ],
-      "our_price": 3399.0,
+      "our_price": 2549.0,
       "regular_price": null,
-      "is_on_sale": false,
+      "is_on_sale": true,
       "in_stock": true,
       "source_id": "benda_store",
       "source_name": "בנדא סטור",
@@ -19929,9 +19929,9 @@
       "barcodes": [
         "0725882065120"
       ],
-      "our_price": 3399.0,
+      "our_price": 2549.0,
       "regular_price": null,
-      "is_on_sale": false,
+      "is_on_sale": true,
       "in_stock": true,
       "source_id": "benda_store",
       "source_name": "בנדא סטור",
@@ -19948,9 +19948,9 @@
       "barcodes": [
         "0725882053929"
       ],
-      "our_price": 279.0,
+      "our_price": 209.0,
       "regular_price": null,
-      "is_on_sale": false,
+      "is_on_sale": true,
       "in_stock": true,
       "source_id": "benda_store",
       "source_name": "בנדא סטור",
@@ -19967,9 +19967,9 @@
       "barcodes": [
         "0725882064321"
       ],
-      "our_price": 1699.0,
+      "our_price": 1249.0,
       "regular_price": null,
-      "is_on_sale": false,
+      "is_on_sale": true,
       "in_stock": true,
       "source_id": "benda_store",
       "source_name": "בנדא סטור",
@@ -19986,9 +19986,9 @@
       "barcodes": [
         "0725882060491"
       ],
-      "our_price": 1699.0,
+      "our_price": 1249.0,
       "regular_price": null,
-      "is_on_sale": false,
+      "is_on_sale": true,
       "in_stock": true,
       "source_id": "benda_store",
       "source_name": "בנדא סטור",
@@ -20005,9 +20005,9 @@
       "barcodes": [
         "0725882060477"
       ],
-      "our_price": 1199.0,
+      "our_price": 899.0,
       "regular_price": null,
-      "is_on_sale": false,
+      "is_on_sale": true,
       "in_stock": true,
       "source_id": "benda_store",
       "source_name": "בנדא סטור",
@@ -20024,9 +20024,9 @@
       "barcodes": [
         "0725882064468"
       ],
-      "our_price": 2269.0,
+      "our_price": 2249.0,
       "regular_price": null,
-      "is_on_sale": false,
+      "is_on_sale": true,
       "in_stock": true,
       "source_id": "benda_store",
       "source_name": "בנדא סטור",
@@ -23619,9 +23619,9 @@
       "barcodes": [
         "0725882066752"
       ],
-      "our_price": 1999.0,
+      "our_price": 1499.0,
       "regular_price": null,
-      "is_on_sale": false,
+      "is_on_sale": true,
       "in_stock": true,
       "source_id": "benda_store",
       "source_name": "בנדא סטור",
@@ -25308,9 +25308,9 @@
       "barcodes": [
         "0725882070933"
       ],
-      "our_price": 519.0,
+      "our_price": 389.0,
       "regular_price": null,
-      "is_on_sale": false,
+      "is_on_sale": true,
       "in_stock": true,
       "source_id": "benda_store",
       "source_name": "בנדא סטור",
@@ -25327,9 +25327,9 @@
       "barcodes": [
         "0725882051291"
       ],
-      "our_price": 459.0,
+      "our_price": 345.0,
       "regular_price": null,
-      "is_on_sale": false,
+      "is_on_sale": true,
       "in_stock": true,
       "source_id": "benda_store",
       "source_name": "בנדא סטור",
@@ -25346,9 +25346,9 @@
       "barcodes": [
         "0725882060446"
       ],
-      "our_price": 1199.0,
+      "our_price": 899.0,
       "regular_price": null,
-      "is_on_sale": false,
+      "is_on_sale": true,
       "in_stock": true,
       "source_id": "benda_store",
       "source_name": "בנדא סטור",
@@ -25365,9 +25365,9 @@
       "barcodes": [
         "0725882060484"
       ],
-      "our_price": 1669.0,
+      "our_price": 1249.0,
       "regular_price": null,
-      "is_on_sale": false,
+      "is_on_sale": true,
       "in_stock": true,
       "source_id": "benda_store",
       "source_name": "בנדא סטור",
@@ -25384,9 +25384,9 @@
       "barcodes": [
         "0725882064932"
       ],
-      "our_price": 2019.0,
+      "our_price": 1499.0,
       "regular_price": null,
-      "is_on_sale": false,
+      "is_on_sale": true,
       "in_stock": true,
       "source_id": "benda_store",
       "source_name": "בנדא סטור",
@@ -25403,9 +25403,9 @@
       "barcodes": [
         "0725882064925"
       ],
-      "our_price": 1869.0,
+      "our_price": 1399.0,
       "regular_price": null,
-      "is_on_sale": false,
+      "is_on_sale": true,
       "in_stock": true,
       "source_id": "benda_store",
       "source_name": "בנדא סטור",
@@ -25422,9 +25422,9 @@
       "barcodes": [
         "0725882062525"
       ],
-      "our_price": 1669.0,
+      "our_price": 1249.0,
       "regular_price": null,
-      "is_on_sale": false,
+      "is_on_sale": true,
       "in_stock": true,
       "source_id": "benda_store",
       "source_name": "בנדא סטור",
@@ -25441,9 +25441,9 @@
       "barcodes": [
         "0725882062501"
       ],
-      "our_price": 1669.0,
+      "our_price": 1249.0,
       "regular_price": null,
-      "is_on_sale": false,
+      "is_on_sale": true,
       "in_stock": true,
       "source_id": "benda_store",
       "source_name": "בנדא סטור",
@@ -25460,9 +25460,9 @@
       "barcodes": [
         "0725882062488"
       ],
-      "our_price": 1669.0,
+      "our_price": 1249.0,
       "regular_price": null,
-      "is_on_sale": false,
+      "is_on_sale": true,
       "in_stock": true,
       "source_id": "benda_store",
       "source_name": "בנדא סטור",
@@ -25479,9 +25479,9 @@
       "barcodes": [
         "0725882064260"
       ],
-      "our_price": 759.0,
+      "our_price": 569.0,
       "regular_price": null,
-      "is_on_sale": false,
+      "is_on_sale": true,
       "in_stock": true,
       "source_id": "benda_store",
       "source_name": "בנדא סטור",
@@ -35162,9 +35162,9 @@
       "brand": "Polar",
       "sku": "30212-002-33",
       "barcodes": [],
-      "our_price": 1999.0,
+      "our_price": 1499.0,
       "regular_price": null,
-      "is_on_sale": false,
+      "is_on_sale": true,
       "in_stock": true,
       "source_id": "benda_store",
       "source_name": "בנדא סטור",
@@ -36151,6 +36151,40 @@
       "source_id": "benda_store",
       "source_name": "בנדא סטור",
       "source_url": "https://www.bendastore.co.il/product/90905-801-48/",
+      "category": "",
+      "image_url": "",
+      "secondary_sources": []
+    },
+    {
+      "id": "sheet:38142-256-46",
+      "name": "כרטיס זיכרון SanDisk Ultra microSD UHS-I 256GB",
+      "brand": "SanDisk",
+      "sku": "38142-256-46",
+      "barcodes": [],
+      "our_price": 129.0,
+      "regular_price": null,
+      "is_on_sale": false,
+      "in_stock": true,
+      "source_id": "benda_store",
+      "source_name": "בנדא סטור",
+      "source_url": "https://www.bendastore.co.il/product/38142-256-46/",
+      "category": "",
+      "image_url": "",
+      "secondary_sources": []
+    },
+    {
+      "id": "sheet:90902-804-06",
+      "name": "ערכת טעינה עוצמתית לבקרי XBOX",
+      "brand": "Sparkfox",
+      "sku": "90902-804-06",
+      "barcodes": [],
+      "our_price": 139.0,
+      "regular_price": null,
+      "is_on_sale": false,
+      "in_stock": true,
+      "source_id": "benda_store",
+      "source_name": "בנדא סטור",
+      "source_url": "https://www.bendastore.co.il/product/90902-804-06/",
       "category": "",
       "image_url": "",
       "secondary_sources": []

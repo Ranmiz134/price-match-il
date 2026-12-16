@@ -1,7 +1,7 @@
 {
   "store_id": "sheet_kravitz",
   "store_name": "Kravitz",
-  "last_ok_at": "2026-12-16T02:25:20.010855+00:00",
+  "last_ok_at": "2026-12-16T14:58:30.845043+00:00",
   "count": 182,
   "items": [
     {
@@ -602,7 +602,7 @@
       "importer_text": "official",
       "sku": "90902-805-31",
       "barcodes": [],
-      "scraped_at": "2026-11-22T11:35:03.649500+02:00"
+      "scraped_at": "2026-12-16 08:16"
     },
     {
       "store_id": "kravitz",
@@ -850,14 +850,14 @@
       "our_sku": "99360-065-02",
       "our_product_name": "אקסס/ נתב DECO BE65 2 in pack BE9300 WI-FI7 MESH",
       "title": "מגדיל טווח Mesh Deco Be65 Be9300 - Tp-Link",
-      "price": 1499.25,
+      "price": 1999.0,
       "url": "https://www.kravitz.co.il/products/%D7%9E%D7%92%D7%93%D7%99%D7%9C-%D7%98%D7%95%D7%95%D7%97-mesh-deco-be65-be9300-tp-link?variant=51037318185256",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "99360-065-02",
       "barcodes": [],
-      "scraped_at": "2026-11-22T11:35:07.538301+02:00"
+      "scraped_at": "2026-12-16 08:16"
     },
     {
       "store_id": "kravitz",
@@ -2260,14 +2260,14 @@
       "our_sku": "30212-002-22",
       "our_product_name": "Polar Grit X2 Pro שעון ריצה מתקדם עם GPS בצבע שחור",
       "title": "שעון חכם Polar Grit X2 Pro S-L כולל GPS",
-      "price": 3399.0,
-      "url": "https://www.kravitz.co.il/products/%D7%A9%D7%A2%D7%95%D7%9F-%D7%97%D7%9B%D7%9D-polar-grit-x2-pro-s-l-%D7%9B%D7%95%D7%9C%D7%9C-gps",
+      "price": 2549.0,
+      "url": "https://www.kravitz.co.il/products/%D7%A9%D7%A2%D7%95%D7%9F-%D7%97%D7%9B%D7%9D-polar-grit-x2-pro-s-l-%D7%9B%D7%95%D7%9C%D7%9C-gps?variant=49752687608104",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "30212-002-22",
       "barcodes": [],
-      "scraped_at": "2026-11-23 11:21"
+      "scraped_at": "2026-12-16 06:15"
     },
     {
       "store_id": "kravitz",
@@ -2290,14 +2290,14 @@
       "our_sku": "30212-002-06",
       "our_product_name": "שעון חכם POLAR       IGNITE 3 TI SIL BLK S-L",
       "title": "שעון חכם Polar Ignite 3 TI S-L טיטניום שחור/כסף",
-      "price": 1869.0,
-      "url": "https://www.kravitz.co.il/products/%d7%a9%d7%a2%d7%95%d7%9f-%d7%97%d7%9b%d7%9d-polar-ignite-3-s-l-%d7%98%d7%99%d7%98%d7%a0%d7%99%d7%95%d7%9d-%d7%a9%d7%97%d7%95%d7%a8-%d7%9b%d7%a1%d7%a3",
+      "price": 1399.0,
+      "url": "https://www.kravitz.co.il/products/%D7%A9%D7%A2%D7%95%D7%9F-%D7%97%D7%9B%D7%9D-polar-ignite-3-s-l-%D7%98%D7%99%D7%98%D7%A0%D7%99%D7%95%D7%9D-%D7%A9%D7%97%D7%95%D7%A8-%D7%9B%D7%A1%D7%A3?variant=49744567107880",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "30212-002-06",
       "barcodes": [],
-      "scraped_at": "2026-11-23 11:21"
+      "scraped_at": "2026-12-16 07:15"
     },
     {
       "store_id": "kravitz",
@@ -2305,14 +2305,14 @@
       "our_sku": "30212-002-01",
       "our_product_name": "שעון חכם POLAR               UNITE BLK S-L T",
       "title": "שעון חכם Polar Unite S-L T שחור",
-      "price": 759.0,
-      "url": "https://www.kravitz.co.il/products/%D7%A9%D7%A2%D7%95%D7%9F-%D7%9B%D7%95%D7%A9%D7%A8-polar-unite-%D7%A9%D7%97%D7%95%D7%A8",
+      "price": 569.0,
+      "url": "https://www.kravitz.co.il/products/%D7%A9%D7%A2%D7%95%D7%9F-%D7%9B%D7%95%D7%A9%D7%A8-polar-unite-%D7%A9%D7%97%D7%95%D7%A8?variant=49732402479400",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "30212-002-01",
       "barcodes": [],
-      "scraped_at": "2026-11-23 11:21"
+      "scraped_at": "2026-12-16 10:16"
     },
     {
       "store_id": "kravitz",
@@ -2320,14 +2320,14 @@
       "our_sku": "30212-002-15",
       "our_product_name": "שעון חכם POLAR             PACER BLK/BLK S-L",
       "title": "שעון ריצה Polar Pacer S-L כולל GPS",
-      "price": 1199.0,
-      "url": "https://www.kravitz.co.il/products/%D7%A9%D7%A2%D7%95%D7%9F-%D7%A8%D7%99%D7%A6%D7%94-polar-pacer-s-l-%D7%9B%D7%95%D7%9C%D7%9C-gps",
+      "price": 899.0,
+      "url": "https://www.kravitz.co.il/products/%D7%A9%D7%A2%D7%95%D7%9F-%D7%A8%D7%99%D7%A6%D7%94-polar-pacer-s-l-%D7%9B%D7%95%D7%9C%D7%9C-gps?variant=49749061730600",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "30212-002-15",
       "barcodes": [],
-      "scraped_at": "2026-11-23 11:22"
+      "scraped_at": "2026-12-16 09:16"
     },
     {
       "store_id": "kravitz",
@@ -2335,14 +2335,14 @@
       "our_sku": "30212-002-13",
       "our_product_name": "שעון מולטי-ספורט פרימיום Polar Vantage V3 בצבע אפרסק-כסף",
       "title": "שעון מולטי-ספורט פרימיום Polar Vantage V3",
-      "price": 3029.0,
-      "url": "https://www.kravitz.co.il/products/%D7%A9%D7%A2%D7%95%D7%9F-%D7%9E%D7%95%D7%9C%D7%98%D7%99-%D7%A1%D7%A4%D7%95%D7%A8%D7%98-%D7%A4%D7%A8%D7%99%D7%9E%D7%99%D7%95%D7%9D-polar-vantage-v3",
-      "in_stock": true,
+      "price": 2249.0,
+      "url": "https://www.kravitz.co.il/products/%D7%A9%D7%A2%D7%95%D7%9F-%D7%9E%D7%95%D7%9C%D7%98%D7%99-%D7%A1%D7%A4%D7%95%D7%A8%D7%98-%D7%A4%D7%A8%D7%99%D7%9E%D7%99%D7%95%D7%9D-polar-vantage-v3?variant=49745144512808",
+      "in_stock": false,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "30212-002-13",
       "barcodes": [],
-      "scraped_at": "2026-11-23 11:22"
+      "scraped_at": "2026-12-16 06:15"
     },
     {
       "store_id": "kravitz",
@@ -2350,14 +2350,14 @@
       "our_sku": "30212-002-02",
       "our_product_name": "שעון חכם POLAR          IGNITE 3 BLK/BLK S-L",
       "title": "שעון חכם Polar Ignite 3 S-L",
-      "price": 1669.0,
-      "url": "https://www.kravitz.co.il/products/%d7%a9%d7%a2%d7%95%d7%9f-%d7%9b%d7%95%d7%a9%d7%a8-polar-ignite-3",
+      "price": 1249.0,
+      "url": "https://www.kravitz.co.il/products/%D7%A9%D7%A2%D7%95%D7%9F-%D7%9B%D7%95%D7%A9%D7%A8-polar-ignite-3?variant=49732590895400",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "30212-002-02",
       "barcodes": [],
-      "scraped_at": "2026-11-23 11:23"
+      "scraped_at": "2026-12-16 07:15"
     },
     {
       "store_id": "kravitz",
@@ -2365,14 +2365,14 @@
       "our_sku": "30212-002-03",
       "our_product_name": "שעון כושר Polar Ignite 3 חול-זהב",
       "title": "שעון חכם Polar Ignite 3 S-L",
-      "price": 1669.0,
+      "price": 1249.0,
       "url": "https://www.kravitz.co.il/products/%D7%A9%D7%A2%D7%95%D7%9F-%D7%9B%D7%95%D7%A9%D7%A8-polar-ignite-3?variant=49732590928168",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "30212-002-03",
       "barcodes": [],
-      "scraped_at": "2026-11-23 11:25"
+      "scraped_at": "2026-12-16 07:15"
     },
     {
       "store_id": "kravitz",
@@ -2380,14 +2380,14 @@
       "our_sku": "30212-002-05",
       "our_product_name": "שעון כושר Polar Ignite 3 חום-שנהב",
       "title": "שעון חכם Polar Ignite 3 S-L",
-      "price": 1669.0,
+      "price": 1249.0,
       "url": "https://www.kravitz.co.il/products/%D7%A9%D7%A2%D7%95%D7%9F-%D7%9B%D7%95%D7%A9%D7%A8-polar-ignite-3?variant=49732590960936",
       "in_stock": false,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "30212-002-05",
       "barcodes": [],
-      "scraped_at": "2026-11-23 11:25"
+      "scraped_at": "2026-12-16 09:16"
     },
     {
       "store_id": "kravitz",
@@ -2395,14 +2395,14 @@
       "our_sku": "30212-002-28",
       "our_product_name": "Polar Pacer Pro שעון ריצה מתקדם עם GPS זהב/לבן",
       "title": "שעון חכם Polar Pacer Pro S-L כולל GPS",
-      "price": 1699.0,
+      "price": 1249.0,
       "url": "https://www.kravitz.co.il/products/%D7%A9%D7%A2%D7%95%D7%9F-%D7%97%D7%9B%D7%9D-polar-pacer-pro-s-l-%D7%9B%D7%95%D7%9C%D7%9C-gps?variant=49755014791464",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "30212-002-28",
       "barcodes": [],
-      "scraped_at": "2026-11-23 11:25"
+      "scraped_at": "2026-12-16 09:16"
     },
     {
       "store_id": "kravitz",
@@ -2410,14 +2410,14 @@
       "our_sku": "30212-002-16",
       "our_product_name": "רצועת דופק POLAR H10 HR SENSOR BLE BLK M-XXL",
       "title": "רצועת דופק Polar H10 Heart Rate Sensor M-XXL שחור",
-      "price": 459.0,
-      "url": "https://www.kravitz.co.il/products/%D7%A8%D7%A6%D7%95%D7%A2%D7%AA-%D7%93%D7%95%D7%A4%D7%A7-polar-h10-heart-rate-sensor-m-xxl-%D7%A9%D7%97%D7%95%D7%A8",
-      "in_stock": false,
+      "price": 345.0,
+      "url": "https://www.kravitz.co.il/products/%D7%A8%D7%A6%D7%95%D7%A2%D7%AA-%D7%93%D7%95%D7%A4%D7%A7-polar-h10-heart-rate-sensor-m-xxl-%D7%A9%D7%97%D7%95%D7%A8?variant=49755153432872",
+      "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "30212-002-16",
       "barcodes": [],
-      "scraped_at": "2026-11-23 11:24"
+      "scraped_at": "2026-12-16 10:16"
     },
     {
       "store_id": "kravitz",
@@ -2665,14 +2665,14 @@
       "our_sku": "91000-002-16",
       "our_product_name": "כסא מנהלים פרימיום ארגונומי MWMS600 מבית MIRACASE",
       "title": "כיסא מנהלים פרימיום ארגונומי Miracase MWMS600",
-      "price": 1850.0,
+      "price": 1567.88,
       "url": "https://www.kravitz.co.il/products/%D7%9B%D7%A1%D7%90-%D7%9E%D7%A0%D7%94%D7%9C%D7%99%D7%9D-%D7%A4%D7%A8%D7%99%D7%9E%D7%99%D7%95%D7%9D-%D7%90%D7%A8%D7%92%D7%95%D7%A0%D7%95%D7%9E%D7%99-mc-1118e?variant=49698452111656",
       "in_stock": false,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "91000-002-16",
       "barcodes": [],
-      "scraped_at": "2026-12-15 15:11"
+      "scraped_at": "2026-12-16 10:16"
     },
     {
       "store_id": "kravitz",

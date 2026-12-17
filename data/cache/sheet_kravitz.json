@@ -1,7 +1,7 @@
 {
   "store_id": "sheet_kravitz",
   "store_name": "Kravitz",
-  "last_ok_at": "2026-12-16T14:58:30.845043+00:00",
+  "last_ok_at": "2026-12-17T02:22:56.837559+00:00",
   "count": 182,
   "items": [
     {
@@ -790,14 +790,14 @@
       "our_sku": "99360-061-03",
       "our_product_name": "מערכת Mesh Wi-Fi 6 דגם Deco X60 AX5400 (מארז 3 יחידות) מבית TP-Link",
       "title": "שלישיית מגדלי טווח - Deco X60 AX5400 Mesh Wi-Fi 6 Tp-Link",
-      "price": 1146.75,
+      "price": 1529.0,
       "url": "https://www.kravitz.co.il/products/%D7%A9%D7%9C%D7%99%D7%A9%D7%99%D7%99%D7%AA-%D7%9E%D7%92%D7%93%D7%9C%D7%99-%D7%98%D7%95%D7%95%D7%97-deco-x60-ax5400-mesh-wi-fi-6-tp-link?variant=51081853698344",
       "in_stock": true,
-      "importer_status": "official",
-      "importer_text": "official",
+      "importer_status": "unverified",
+      "importer_text": "unverified",
       "sku": "99360-061-03",
       "barcodes": [],
-      "scraped_at": "2026-11-22T11:35:06.740499+02:00"
+      "scraped_at": "2026-12-16 20:19"
     },
     {
       "store_id": "kravitz",
@@ -955,14 +955,14 @@
       "our_sku": "90902-801-65",
       "our_product_name": "מושב גיימינג SCORPIUS LIFE אדום",
       "title": "מושב גיימינג Scorpius Life אדום",
-      "price": 399.0,
+      "price": 499.0,
       "url": "https://www.kravitz.co.il/products/%D7%9E%D7%95%D7%A9%D7%91-%D7%92%D7%99%D7%99%D7%9E%D7%99%D7%A0%D7%92-scorpius-life?variant=51302540968232",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "90902-801-65",
       "barcodes": [],
-      "scraped_at": "2026-11-23 08:05"
+      "scraped_at": "2026-12-16 20:19"
     },
     {
       "store_id": "kravitz",
@@ -2683,11 +2683,11 @@
       "price": 659.0,
       "url": "https://www.kravitz.co.il/products/%D7%98%D7%90%D7%91%D7%9C%D7%98-oukitel-ot6-kids-wifi-10-1-4-64gb-%D7%90%D7%A4%D7%95%D7%A8-%D7%9B%D7%99%D7%A1%D7%95%D7%99-%D7%95%D7%A8%D7%95%D7%93?variant=52318921031976",
       "in_stock": true,
-      "importer_status": "unverified",
-      "importer_text": "unverified",
+      "importer_status": "official",
+      "importer_text": "official",
       "sku": "99607-870-33",
       "barcodes": [],
-      "scraped_at": "2026-12-15 15:11"
+      "scraped_at": "2026-12-16 23:20"
     },
     {
       "store_id": "kravitz",
@@ -2702,7 +2702,7 @@
       "importer_text": "official",
       "sku": "90902-801-78",
       "barcodes": [],
-      "scraped_at": "2026-12-15 15:11"
+      "scraped_at": "2026-12-16 23:20"
     },
     {
       "store_id": "kravitz",
@@ -2717,7 +2717,7 @@
       "importer_text": "unverified",
       "sku": "90902-807-16",
       "barcodes": [],
-      "scraped_at": "2026-12-15 16:11"
+      "scraped_at": "2026-12-16 23:20"
     },
     {
       "store_id": "kravitz",

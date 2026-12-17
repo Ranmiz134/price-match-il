@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "description": "Internal eligibility hold for specifically excluded offers. Offers on hold retain their Sheet rows but are omitted from comparisons.",
   "rules": [],
   "ace_verified_urls": [],
@@ -8,6 +8,10 @@
     {
       "store": "kravitz",
       "url": "https://www.kravitz.co.il/products/%D7%A9%D7%A2%D7%95%D7%9F-%D7%97%D7%9B%D7%9D-polar-grit-x2-pro-s-l-%D7%9B%D7%95%D7%9C%D7%9C-gps?variant=49752687640872"
+    },
+    {
+      "store": "bug",
+      "url": "https://www.bug.co.il/brand/benda/brc710/white"
     }
   ]
 }

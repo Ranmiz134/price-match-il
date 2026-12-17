@@ -1,7 +1,7 @@
 {
   "store_id": "sheet_kravitz",
   "store_name": "Kravitz",
-  "last_ok_at": "2026-12-17T02:22:56.837559+00:00",
+  "last_ok_at": "2026-12-17T10:41:47.609176+00:00",
   "count": 182,
   "items": [
     {
@@ -310,14 +310,14 @@
       "our_sku": "90903-011-44",
       "our_product_name": "עכבר – RAZER VIPER V3 PRO לבן",
       "title": "עכבר גיימינג אלחוטי Razer Viper V3 Pro - לבן",
-      "price": 395.0,
+      "price": 649.0,
       "url": "https://www.kravitz.co.il/products/%D7%A2%D7%9B%D7%91%D7%A8-%D7%92%D7%99%D7%99%D7%9E%D7%99%D7%A0%D7%92-%D7%90%D7%9C%D7%97%D7%95%D7%98%D7%99-razer-viper-v3-pro?variant=49640996569384",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "90903-011-44",
       "barcodes": [],
-      "scraped_at": "2026-11-22 11:21"
+      "scraped_at": "2026-12-17 08:23"
     },
     {
       "store_id": "kravitz",
@@ -1150,14 +1150,14 @@
       "our_sku": "70708-901-14",
       "our_product_name": "מסך גיימינג XG275D1-4K בגודל 27\" מבית VIEWSONIC",
       "title": "מסך גיימינג XG275D1-4K בגודל 27\" מבית Viewsonic",
-      "price": 1549.0,
+      "price": 1699.0,
       "url": "https://www.kravitz.co.il/products/%D7%9E%D7%A1%D7%9A-%D7%92%D7%99%D7%99%D7%9E%D7%99%D7%A0%D7%92-xg275d1-4k-%D7%91%D7%92%D7%95%D7%93%D7%9C-27-%D7%9E%D7%91%D7%99%D7%AA-viewsonic?variant=51456858259752",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "70708-901-14",
       "barcodes": [],
-      "scraped_at": "2026-11-23 08:10"
+      "scraped_at": "2026-12-17 08:23"
     },
     {
       "store_id": "kravitz",
@@ -1360,14 +1360,14 @@
       "our_sku": "99703-001-02",
       "our_product_name": "מכשיר תרגום נייד AI דגם NEW T1 מבית Timekettle",
       "title": "מכשיר תרגום נייד AI דגם NEW T1 Timekettle",
-      "price": 934.15,
+      "price": 1099.0,
       "url": "https://www.kravitz.co.il/products/%D7%9E%D7%9B%D7%A9%D7%99%D7%A8-%D7%AA%D7%A8%D7%92%D7%95%D7%9D-%D7%A0%D7%99%D7%99%D7%93-ai-%D7%93%D7%92%D7%9D-new-t1-%D7%9E%D7%91%D7%99%D7%AA-timekettle?variant=67886106968360",
-      "in_stock": true,
+      "in_stock": false,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "99703-001-02",
       "barcodes": [],
-      "scraped_at": "2026-11-23 08:16"
+      "scraped_at": "2026-12-17 08:23"
     },
     {
       "store_id": "kravitz",

@@ -1,7 +1,7 @@
 {
   "store_id": "sheet_bug",
   "store_name": "באג (Bug)",
-  "last_ok_at": "2026-12-17T10:41:47.605388+00:00",
+  "last_ok_at": "2026-12-18T02:27:14.305904+00:00",
   "count": 297,
   "items": [
     {
@@ -1382,7 +1382,7 @@
       "importer_text": "official",
       "sku": "90902-815-21",
       "barcodes": [],
-      "scraped_at": "2026-12-09 21:27"
+      "scraped_at": "2026-12-17 16:25"
     },
     {
       "store_id": "bug",
@@ -1937,7 +1937,7 @@
       "importer_text": "official",
       "sku": "99218-001-03",
       "barcodes": [],
-      "scraped_at": "2026-12-16 22:20"
+      "scraped_at": "2026-12-17 19:25"
     },
     {
       "store_id": "bug",
@@ -1960,14 +1960,14 @@
       "our_sku": "90904-003-32",
       "our_product_name": "מקלדת מכנית CORSAIR K70 CORE RGB RED SWITCH",
       "title": "מקלדת מכאנית K70 Core RGB קורסר - Corsair",
-      "price": 369.0,
+      "price": 299.0,
       "url": "https://www.bug.co.il/brand/corsair/k70/core/rgb",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "90904-003-32",
       "barcodes": [],
-      "scraped_at": "2026-11-30 09:14"
+      "scraped_at": "2026-12-18 00:27"
     },
     {
       "store_id": "bug",
@@ -2140,14 +2140,14 @@
       "our_sku": "90904-112-60",
       "our_product_name": "אוזניות גיימינג CORSAIR HS55 STEREO – שחור",
       "title": "אוזניות גיימינג חוטיות 3.5 מ'מ HS55 קורסר - Corsair",
-      "price": 179.0,
+      "price": 149.0,
       "url": "https://www.bug.co.il/brand/corsair/hs55/black",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "90904-112-60",
       "barcodes": [],
-      "scraped_at": "2026-11-30 10:15"
+      "scraped_at": "2026-12-18 00:27"
     },
     {
       "store_id": "bug",
@@ -2155,14 +2155,14 @@
       "our_sku": "90904-112-61",
       "our_product_name": "אוזניות גיימינג CORSAIR HS55 STEREO – לבן",
       "title": "אוזניות גיימינג חוטיות 3.5 מ'מ HS55 קורסר - Corsair",
-      "price": 179.0,
+      "price": 149.0,
       "url": "https://www.bug.co.il/brand/corsair/hs55/white",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "90904-112-61",
       "barcodes": [],
-      "scraped_at": "2026-11-30 10:15"
+      "scraped_at": "2026-12-17 16:25"
     },
     {
       "store_id": "bug",
@@ -2477,7 +2477,7 @@
       "importer_text": "official",
       "sku": "90905-802-14",
       "barcodes": [],
-      "scraped_at": "2026-12-04T20:46:00+02:00"
+      "scraped_at": "2026-12-17 16:25"
     },
     {
       "store_id": "bug",
@@ -2537,7 +2537,7 @@
       "importer_text": "official",
       "sku": "30212-002-17",
       "barcodes": [],
-      "scraped_at": "2026-12-16 05:15"
+      "scraped_at": "2026-12-17 13:24"
     },
     {
       "store_id": "bug",
@@ -3032,7 +3032,7 @@
       "importer_text": "official",
       "sku": "99216-008-28",
       "barcodes": [],
-      "scraped_at": "2026-12-16 21:19"
+      "scraped_at": "2026-12-17 14:24"
     },
     {
       "store_id": "bug",
@@ -3092,7 +3092,7 @@
       "importer_text": "official",
       "sku": "99700-900-57",
       "barcodes": [],
-      "scraped_at": "2026-12-16 19:18"
+      "scraped_at": "2026-12-17 14:24"
     },
     {
       "store_id": "bug",
@@ -3107,7 +3107,7 @@
       "importer_text": "official",
       "sku": "99700-900-58",
       "barcodes": [],
-      "scraped_at": "2026-12-16 19:18"
+      "scraped_at": "2026-12-17 14:24"
     },
     {
       "store_id": "bug",
@@ -3122,7 +3122,7 @@
       "importer_text": "official",
       "sku": "99700-900-61",
       "barcodes": [],
-      "scraped_at": "2026-12-16 19:18"
+      "scraped_at": "2026-12-17 13:24"
     },
     {
       "store_id": "bug",
@@ -3137,7 +3137,7 @@
       "importer_text": "official",
       "sku": "99700-900-62",
       "barcodes": [],
-      "scraped_at": "2026-12-16 19:18"
+      "scraped_at": "2026-12-17 13:24"
     },
     {
       "store_id": "bug",
@@ -3587,7 +3587,7 @@
       "importer_text": "official",
       "sku": "99219-001-15",
       "barcodes": [],
-      "scraped_at": "2026-12-16 22:20"
+      "scraped_at": "2026-12-17 19:25"
     },
     {
       "store_id": "bug",
@@ -3947,7 +3947,7 @@
       "importer_text": "official",
       "sku": "91000-002-24",
       "barcodes": [],
-      "scraped_at": "2026-12-16 19:18"
+      "scraped_at": "2026-12-17 13:24"
     },
     {
       "store_id": "bug",
@@ -4172,7 +4172,7 @@
       "importer_text": "official",
       "sku": "99914-014-11",
       "barcodes": [],
-      "scraped_at": "2026-12-16 19:18"
+      "scraped_at": "2026-12-17 13:24"
     },
     {
       "store_id": "bug",
@@ -4262,7 +4262,7 @@
       "importer_text": "official",
       "sku": "99216-008-26",
       "barcodes": [],
-      "scraped_at": "2026-12-16 19:18"
+      "scraped_at": "2026-12-17 13:24"
     },
     {
       "store_id": "bug",
@@ -4307,7 +4307,7 @@
       "importer_text": "official",
       "sku": "81000-011-03",
       "barcodes": [],
-      "scraped_at": "2026-12-16 18:18"
+      "scraped_at": "2026-12-17 13:24"
     },
     {
       "store_id": "bug",
@@ -4322,7 +4322,7 @@
       "importer_text": "official",
       "sku": "81000-011-04",
       "barcodes": [],
-      "scraped_at": "2026-12-16 19:18"
+      "scraped_at": "2026-12-17 13:24"
     },
     {
       "store_id": "bug",

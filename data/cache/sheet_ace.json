@@ -1,7 +1,7 @@
 {
   "store_id": "sheet_ace",
   "store_name": "ACE",
-  "last_ok_at": "2026-12-17T10:41:47.604029+00:00",
+  "last_ok_at": "2026-12-18T02:27:14.304806+00:00",
   "count": 107,
   "items": [
     {
@@ -452,7 +452,7 @@
       "importer_text": "official",
       "sku": "91000-002-22",
       "barcodes": [],
-      "scraped_at": "2026-12-16 00:13"
+      "scraped_at": "2026-12-18 01:27"
     },
     {
       "store_id": "ace",
@@ -760,14 +760,14 @@
       "our_sku": "30212-002-39",
       "our_product_name": "צמיד כושר חכם ללא מסך POLAR LOOP בצבע שחור – S-L Night Black",
       "title": "צמיד כושר חכם ללא מסך POLAR LOOP בצבע שחור S-L Night Black",
-      "price": 799.0,
+      "price": 599.0,
       "url": "https://www.ace.co.il/4498881",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "30212-002-39",
       "barcodes": [],
-      "scraped_at": "2026-12-17 02:21"
+      "scraped_at": "2026-12-18 03:28"
     },
     {
       "store_id": "ace",
@@ -1157,7 +1157,7 @@
       "importer_text": "official",
       "sku": "99218-001-34",
       "barcodes": [],
-      "scraped_at": "2026-12-15 01:07"
+      "scraped_at": "2026-12-18 03:28"
     },
     {
       "store_id": "ace",
@@ -1555,14 +1555,14 @@
       "our_sku": "77000-001-47",
       "our_product_name": "ג'קוזי מתנפח MSPA דגם Carlton",
       "title": "MSPA CARLTON M-CA062 2022  ג'קוזי 6 מקומות דגם  - ACE",
-      "price": 2299.0,
+      "price": 1999.0,
       "url": "https://www.ace.co.il/4420322",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "77000-001-47",
       "barcodes": [],
-      "scraped_at": "2026-12-15 00:07"
+      "scraped_at": "2026-12-18 01:27"
     },
     {
       "store_id": "ace",
@@ -1577,7 +1577,7 @@
       "importer_text": "official",
       "sku": "77000-000-95",
       "barcodes": [],
-      "scraped_at": "2026-12-15 00:07"
+      "scraped_at": "2026-12-18 02:27"
     },
     {
       "store_id": "ace",
@@ -1585,14 +1585,14 @@
       "our_sku": "77001-002-02",
       "our_product_name": "ג'קוזי מתנפח Cloud LR062-NA מבית MSpa – מתאים ל־6 אנשים",
       "title": "גקוזי מתנפח Cloud LR062-NA מבית MSpa – מתאים ל־6 אנשים",
-      "price": 1339.0,
+      "price": 1329.0,
       "url": "https://www.ace.co.il/4486681",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "77001-002-02",
       "barcodes": [],
-      "scraped_at": "2026-12-15 00:07"
+      "scraped_at": "2026-12-18 01:27"
     },
     {
       "store_id": "ace",

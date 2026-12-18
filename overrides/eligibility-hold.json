@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "description": "Internal eligibility hold for specifically excluded offers. Offers on hold retain their Sheet rows but are omitted from comparisons.",
   "rules": [],
   "ace_verified_urls": [],
@@ -28,6 +28,11 @@
     {
       "store": "ace",
       "url": "https://www.ace.co.il/4498882"
+    },
+    {
+      "store": "bug",
+      "url": "https://www.bug.co.il/brand/philips/24b2n2200",
+      "our_sku": "36208-241-24"
     }
   ]
 }

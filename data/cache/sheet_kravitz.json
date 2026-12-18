@@ -1,8 +1,8 @@
 {
   "store_id": "sheet_kravitz",
   "store_name": "Kravitz",
-  "last_ok_at": "2026-12-18T02:27:14.308839+00:00",
-  "count": 184,
+  "last_ok_at": "2026-12-18T10:11:08.599111+00:00",
+  "count": 182,
   "items": [
     {
       "store_id": "kravitz",
@@ -235,14 +235,14 @@
       "our_sku": "90903-005-50",
       "our_product_name": "עכבר אלחוטי Razer DeathAdder V4 Pro – שחור",
       "title": "עכבר אלחוטי Razer DeathAdder V4 Pro - שחור",
-      "price": 690.0,
+      "price": 679.0,
       "url": "https://www.kravitz.co.il/products/%D7%A2%D7%9B%D7%91%D7%A8-%D7%90%D7%9C%D7%97%D7%95%D7%98%D7%99-razer-deathadder-v4-pro?variant=51806319280424",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "90903-005-50",
       "barcodes": [],
-      "scraped_at": "2026-12-14 22:06"
+      "scraped_at": "2026-12-18 05:28"
     },
     {
       "store_id": "kravitz",
@@ -250,14 +250,14 @@
       "our_sku": "90903-005-51",
       "our_product_name": "עכבר אלחוטי Razer DeathAdder V4 Pro – לבן",
       "title": "עכבר אלחוטי Razer DeathAdder V4 Pro - לבן",
-      "price": 690.0,
+      "price": 679.0,
       "url": "https://www.kravitz.co.il/products/%D7%A2%D7%9B%D7%91%D7%A8-%D7%90%D7%9C%D7%97%D7%95%D7%98%D7%99-razer-deathadder-v4-pro?variant=51806319247656",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "90903-005-51",
       "barcodes": [],
-      "scraped_at": "2026-12-14 22:06"
+      "scraped_at": "2026-12-18 05:28"
     },
     {
       "store_id": "kravitz",
@@ -272,7 +272,7 @@
       "importer_text": "official",
       "sku": "90903-005-44",
       "barcodes": [],
-      "scraped_at": "2026-11-22 11:21"
+      "scraped_at": "2026-12-18 05:28"
     },
     {
       "store_id": "kravitz",
@@ -287,7 +287,7 @@
       "importer_text": "official",
       "sku": "90903-005-45",
       "barcodes": [],
-      "scraped_at": "2026-11-22 11:21"
+      "scraped_at": "2026-12-18 05:28"
     },
     {
       "store_id": "kravitz",
@@ -295,14 +295,14 @@
       "our_sku": "90903-011-43",
       "our_product_name": "עכבר – RAZER VIPER V3 PRO שחור",
       "title": "עכבר גיימינג אלחוטי Razer Viper V3 Pro - שחור",
-      "price": 649.0,
+      "price": 639.0,
       "url": "https://www.kravitz.co.il/products/%D7%A2%D7%9B%D7%91%D7%A8-%D7%92%D7%99%D7%99%D7%9E%D7%99%D7%A0%D7%92-%D7%90%D7%9C%D7%97%D7%95%D7%98%D7%99-razer-viper-v3-pro?variant=49640996536616",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "90903-011-43",
       "barcodes": [],
-      "scraped_at": "2026-12-17 20:26"
+      "scraped_at": "2026-12-18 06:28"
     },
     {
       "store_id": "kravitz",
@@ -310,14 +310,14 @@
       "our_sku": "90903-011-44",
       "our_product_name": "עכבר – RAZER VIPER V3 PRO לבן",
       "title": "עכבר גיימינג אלחוטי Razer Viper V3 Pro - לבן",
-      "price": 649.0,
+      "price": 639.0,
       "url": "https://www.kravitz.co.il/products/%D7%A2%D7%9B%D7%91%D7%A8-%D7%92%D7%99%D7%99%D7%9E%D7%99%D7%A0%D7%92-%D7%90%D7%9C%D7%97%D7%95%D7%98%D7%99-razer-viper-v3-pro?variant=49640996569384",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "90903-011-44",
       "barcodes": [],
-      "scraped_at": "2026-12-17 08:23"
+      "scraped_at": "2026-12-18 05:28"
     },
     {
       "store_id": "kravitz",
@@ -355,14 +355,14 @@
       "our_sku": "90903-005-41",
       "our_product_name": "עכבר גיימינג אלחוטי Razer Cobra Pro",
       "title": "עכבר גיימינג אלחוטי Razer Cobra Pro",
-      "price": 559.0,
+      "price": 399.0,
       "url": "https://www.kravitz.co.il/products/%D7%A2%D7%9B%D7%91%D7%A8-%D7%92%D7%99%D7%99%D7%9E%D7%99%D7%A0%D7%92-%D7%90%D7%9C%D7%97%D7%95%D7%98%D7%99-razer-cobra-pro?variant=51289246400808",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "90903-005-41",
       "barcodes": [],
-      "scraped_at": "2026-11-22 11:21"
+      "scraped_at": "2026-12-18 06:28"
     },
     {
       "store_id": "kravitz",
@@ -370,14 +370,14 @@
       "our_sku": "90903-005-43",
       "our_product_name": "עכבר גיימינג RAZER BASILISK V3 35K",
       "title": "עכבר גיימינג חוטי Razer Basilisk V3 35K",
-      "price": 215.0,
+      "price": 329.0,
       "url": "https://www.kravitz.co.il/products/%D7%A2%D7%9B%D7%91%D7%A8-%D7%92%D7%99%D7%99%D7%9E%D7%99%D7%A0%D7%92-%D7%97%D7%95%D7%98%D7%99-razer-basilisk-v3-35k?variant=49650430214440",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "90903-005-43",
       "barcodes": [],
-      "scraped_at": "2026-11-22 11:21"
+      "scraped_at": "2026-12-18 04:28"
     },
     {
       "store_id": "kravitz",
@@ -385,14 +385,14 @@
       "our_sku": "90903-005-33",
       "our_product_name": "עכבר אלחוטי לבן RA DEATHADDER V3 PRO",
       "title": "עכבר גיימינג אלחוטי Razer Deathadder V3 PRO - לבן",
-      "price": 439.0,
+      "price": 429.0,
       "url": "https://www.kravitz.co.il/products/%D7%A2%D7%9B%D7%91%D7%A8-%D7%92%D7%99%D7%99%D7%9E%D7%99%D7%A0%D7%92-%D7%90%D7%9C%D7%97%D7%95%D7%98%D7%99-razer-deathadder-v3-pro-%D7%9C%D7%91%D7%9F?variant=47268570693928",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "90903-005-33",
       "barcodes": [],
-      "scraped_at": "2026-11-22 11:21"
+      "scraped_at": "2026-12-18 04:28"
     },
     {
       "store_id": "kravitz",
@@ -400,14 +400,14 @@
       "our_sku": "90903-005-27",
       "our_product_name": "עכבר אלחוטי – RAZER DEATHADDER V2 X",
       "title": "עכבר גיימינג אלחוטי Razer Deathadder V2 X",
-      "price": 225.0,
+      "price": 219.0,
       "url": "https://www.kravitz.co.il/products/%D7%A2%D7%9B%D7%91%D7%A8-%D7%92%D7%99%D7%99%D7%9E%D7%99%D7%A0%D7%92-%D7%90%D7%9C%D7%97%D7%95%D7%98%D7%99-razer-deathadder-v2-x?variant=47258744881448",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "90903-005-27",
       "barcodes": [],
-      "scraped_at": "2026-11-22 11:21"
+      "scraped_at": "2026-12-18 06:28"
     },
     {
       "store_id": "kravitz",
@@ -430,44 +430,14 @@
       "our_sku": "90903-006-22",
       "our_product_name": "סאונדבר Leviathan V2x מבית RAZER",
       "title": "סאונדבר גיימרים Leviathan V2x Razer",
-      "price": 319.0,
+      "price": 315.0,
       "url": "https://www.kravitz.co.il/products/%D7%A1%D7%90%D7%95%D7%A0%D7%93%D7%91%D7%A8-%D7%92%D7%99%D7%99%D7%9E%D7%A8%D7%99%D7%9D-leviathan-v2x-razer?variant=49591097622824",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "90903-006-22",
       "barcodes": [],
-      "scraped_at": "2026-11-22 11:21"
-    },
-    {
-      "store_id": "kravitz",
-      "store_name": "Kravitz",
-      "our_sku": "90903-003-40",
-      "our_product_name": "מקל' חוט' RAZER BLACKWIDOW V4 G.S",
-      "title": "מקלדת גיימינג חוטית Razer Blackwidow V4 G.S",
-      "price": 549.0,
-      "url": "https://www.kravitz.co.il/products/%D7%9E%D7%A7%D7%9C%D7%93%D7%AA-%D7%92%D7%99%D7%99%D7%9E%D7%99%D7%A0%D7%92-%D7%97%D7%95%D7%98%D7%99%D7%AA-razer-blackwidow-v4-g-s?variant=47359652659496",
-      "in_stock": true,
-      "importer_status": "official",
-      "importer_text": "official",
-      "sku": "90903-003-40",
-      "barcodes": [],
-      "scraped_at": "2026-11-22 11:21"
-    },
-    {
-      "store_id": "kravitz",
-      "store_name": "Kravitz",
-      "our_sku": "90903-003-37",
-      "our_product_name": "מקלדת גיימינג – RAZER ORNATA V3 TENKEYLESS",
-      "title": "מקלדת גיימינג Razer Ornata V3 Tenkeyless",
-      "price": 239.0,
-      "url": "https://www.kravitz.co.il/products/%D7%9E%D7%A7%D7%9C%D7%93%D7%AA-%D7%92%D7%99%D7%99%D7%9E%D7%99%D7%A0%D7%92-razer-ornata-v3-tenkeyless?variant=47359688737064",
-      "in_stock": true,
-      "importer_status": "official",
-      "importer_text": "official",
-      "sku": "90903-003-37",
-      "barcodes": [],
-      "scraped_at": "2026-11-22 11:21"
+      "scraped_at": "2026-12-18 04:28"
     },
     {
       "store_id": "kravitz",
@@ -475,14 +445,14 @@
       "our_sku": "90903-003-42",
       "our_product_name": "מקלדת מכאנית – Razer BlackWidow V4 75% Black",
       "title": "מקלדת מכאנית Razer BlackWidow V4 75% Black",
-      "price": 839.0,
+      "price": 599.0,
       "url": "https://www.kravitz.co.il/products/%D7%9E%D7%A7%D7%9C%D7%93%D7%AA-%D7%9E%D7%9B%D7%90%D7%A0%D7%99%D7%AA-razer-blackwidow-v4-75-black?variant=51806295064872",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "90903-003-42",
       "barcodes": [],
-      "scraped_at": "2026-11-22 11:21"
+      "scraped_at": "2026-12-18 05:28"
     },
     {
       "store_id": "kravitz",
@@ -490,14 +460,14 @@
       "our_sku": "90903-003-23",
       "our_product_name": "מקלדת אופטית – RAZER HUNTSMAN MINI (Purple Switch)",
       "title": "מקלדת מכנית אופטית Razer Huntsman Mini סוויץ סגול",
-      "price": 519.0,
+      "price": 469.0,
       "url": "https://www.kravitz.co.il/products/%D7%9E%D7%A7%D7%9C%D7%93%D7%AA-%D7%9E%D7%9B%D7%A0%D7%99%D7%AA-%D7%90%D7%95%D7%A4%D7%98%D7%99%D7%AA-razer-huntsman-mini-%D7%A1%D7%95%D7%95%D7%99%D7%A5-%D7%A1%D7%92%D7%95%D7%9C?variant=51272013381928",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "90903-003-23",
       "barcodes": [],
-      "scraped_at": "2026-11-22 11:21"
+      "scraped_at": "2026-12-18 06:28"
     },
     {
       "store_id": "kravitz",
@@ -1210,14 +1180,14 @@
       "our_sku": "90903-001-53",
       "our_product_name": "אוזניות אלחוטיות Razer BlackShark V3 Pro for Xbox – שחור",
       "title": "אוזניות אלחוטיות Razer BlackShark V3 Pro for Xbox שחור",
-      "price": 999.0,
+      "price": 713.0,
       "url": "https://www.kravitz.co.il/products/%D7%90%D7%95%D7%96%D7%A0%D7%99%D7%95%D7%AA-%D7%90%D7%9C%D7%97%D7%95%D7%98%D7%99%D7%95%D7%AA-razer-blackshark-v3-pro-for-xbox?variant=51806277075240",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "90903-001-53",
       "barcodes": [],
-      "scraped_at": "2026-11-23 08:12"
+      "scraped_at": "2026-12-18 05:28"
     },
     {
       "store_id": "kravitz",
@@ -1360,14 +1330,14 @@
       "our_sku": "90903-005-28",
       "our_product_name": "עכבר גיימינג Razer Basilisk V3 RGB",
       "title": "עכבר גיימינג Razer Basilisk V3 RGB",
-      "price": 179.0,
+      "price": 177.0,
       "url": "https://www.kravitz.co.il/products/%D7%A2%D7%9B%D7%91%D7%A8-%D7%92%D7%99%D7%99%D7%9E%D7%99%D7%A0%D7%92-razer-basilisk-v3-rgb?variant=47227845738792",
       "in_stock": true,
       "importer_status": "unverified",
       "importer_text": "unverified",
       "sku": "90903-005-28",
       "barcodes": [],
-      "scraped_at": "2026-11-23 08:16"
+      "scraped_at": "2026-12-18 07:29"
     },
     {
       "store_id": "kravitz",
@@ -2252,7 +2222,7 @@
       "importer_text": "official",
       "sku": "30212-002-22",
       "barcodes": [],
-      "scraped_at": "2026-12-17 15:25"
+      "scraped_at": "2026-12-18 07:29"
     },
     {
       "store_id": "kravitz",
@@ -2282,7 +2252,7 @@
       "importer_text": "official",
       "sku": "30212-002-06",
       "barcodes": [],
-      "scraped_at": "2026-12-17 15:25"
+      "scraped_at": "2026-12-18 07:29"
     },
     {
       "store_id": "kravitz",
@@ -2297,7 +2267,7 @@
       "importer_text": "official",
       "sku": "30212-002-01",
       "barcodes": [],
-      "scraped_at": "2026-12-17 18:25"
+      "scraped_at": "2026-12-18 09:29"
     },
     {
       "store_id": "kravitz",
@@ -2312,7 +2282,7 @@
       "importer_text": "official",
       "sku": "30212-002-15",
       "barcodes": [],
-      "scraped_at": "2026-12-17 17:25"
+      "scraped_at": "2026-12-18 09:29"
     },
     {
       "store_id": "kravitz",
@@ -2327,7 +2297,7 @@
       "importer_text": "official",
       "sku": "30212-002-13",
       "barcodes": [],
-      "scraped_at": "2026-12-17 15:25"
+      "scraped_at": "2026-12-18 07:29"
     },
     {
       "store_id": "kravitz",
@@ -2342,7 +2312,7 @@
       "importer_text": "official",
       "sku": "30212-002-02",
       "barcodes": [],
-      "scraped_at": "2026-12-17 17:25"
+      "scraped_at": "2026-12-18 07:29"
     },
     {
       "store_id": "kravitz",
@@ -2357,7 +2327,7 @@
       "importer_text": "official",
       "sku": "30212-002-03",
       "barcodes": [],
-      "scraped_at": "2026-12-17 17:25"
+      "scraped_at": "2026-12-18 09:29"
     },
     {
       "store_id": "kravitz",
@@ -2372,7 +2342,7 @@
       "importer_text": "official",
       "sku": "30212-002-05",
       "barcodes": [],
-      "scraped_at": "2026-12-17 17:25"
+      "scraped_at": "2026-12-18 09:29"
     },
     {
       "store_id": "kravitz",
@@ -2387,7 +2357,7 @@
       "importer_text": "official",
       "sku": "30212-002-28",
       "barcodes": [],
-      "scraped_at": "2026-12-17 17:25"
+      "scraped_at": "2026-12-18 09:29"
     },
     {
       "store_id": "kravitz",
@@ -2657,7 +2627,7 @@
       "importer_text": "official",
       "sku": "91000-002-16",
       "barcodes": [],
-      "scraped_at": "2026-12-17 17:25"
+      "scraped_at": "2026-12-18 07:29"
     },
     {
       "store_id": "kravitz",
@@ -2672,7 +2642,7 @@
       "importer_text": "official",
       "sku": "99607-870-33",
       "barcodes": [],
-      "scraped_at": "2026-12-17 18:25"
+      "scraped_at": "2026-12-18 09:29"
     },
     {
       "store_id": "kravitz",
@@ -2687,7 +2657,7 @@
       "importer_text": "official",
       "sku": "90902-801-78",
       "barcodes": [],
-      "scraped_at": "2026-12-17 18:25"
+      "scraped_at": "2026-12-18 09:29"
     },
     {
       "store_id": "kravitz",
@@ -2732,7 +2702,7 @@
       "importer_text": "official",
       "sku": "30212-002-07",
       "barcodes": [],
-      "scraped_at": "2026-12-17 22:26"
+      "scraped_at": "2026-12-18 07:29"
     },
     {
       "store_id": "kravitz",
@@ -2747,7 +2717,7 @@
       "importer_text": "official",
       "sku": "30212-002-27",
       "barcodes": [],
-      "scraped_at": "2026-12-17 22:26"
+      "scraped_at": "2026-12-18 09:29"
     },
     {
       "store_id": "kravitz",
@@ -2762,7 +2732,7 @@
       "importer_text": "official",
       "sku": "30212-002-34",
       "barcodes": [],
-      "scraped_at": "2026-12-17 23:26"
+      "scraped_at": "2026-12-18 07:29"
     }
   ]
 }

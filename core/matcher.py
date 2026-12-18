@@ -29,8 +29,12 @@ def _is_held(offer: dict[str, Any], hold: dict[str, Any]) -> bool:
     store = str(offer.get("store_id") or offer.get("store_name") or "").strip().lower()
     store_name = str(offer.get("store_name") or "").strip().lower()
     url = str(offer.get("url") or "").strip()
+    linked_sku = str(offer.get("our_sku") or "").strip().upper()
     status = str(offer.get("importer_status") or "").strip().lower()
     for entry in hold.get("held_urls") or []:
+        wanted_sku = str(entry.get("our_sku") or "").strip().upper()
+        if wanted_sku and linked_sku != wanted_sku:
+            continue
         if (
             str(entry.get("store", "")).strip().lower() in (store, store_name)
             and str(entry.get("url", "")).strip() == url

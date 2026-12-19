@@ -1,7 +1,7 @@
 {
   "store_id": "sheet_kravitz",
   "store_name": "Kravitz",
-  "last_ok_at": "2026-12-18T10:11:08.599111+00:00",
+  "last_ok_at": "2026-12-19T02:24:08.833769+00:00",
   "count": 182,
   "items": [
     {
@@ -700,14 +700,14 @@
       "our_sku": "99360-800-80",
       "our_product_name": "נתב Archer BE800 BE19000 Tri-Band WI-FI7 System",
       "title": "נתב אלחוטי Archer BE800 BE19000 WI-FI7 Tp-link",
-      "price": 1642.5,
+      "price": 2190.0,
       "url": "https://www.kravitz.co.il/products/%D7%A0%D7%AA%D7%91-%D7%90%D7%9C%D7%97%D7%95%D7%98%D7%99-archer-be800-be19000-wi-fi7-tp-link?variant=51362406007080",
       "in_stock": false,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "99360-800-80",
       "barcodes": [],
-      "scraped_at": "2026-11-22T11:35:05.971124+02:00"
+      "scraped_at": "2026-12-18 20:33"
     },
     {
       "store_id": "kravitz",
@@ -730,14 +730,14 @@
       "our_sku": "99360-080-06",
       "our_product_name": "נתב ‏ ARCHER AX80 AX6000 Wi-Fi 6‎",
       "title": "נתב אלחוטי TP-Link Archer AX80 AX6000 WIFI6 2.5GWAN",
-      "price": 621.75,
+      "price": 829.0,
       "url": "https://www.kravitz.co.il/products/%D7%A0%D7%AA%D7%91-%D7%90%D7%9C%D7%97%D7%95%D7%98%D7%99-tp-link-archer-ax80-ax6000-wifi6-2-5gwan?variant=51139387851048",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "99360-080-06",
       "barcodes": [],
-      "scraped_at": "2026-11-22T11:35:06.329619+02:00"
+      "scraped_at": "2026-12-18 12:30"
     },
     {
       "store_id": "kravitz",
@@ -760,14 +760,14 @@
       "our_sku": "99360-400-02",
       "our_product_name": "נתב AC1200 Wireless Dual Band 4G LTE Router",
       "title": "נתב סלולרי אלחוטי Tp-Link Archer  MR400 4G LTE",
-      "price": 411.75,
+      "price": 549.0,
       "url": "https://www.kravitz.co.il/products/%D7%A0%D7%AA%D7%91-%D7%A1%D7%9C%D7%95%D7%9C%D7%A8%D7%99-%D7%90%D7%9C%D7%97%D7%95%D7%98%D7%99-tp-link-archer-mr400-4g-lte?variant=47307261935912",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "99360-400-02",
       "barcodes": [],
-      "scraped_at": "2026-11-22T11:35:06.905888+02:00"
+      "scraped_at": "2026-12-18 20:33"
     },
     {
       "store_id": "kravitz",
@@ -880,14 +880,14 @@
       "our_sku": "90902-818-01",
       "our_product_name": "מושב גיימינג SCORPIUS LIFE כתום",
       "title": "מושב גיימינג Scorpius Life כתום",
-      "price": 399.0,
+      "price": 499.0,
       "url": "https://www.kravitz.co.il/products/%D7%9E%D7%95%D7%A9%D7%91-%D7%92%D7%99%D7%99%D7%9E%D7%99%D7%A0%D7%92-scorpius-life?variant=51302540869928",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "90902-818-01",
       "barcodes": [],
-      "scraped_at": "2026-11-23 08:04"
+      "scraped_at": "2026-12-18 12:30"
     },
     {
       "store_id": "kravitz",
@@ -895,14 +895,14 @@
       "our_sku": "90902-801-68",
       "our_product_name": "מושב גיימינג SCORPIUS LIFE כחול",
       "title": "מושב גיימינג Scorpius Life כחול",
-      "price": 399.0,
+      "price": 499.0,
       "url": "https://www.kravitz.co.il/products/%D7%9E%D7%95%D7%A9%D7%91-%D7%92%D7%99%D7%99%D7%9E%D7%99%D7%A0%D7%92-scorpius-life?variant=51302540902696",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "90902-801-68",
       "barcodes": [],
-      "scraped_at": "2026-11-23 08:04"
+      "scraped_at": "2026-12-18 12:30"
     },
     {
       "store_id": "kravitz",
@@ -1157,7 +1157,7 @@
       "importer_text": "official",
       "sku": "81000-011-03",
       "barcodes": [],
-      "scraped_at": "2026-12-17 18:25"
+      "scraped_at": "2026-12-18 17:32"
     },
     {
       "store_id": "kravitz",
@@ -1172,7 +1172,7 @@
       "importer_text": "official",
       "sku": "81000-011-04",
       "barcodes": [],
-      "scraped_at": "2026-12-17 18:25"
+      "scraped_at": "2026-12-18 17:32"
     },
     {
       "store_id": "kravitz",
@@ -2372,7 +2372,7 @@
       "importer_text": "official",
       "sku": "30212-002-16",
       "barcodes": [],
-      "scraped_at": "2026-12-17 18:25"
+      "scraped_at": "2026-12-18 17:32"
     },
     {
       "store_id": "kravitz",
@@ -2672,7 +2672,7 @@
       "importer_text": "unverified",
       "sku": "90902-807-16",
       "barcodes": [],
-      "scraped_at": "2026-12-17 18:25"
+      "scraped_at": "2026-12-18 17:32"
     },
     {
       "store_id": "kravitz",
@@ -2687,7 +2687,7 @@
       "importer_text": "official",
       "sku": "99216-008-23",
       "barcodes": [],
-      "scraped_at": "2026-12-17 19:25"
+      "scraped_at": "2026-12-18 17:32"
     },
     {
       "store_id": "kravitz",

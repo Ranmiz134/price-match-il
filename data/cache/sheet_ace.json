@@ -1,7 +1,7 @@
 {
   "store_id": "sheet_ace",
   "store_name": "ACE",
-  "last_ok_at": "2026-12-18T10:11:08.594002+00:00",
+  "last_ok_at": "2026-12-19T02:24:08.828596+00:00",
   "count": 107,
   "items": [
     {
@@ -280,14 +280,14 @@
       "our_sku": "80803-001-01",
       "our_product_name": "מדפסת תלת מימד CREALITY ENDER-3 V3 SE",
       "title": "Creality מבית Ender-3 V3 SE מדפסת תלת מימד דגם",
-      "price": 1274.0,
+      "price": 799.0,
       "url": "https://www.ace.co.il/4439753",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "80803-001-01",
       "barcodes": [],
-      "scraped_at": "2026-12-07"
+      "scraped_at": "2026-12-19 02:35"
     },
     {
       "store_id": "ace",
@@ -325,14 +325,14 @@
       "our_sku": "80803-001-03",
       "our_product_name": "מדפסת תלת מימד CREALITY K1",
       "title": "Creality מבית K1 מדפסת תלת מימד דגם",
-      "price": 3299.0,
+      "price": 2399.0,
       "url": "https://www.ace.co.il/4439755",
       "in_stock": true,
-      "importer_status": "unverified",
-      "importer_text": "unverified",
+      "importer_status": "official",
+      "importer_text": "official",
       "sku": "80803-001-03",
       "barcodes": [],
-      "scraped_at": "2026-12-07"
+      "scraped_at": "2026-12-19 02:35"
     },
     {
       "store_id": "ace",
@@ -943,11 +943,11 @@
       "price": 13999.0,
       "url": "https://www.ace.co.il/4467376",
       "in_stock": true,
-      "importer_status": "unverified",
-      "importer_text": "unverified",
+      "importer_status": "official",
+      "importer_text": "official",
       "sku": "80803-001-07",
       "barcodes": [],
-      "scraped_at": "2026-12-09 18:25"
+      "scraped_at": "2026-12-19 03:35"
     },
     {
       "store_id": "ace",

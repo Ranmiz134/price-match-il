@@ -1,8 +1,8 @@
 {
   "store_id": "sheet_catalog",
   "store_name": "DJI / בנדא (Sheets)",
-  "last_ok_at": "2026-12-18T10:11:08.308993+00:00",
-  "count": 1994,
+  "last_ok_at": "2026-12-19T02:24:08.463820+00:00",
+  "count": 1995,
   "items": [
     {
       "id": "sheet:99999-959-03",
@@ -36236,6 +36236,23 @@
       "source_id": "benda_store",
       "source_name": "בנדא סטור",
       "source_url": "https://www.bendastore.co.il/product/%d7%9e-%d7%a7%d7%99%d7%a8-%d7%9e%d7%99%d7%a0%d7%99-65w%d7%9b%d7%91%d7%9c-c-to-c-100w-%d7%a9%d7%97%d7%95%d7%a8-mir/",
+      "category": "",
+      "image_url": "",
+      "secondary_sources": []
+    },
+    {
+      "id": "sheet:10362-001-06",
+      "name": "בקר XBOX Series S | X אלחוטי בצבע אדום",
+      "brand": "XBOX",
+      "sku": "10362-001-06",
+      "barcodes": [],
+      "our_price": 329.0,
+      "regular_price": null,
+      "is_on_sale": false,
+      "in_stock": true,
+      "source_id": "benda_store",
+      "source_name": "בנדא סטור",
+      "source_url": "https://www.bendastore.co.il/product/10362-001-06/",
       "category": "",
       "image_url": "",
       "secondary_sources": []

@@ -1,7 +1,7 @@
 {
   "store_id": "sheet_kravitz",
   "store_name": "Kravitz",
-  "last_ok_at": "2026-12-19T02:24:08.833769+00:00",
+  "last_ok_at": "2026-12-19T09:44:35.611956+00:00",
   "count": 182,
   "items": [
     {
@@ -715,14 +715,14 @@
       "our_sku": "99360-550-00",
       "our_product_name": "נתב   Archer BE550 BE9300 WI-FI7",
       "title": "נתב אלחוטי TP-Link Archer BE550 BE9300 WI-FI7",
-      "price": 876.75,
+      "price": 1169.0,
       "url": "https://www.kravitz.co.il/products/%D7%A0%D7%AA%D7%91-%D7%90%D7%9C%D7%97%D7%95%D7%98%D7%99-tp-link-archer-be550-be9300-wi-fi7?variant=51362378645800",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "99360-550-00",
       "barcodes": [],
-      "scraped_at": "2026-12-02T03:27:00+02:00"
+      "scraped_at": "2026-12-19 04:35"
     },
     {
       "store_id": "kravitz",
@@ -775,14 +775,14 @@
       "our_sku": "99360-020-03",
       "our_product_name": "3 יח' באריזה של מגדיל טווח מדגם Deco X20 Tp-Link",
       "title": "מגדיל טווח MESH Deco X20 (3 יחידות) Tp-Link",
-      "price": 479.25,
+      "price": 639.0,
       "url": "https://www.kravitz.co.il/products/%D7%9E%D7%92%D7%93%D7%99%D7%9C-%D7%98%D7%95%D7%95%D7%97-mesh-deco-x20-3-%D7%99%D7%97%D7%99%D7%93%D7%95%D7%AA-tp-link?variant=47307013128488",
-      "in_stock": false,
+      "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "99360-020-03",
       "barcodes": [],
-      "scraped_at": "2026-11-22T11:35:07.006581+02:00"
+      "scraped_at": "2026-12-19 04:35"
     },
     {
       "store_id": "kravitz",
@@ -820,14 +820,14 @@
       "our_sku": "99360-425-11",
       "our_product_name": "מצלמת אבטחה סולארית 2K דגם Tapo C425 KIT מבית TP-Link",
       "title": "מצלמה 4mp עם פאנל סולארי Tapo C425 Kit Tp-link",
-      "price": 314.25,
+      "price": 419.0,
       "url": "https://www.kravitz.co.il/products/4mp-tapo-c425-kit-%D7%9E%D7%91%D7%99%D7%AA-tp-link?variant=51010545746216",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "99360-425-11",
       "barcodes": [],
-      "scraped_at": "2026-11-22T11:35:07.418175+02:00"
+      "scraped_at": "2026-12-19 04:35"
     },
     {
       "store_id": "kravitz",
@@ -2267,7 +2267,7 @@
       "importer_text": "official",
       "sku": "30212-002-01",
       "barcodes": [],
-      "scraped_at": "2026-12-18 09:29"
+      "scraped_at": "2026-12-19 09:37"
     },
     {
       "store_id": "kravitz",
@@ -2282,7 +2282,7 @@
       "importer_text": "official",
       "sku": "30212-002-15",
       "barcodes": [],
-      "scraped_at": "2026-12-18 09:29"
+      "scraped_at": "2026-12-19 09:37"
     },
     {
       "store_id": "kravitz",
@@ -2327,7 +2327,7 @@
       "importer_text": "official",
       "sku": "30212-002-03",
       "barcodes": [],
-      "scraped_at": "2026-12-18 09:29"
+      "scraped_at": "2026-12-19 09:37"
     },
     {
       "store_id": "kravitz",
@@ -2342,7 +2342,7 @@
       "importer_text": "official",
       "sku": "30212-002-05",
       "barcodes": [],
-      "scraped_at": "2026-12-18 09:29"
+      "scraped_at": "2026-12-19 09:37"
     },
     {
       "store_id": "kravitz",
@@ -2357,7 +2357,7 @@
       "importer_text": "official",
       "sku": "30212-002-28",
       "barcodes": [],
-      "scraped_at": "2026-12-18 09:29"
+      "scraped_at": "2026-12-19 09:37"
     },
     {
       "store_id": "kravitz",
@@ -2642,7 +2642,7 @@
       "importer_text": "official",
       "sku": "99607-870-33",
       "barcodes": [],
-      "scraped_at": "2026-12-18 09:29"
+      "scraped_at": "2026-12-19 09:37"
     },
     {
       "store_id": "kravitz",
@@ -2657,7 +2657,7 @@
       "importer_text": "official",
       "sku": "90902-801-78",
       "barcodes": [],
-      "scraped_at": "2026-12-18 09:29"
+      "scraped_at": "2026-12-19 09:37"
     },
     {
       "store_id": "kravitz",
@@ -2717,7 +2717,7 @@
       "importer_text": "official",
       "sku": "30212-002-27",
       "barcodes": [],
-      "scraped_at": "2026-12-18 09:29"
+      "scraped_at": "2026-12-19 09:37"
     },
     {
       "store_id": "kravitz",

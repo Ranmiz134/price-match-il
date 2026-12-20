@@ -1,7 +1,7 @@
 {
   "store_id": "sheet_bug",
   "store_name": "באג (Bug)",
-  "last_ok_at": "2026-12-19T09:44:35.607692+00:00",
+  "last_ok_at": "2026-12-20T02:53:07.265147+00:00",
   "count": 297,
   "items": [
     {
@@ -1262,7 +1262,7 @@
       "importer_text": "official",
       "sku": "30212-002-16",
       "barcodes": [],
-      "scraped_at": "2026-12-18 18:32"
+      "scraped_at": "2026-12-19 14:38"
     },
     {
       "store_id": "bug",
@@ -1270,14 +1270,14 @@
       "our_sku": "90904-120-18",
       "our_product_name": "מצלמת רשת ELGATO FACECAM MK2",
       "title": "מצלמת רשת Facecam MK2",
-      "price": 699.0,
+      "price": 419.0,
       "url": "https://www.bug.co.il/brand/elgato/internet/camera/facecam/mk2",
-      "in_stock": false,
+      "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "90904-120-18",
       "barcodes": [],
-      "scraped_at": "2026-12-07"
+      "scraped_at": "2026-12-20 00:41"
     },
     {
       "store_id": "bug",
@@ -1285,14 +1285,14 @@
       "our_sku": "90904-100-04",
       "our_product_name": "מתאם למצלמה Elgato Cam Link 4K",
       "title": "כרטיס לכידה Cam Link 4K",
-      "price": 599.0,
+      "price": 355.0,
       "url": "https://www.bug.co.il/brand/elgato/cam/link/4",
-      "in_stock": false,
+      "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "90904-100-04",
       "barcodes": [],
-      "scraped_at": "2026-12-07"
+      "scraped_at": "2026-12-20 00:41"
     },
     {
       "store_id": "bug",
@@ -1300,14 +1300,14 @@
       "our_sku": "90904-110-04",
       "our_product_name": "בקר שליטה ELGATO STREAM DECK MK2",
       "title": "בקר שליטה Stream Deck MK2",
-      "price": 709.0,
+      "price": 499.0,
       "url": "https://www.bug.co.il/brand/elgato/stream/deck/mk2",
-      "in_stock": false,
+      "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "90904-110-04",
       "barcodes": [],
-      "scraped_at": "2026-12-07"
+      "scraped_at": "2026-12-20 00:41"
     },
     {
       "store_id": "bug",
@@ -1937,7 +1937,7 @@
       "importer_text": "official",
       "sku": "99218-001-03",
       "barcodes": [],
-      "scraped_at": "2026-12-18 21:33"
+      "scraped_at": "2026-12-19 15:38"
     },
     {
       "store_id": "bug",
@@ -2537,7 +2537,7 @@
       "importer_text": "official",
       "sku": "30212-002-17",
       "barcodes": [],
-      "scraped_at": "2026-12-18 19:32"
+      "scraped_at": "2026-12-19 15:38"
     },
     {
       "store_id": "bug",
@@ -3032,7 +3032,7 @@
       "importer_text": "official",
       "sku": "99216-008-28",
       "barcodes": [],
-      "scraped_at": "2026-12-18 19:32"
+      "scraped_at": "2026-12-19 15:38"
     },
     {
       "store_id": "bug",
@@ -3092,7 +3092,7 @@
       "importer_text": "official",
       "sku": "99700-900-57",
       "barcodes": [],
-      "scraped_at": "2026-12-18 19:32"
+      "scraped_at": "2026-12-19 15:38"
     },
     {
       "store_id": "bug",
@@ -3107,7 +3107,7 @@
       "importer_text": "official",
       "sku": "99700-900-58",
       "barcodes": [],
-      "scraped_at": "2026-12-18 19:32"
+      "scraped_at": "2026-12-19 15:38"
     },
     {
       "store_id": "bug",
@@ -3122,7 +3122,7 @@
       "importer_text": "official",
       "sku": "99700-900-61",
       "barcodes": [],
-      "scraped_at": "2026-12-18 19:32"
+      "scraped_at": "2026-12-19 14:38"
     },
     {
       "store_id": "bug",
@@ -3137,7 +3137,7 @@
       "importer_text": "official",
       "sku": "99700-900-62",
       "barcodes": [],
-      "scraped_at": "2026-12-18 19:32"
+      "scraped_at": "2026-12-19 14:38"
     },
     {
       "store_id": "bug",
@@ -3220,14 +3220,14 @@
       "our_sku": "90902-801-46",
       "our_product_name": "ג'ויס TM QUADRANT AIRBUS ED PC",
       "title": "ג'ויסטיק Quadrant Airbus Ed Thrustmaster",
-      "price": 659.0,
+      "price": 489.0,
       "url": "https://www.bug.co.il/brand/quadrant/airbus/ed",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "90902-801-46",
       "barcodes": [],
-      "scraped_at": "2026-12-06T18:00:00+02:00"
+      "scraped_at": "2026-12-19 16:39"
     },
     {
       "store_id": "bug",
@@ -3377,7 +3377,7 @@
       "importer_text": "official",
       "sku": "41209-652-39",
       "barcodes": [],
-      "scraped_at": "2026-12-06T21:00:00+02:00"
+      "scraped_at": "2026-12-19 16:39"
     },
     {
       "store_id": "bug",
@@ -3467,7 +3467,7 @@
       "importer_text": "official",
       "sku": "99216-008-21",
       "barcodes": [],
-      "scraped_at": "2026-12-18 15:31"
+      "scraped_at": "2026-12-19 13:38"
     },
     {
       "store_id": "bug",
@@ -3482,7 +3482,7 @@
       "importer_text": "official",
       "sku": "77000-000-77",
       "barcodes": [],
-      "scraped_at": "2026-12-18 15:31"
+      "scraped_at": "2026-12-19 13:38"
     },
     {
       "store_id": "bug",
@@ -3662,7 +3662,7 @@
       "importer_text": "official",
       "sku": "99216-008-25",
       "barcodes": [],
-      "scraped_at": "2026-12-18 18:32"
+      "scraped_at": "2026-12-19 14:38"
     },
     {
       "store_id": "bug",
@@ -3947,7 +3947,7 @@
       "importer_text": "official",
       "sku": "91000-002-24",
       "barcodes": [],
-      "scraped_at": "2026-12-18 18:32"
+      "scraped_at": "2026-12-19 14:38"
     },
     {
       "store_id": "bug",
@@ -3962,7 +3962,7 @@
       "importer_text": "official",
       "sku": "91000-002-25",
       "barcodes": [],
-      "scraped_at": "2026-12-18 15:31"
+      "scraped_at": "2026-12-19 13:38"
     },
     {
       "store_id": "bug",
@@ -4007,7 +4007,7 @@
       "importer_text": "official",
       "sku": "99700-900-63",
       "barcodes": [],
-      "scraped_at": "2026-12-18 18:32"
+      "scraped_at": "2026-12-19 14:38"
     },
     {
       "store_id": "bug",
@@ -4052,7 +4052,7 @@
       "importer_text": "official",
       "sku": "99219-000-26",
       "barcodes": [],
-      "scraped_at": "2026-12-18 15:31"
+      "scraped_at": "2026-12-19 13:38"
     },
     {
       "store_id": "bug",
@@ -4142,7 +4142,7 @@
       "importer_text": "official",
       "sku": "99216-008-29",
       "barcodes": [],
-      "scraped_at": "2026-12-18 18:32"
+      "scraped_at": "2026-12-19 13:38"
     },
     {
       "store_id": "bug",
@@ -4157,7 +4157,7 @@
       "importer_text": "official",
       "sku": "99216-008-30",
       "barcodes": [],
-      "scraped_at": "2026-12-18 18:32"
+      "scraped_at": "2026-12-19 13:38"
     },
     {
       "store_id": "bug",
@@ -4172,7 +4172,7 @@
       "importer_text": "official",
       "sku": "99914-014-11",
       "barcodes": [],
-      "scraped_at": "2026-12-18 19:32"
+      "scraped_at": "2026-12-19 15:38"
     },
     {
       "store_id": "bug",
@@ -4202,7 +4202,7 @@
       "importer_text": "official",
       "sku": "99607-870-26",
       "barcodes": [],
-      "scraped_at": "2026-12-18 15:31"
+      "scraped_at": "2026-12-19 13:38"
     },
     {
       "store_id": "bug",
@@ -4232,7 +4232,7 @@
       "importer_text": "official",
       "sku": "99607-870-16",
       "barcodes": [],
-      "scraped_at": "2026-12-18 15:31"
+      "scraped_at": "2026-12-19 13:38"
     },
     {
       "store_id": "bug",
@@ -4262,7 +4262,7 @@
       "importer_text": "official",
       "sku": "99216-008-26",
       "barcodes": [],
-      "scraped_at": "2026-12-18 19:32"
+      "scraped_at": "2026-12-19 15:38"
     },
     {
       "store_id": "bug",
@@ -4307,7 +4307,7 @@
       "importer_text": "official",
       "sku": "81000-011-03",
       "barcodes": [],
-      "scraped_at": "2026-12-18 18:32"
+      "scraped_at": "2026-12-19 14:38"
     },
     {
       "store_id": "bug",
@@ -4322,7 +4322,7 @@
       "importer_text": "official",
       "sku": "81000-011-04",
       "barcodes": [],
-      "scraped_at": "2026-12-18 18:32"
+      "scraped_at": "2026-12-19 14:38"
     },
     {
       "store_id": "bug",

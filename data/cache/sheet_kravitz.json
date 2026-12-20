@@ -1,8 +1,8 @@
 {
   "store_id": "sheet_kravitz",
   "store_name": "Kravitz",
-  "last_ok_at": "2026-12-19T09:44:35.611956+00:00",
-  "count": 182,
+  "last_ok_at": "2026-12-20T02:53:07.268405+00:00",
+  "count": 185,
   "items": [
     {
       "store_id": "kravitz",
@@ -242,7 +242,7 @@
       "importer_text": "official",
       "sku": "90903-005-50",
       "barcodes": [],
-      "scraped_at": "2026-12-18 05:28"
+      "scraped_at": "2026-12-19 18:39"
     },
     {
       "store_id": "kravitz",
@@ -257,7 +257,7 @@
       "importer_text": "official",
       "sku": "90903-005-51",
       "barcodes": [],
-      "scraped_at": "2026-12-18 05:28"
+      "scraped_at": "2026-12-19 18:39"
     },
     {
       "store_id": "kravitz",
@@ -272,7 +272,7 @@
       "importer_text": "official",
       "sku": "90903-005-44",
       "barcodes": [],
-      "scraped_at": "2026-12-18 05:28"
+      "scraped_at": "2026-12-19 18:39"
     },
     {
       "store_id": "kravitz",
@@ -287,7 +287,7 @@
       "importer_text": "official",
       "sku": "90903-005-45",
       "barcodes": [],
-      "scraped_at": "2026-12-18 05:28"
+      "scraped_at": "2026-12-19 18:39"
     },
     {
       "store_id": "kravitz",
@@ -302,7 +302,7 @@
       "importer_text": "official",
       "sku": "90903-011-43",
       "barcodes": [],
-      "scraped_at": "2026-12-18 06:28"
+      "scraped_at": "2026-12-19 18:39"
     },
     {
       "store_id": "kravitz",
@@ -317,7 +317,7 @@
       "importer_text": "official",
       "sku": "90903-011-44",
       "barcodes": [],
-      "scraped_at": "2026-12-18 05:28"
+      "scraped_at": "2026-12-19 18:39"
     },
     {
       "store_id": "kravitz",
@@ -362,7 +362,7 @@
       "importer_text": "official",
       "sku": "90903-005-41",
       "barcodes": [],
-      "scraped_at": "2026-12-18 06:28"
+      "scraped_at": "2026-12-19 19:39"
     },
     {
       "store_id": "kravitz",
@@ -377,7 +377,7 @@
       "importer_text": "official",
       "sku": "90903-005-43",
       "barcodes": [],
-      "scraped_at": "2026-12-18 04:28"
+      "scraped_at": "2026-12-19 19:39"
     },
     {
       "store_id": "kravitz",
@@ -392,7 +392,7 @@
       "importer_text": "official",
       "sku": "90903-005-33",
       "barcodes": [],
-      "scraped_at": "2026-12-18 04:28"
+      "scraped_at": "2026-12-19 19:39"
     },
     {
       "store_id": "kravitz",
@@ -407,7 +407,7 @@
       "importer_text": "official",
       "sku": "90903-005-27",
       "barcodes": [],
-      "scraped_at": "2026-12-18 06:28"
+      "scraped_at": "2026-12-19 19:39"
     },
     {
       "store_id": "kravitz",
@@ -437,7 +437,7 @@
       "importer_text": "official",
       "sku": "90903-006-22",
       "barcodes": [],
-      "scraped_at": "2026-12-18 04:28"
+      "scraped_at": "2026-12-19 19:39"
     },
     {
       "store_id": "kravitz",
@@ -452,7 +452,7 @@
       "importer_text": "official",
       "sku": "90903-003-42",
       "barcodes": [],
-      "scraped_at": "2026-12-18 05:28"
+      "scraped_at": "2026-12-19 18:39"
     },
     {
       "store_id": "kravitz",
@@ -467,7 +467,7 @@
       "importer_text": "official",
       "sku": "90903-003-23",
       "barcodes": [],
-      "scraped_at": "2026-12-18 06:28"
+      "scraped_at": "2026-12-19 18:39"
     },
     {
       "store_id": "kravitz",
@@ -490,14 +490,14 @@
       "our_sku": "90904-100-57",
       "our_product_name": "כיסא גיימינג בד CORSAIR T3 RUSH 2023 Fabric Charcoal",
       "title": "כיסא גיימינג בד Corsair T3 Rush Fabric שחור",
-      "price": 1249.0,
+      "price": 999.0,
       "url": "https://www.kravitz.co.il/products/%D7%9B%D7%99%D7%A1%D7%90-%D7%92%D7%99%D7%99%D7%9E%D7%99%D7%A0%D7%92-%D7%91%D7%93-corsair-t3-rush-2023-fabric-%D7%A9%D7%97%D7%95%D7%A8?variant=47306837590312",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "90904-100-57",
       "barcodes": [],
-      "scraped_at": "2026-11-22T11:35:03.254512+02:00"
+      "scraped_at": "2026-12-19 20:40"
     },
     {
       "store_id": "kravitz",
@@ -505,14 +505,14 @@
       "our_sku": "90904-100-56",
       "our_product_name": "כיסא גיימינג בד CORSAIR T3 RUSH 2023 Fabric Charcoal/Grey",
       "title": "כיסא גיימינג בד Corsair T3 Rush Fabric אפור",
-      "price": 1249.0,
+      "price": 999.0,
       "url": "https://www.kravitz.co.il/products/%D7%9B%D7%99%D7%A1%D7%90-%D7%92%D7%99%D7%99%D7%9E%D7%99%D7%A0%D7%92-%D7%91%D7%93-corsair-t3-rush-2023-fabric-%D7%90%D7%A4%D7%95%D7%A8?variant=47306837524776",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "90904-100-56",
       "barcodes": [],
-      "scraped_at": "2026-11-22T11:35:03.417211+02:00"
+      "scraped_at": "2026-12-19 20:40"
     },
     {
       "store_id": "kravitz",
@@ -527,7 +527,7 @@
       "importer_text": "official",
       "sku": "90902-805-27",
       "barcodes": [],
-      "scraped_at": "2026-11-22T11:35:03.459323+02:00"
+      "scraped_at": "2026-12-20 04:42"
     },
     {
       "store_id": "kravitz",
@@ -542,7 +542,7 @@
       "importer_text": "official",
       "sku": "90902-810-01",
       "barcodes": [],
-      "scraped_at": "2026-11-22T11:35:03.537119+02:00"
+      "scraped_at": "2026-12-20 04:42"
     },
     {
       "store_id": "kravitz",
@@ -835,14 +835,14 @@
       "our_sku": "99360-410-11",
       "our_product_name": "מצלמת אבטחה סולארית 2K דגם Tapo C410 KIT מבית TP-Link",
       "title": "מצלמה 3MP עם פאנל סולארי Tapo C410 kit Tp-link",
-      "price": 239.25,
+      "price": 319.0,
       "url": "https://www.kravitz.co.il/products/tapo-c410-kit-tp-link?variant=51010531098920",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "99360-410-11",
       "barcodes": [],
-      "scraped_at": "2026-11-22T11:35:08.009421+02:00"
+      "scraped_at": "2026-12-19 12:37"
     },
     {
       "store_id": "kravitz",
@@ -850,14 +850,14 @@
       "our_sku": "99360-053-00",
       "our_product_name": "נתב ARCHER AX53 AX3000 WI-FI 6",
       "title": "נתב אלחוטי Tp-Link Archer AX53",
-      "price": 224.25,
+      "price": 299.0,
       "url": "https://www.kravitz.co.il/products/%D7%A0%D7%AA%D7%91-%D7%90%D7%9C%D7%97%D7%95%D7%98%D7%99-tp-link-archer-ax53-1?variant=47307102224680",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "99360-053-00",
       "barcodes": [],
-      "scraped_at": "2026-11-22T11:35:08.083507+02:00"
+      "scraped_at": "2026-12-19 12:37"
     },
     {
       "store_id": "kravitz",
@@ -1075,14 +1075,14 @@
       "our_sku": "70708-901-12",
       "our_product_name": "מסך גיימינג VX2779A-HD-PRO בגודל 27\" מבית VIEWSONIC",
       "title": "מסך גיימינג VX2779A-HD-PRO בגודל 27\" מבית Viewsonic",
-      "price": 560.0,
+      "price": 699.0,
       "url": "https://www.kravitz.co.il/products/%D7%9E%D7%A1%D7%9A-%D7%92%D7%99%D7%99%D7%9E%D7%99%D7%A0%D7%92-vx2779a-hd-pro-%D7%91%D7%92%D7%95%D7%93%D7%9C-27-%D7%9E%D7%91%D7%99%D7%AA-viewsonic?variant=51456774144296",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "70708-901-12",
       "barcodes": [],
-      "scraped_at": "2026-11-23 08:09"
+      "scraped_at": "2026-12-19 12:37"
     },
     {
       "store_id": "kravitz",
@@ -1090,14 +1090,14 @@
       "our_sku": "70708-901-13",
       "our_product_name": "מסך גיימינג VX2758A-2K-PRO-3 בגודל 27\" מבית VIEWSONIC",
       "title": "מסך גיימינג VX2758A-2K-PRO-3 בגודל 27\" מבית Viewsonic",
-      "price": 860.0,
+      "price": 999.0,
       "url": "https://www.kravitz.co.il/products/%D7%9E%D7%A1%D7%9A-%D7%92%D7%99%D7%99%D7%9E%D7%99%D7%A0%D7%92-vx2758a-2k-pro-3-%D7%91%D7%92%D7%95%D7%93%D7%9C-27-%D7%9E%D7%91%D7%99%D7%AA-viewsonic?variant=51456777158952",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "70708-901-13",
       "barcodes": [],
-      "scraped_at": "2026-11-23 08:10"
+      "scraped_at": "2026-12-19 20:40"
     },
     {
       "store_id": "kravitz",
@@ -1157,7 +1157,7 @@
       "importer_text": "official",
       "sku": "81000-011-03",
       "barcodes": [],
-      "scraped_at": "2026-12-18 17:32"
+      "scraped_at": "2026-12-19 19:39"
     },
     {
       "store_id": "kravitz",
@@ -1172,7 +1172,7 @@
       "importer_text": "official",
       "sku": "81000-011-04",
       "barcodes": [],
-      "scraped_at": "2026-12-18 17:32"
+      "scraped_at": "2026-12-19 19:39"
     },
     {
       "store_id": "kravitz",
@@ -1187,7 +1187,7 @@
       "importer_text": "official",
       "sku": "90903-001-53",
       "barcodes": [],
-      "scraped_at": "2026-12-18 05:28"
+      "scraped_at": "2026-12-19 17:39"
     },
     {
       "store_id": "kravitz",
@@ -1337,7 +1337,7 @@
       "importer_text": "unverified",
       "sku": "90903-005-28",
       "barcodes": [],
-      "scraped_at": "2026-12-18 07:29"
+      "scraped_at": "2026-12-19 21:40"
     },
     {
       "store_id": "kravitz",
@@ -2222,7 +2222,7 @@
       "importer_text": "official",
       "sku": "30212-002-22",
       "barcodes": [],
-      "scraped_at": "2026-12-18 07:29"
+      "scraped_at": "2026-12-19 17:39"
     },
     {
       "store_id": "kravitz",
@@ -2252,7 +2252,7 @@
       "importer_text": "official",
       "sku": "30212-002-06",
       "barcodes": [],
-      "scraped_at": "2026-12-18 07:29"
+      "scraped_at": "2026-12-19 17:39"
     },
     {
       "store_id": "kravitz",
@@ -2297,7 +2297,7 @@
       "importer_text": "official",
       "sku": "30212-002-13",
       "barcodes": [],
-      "scraped_at": "2026-12-18 07:29"
+      "scraped_at": "2026-12-19 17:39"
     },
     {
       "store_id": "kravitz",
@@ -2312,7 +2312,7 @@
       "importer_text": "official",
       "sku": "30212-002-02",
       "barcodes": [],
-      "scraped_at": "2026-12-18 07:29"
+      "scraped_at": "2026-12-19 17:39"
     },
     {
       "store_id": "kravitz",
@@ -2372,7 +2372,7 @@
       "importer_text": "official",
       "sku": "30212-002-16",
       "barcodes": [],
-      "scraped_at": "2026-12-18 17:32"
+      "scraped_at": "2026-12-19 19:39"
     },
     {
       "store_id": "kravitz",
@@ -2627,7 +2627,7 @@
       "importer_text": "official",
       "sku": "91000-002-16",
       "barcodes": [],
-      "scraped_at": "2026-12-18 07:29"
+      "scraped_at": "2026-12-19 17:39"
     },
     {
       "store_id": "kravitz",
@@ -2672,7 +2672,7 @@
       "importer_text": "unverified",
       "sku": "90902-807-16",
       "barcodes": [],
-      "scraped_at": "2026-12-18 17:32"
+      "scraped_at": "2026-12-19 21:40"
     },
     {
       "store_id": "kravitz",
@@ -2687,7 +2687,7 @@
       "importer_text": "official",
       "sku": "99216-008-23",
       "barcodes": [],
-      "scraped_at": "2026-12-18 17:32"
+      "scraped_at": "2026-12-19 21:40"
     },
     {
       "store_id": "kravitz",
@@ -2702,7 +2702,7 @@
       "importer_text": "official",
       "sku": "30212-002-07",
       "barcodes": [],
-      "scraped_at": "2026-12-18 07:29"
+      "scraped_at": "2026-12-19 17:39"
     },
     {
       "store_id": "kravitz",
@@ -2732,7 +2732,52 @@
       "importer_text": "official",
       "sku": "30212-002-34",
       "barcodes": [],
-      "scraped_at": "2026-12-18 07:29"
+      "scraped_at": "2026-12-19 17:39"
+    },
+    {
+      "store_id": "kravitz",
+      "store_name": "Kravitz",
+      "our_sku": "90903-001-59",
+      "our_product_name": "אוזניות אלחוטיות Razer BlackShark V3 X HyperSpeed – שחור",
+      "title": "אוזניות גיימינג אלחוטיות Razer Blackshark V3 X Hyperspeed",
+      "price": 310.0,
+      "url": "https://www.kravitz.co.il/products/%D7%90%D7%95%D7%96%D7%A0%D7%99%D7%95%D7%AA-%D7%92%D7%99%D7%99%D7%9E%D7%99%D7%A0%D7%92-%D7%90%D7%9C%D7%97%D7%95%D7%98%D7%99%D7%95%D7%AA-razer-blackshark-v3-x-hyperspeed?variant=50869508210984",
+      "in_stock": true,
+      "importer_status": "official",
+      "importer_text": "official",
+      "sku": "90903-001-59",
+      "barcodes": [],
+      "scraped_at": "2026-12-19 23:41"
+    },
+    {
+      "store_id": "kravitz",
+      "store_name": "Kravitz",
+      "our_sku": "90903-001-57",
+      "our_product_name": "אוזניות אלחוטיות Razer BlackShark V3 – שחור",
+      "title": "אוזניות גיימינג אלחוטיות Razer Blackshark V3",
+      "price": 619.0,
+      "url": "https://www.kravitz.co.il/products/%D7%90%D7%95%D7%96%D7%A0%D7%99%D7%95%D7%AA-%D7%92%D7%99%D7%99%D7%9E%D7%99%D7%A0%D7%92-%D7%90%D7%9C%D7%97%D7%95%D7%98%D7%99%D7%95%D7%AA-%D7%A9%D7%97%D7%95%D7%A8-razer-blackshark-v3?variant=50867682345256",
+      "in_stock": true,
+      "importer_status": "official",
+      "importer_text": "official",
+      "sku": "90903-001-57",
+      "barcodes": [],
+      "scraped_at": "2026-12-19 23:41"
+    },
+    {
+      "store_id": "kravitz",
+      "store_name": "Kravitz",
+      "our_sku": "90903-005-37",
+      "our_product_name": "עכבר גיימינג אלחוטי Razer Basilisk V3 Pro צבע לבן",
+      "title": "עכבר אלחוטי Razer Pro V3 Basilisk",
+      "price": 539.0,
+      "url": "https://www.kravitz.co.il/products/razer-pro-v3-basilisk?variant=48236364562728",
+      "in_stock": false,
+      "importer_status": "official",
+      "importer_text": "official",
+      "sku": "90903-005-37",
+      "barcodes": [],
+      "scraped_at": "2026-12-19 23:41"
     }
   ]
 }

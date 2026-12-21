@@ -1,8 +1,8 @@
 {
   "store_id": "sheet_catalog",
   "store_name": "DJI / בנדא (Sheets)",
-  "last_ok_at": "2026-12-20T09:49:55.291978+00:00",
-  "count": 1995,
+  "last_ok_at": "2026-12-21T02:33:00.791618+00:00",
+  "count": 1999,
   "items": [
     {
       "id": "sheet:99999-959-03",
@@ -5218,9 +5218,9 @@
       "barcodes": [
         "0840440403319"
       ],
-      "our_price": 899.0,
+      "our_price": 649.0,
       "regular_price": null,
-      "is_on_sale": false,
+      "is_on_sale": true,
       "in_stock": true,
       "source_id": "benda_store",
       "source_name": "בנדא סטור",
@@ -5765,13 +5765,13 @@
       "barcodes": [
         "6978341877336"
       ],
-      "our_price": 2999.0,
+      "our_price": 3490.0,
       "regular_price": null,
       "is_on_sale": false,
       "in_stock": true,
-      "source_id": "benda_store",
-      "source_name": "בנדא סטור",
-      "source_url": "https://www.bendastore.co.il/product/99226-010-33/",
+      "source_id": "dji_israel",
+      "source_name": "DJI ישראל",
+      "source_url": "https://www.djistore.benda.co.il/product/99226-010-33/",
       "category": "",
       "image_url": "",
       "secondary_sources": []
@@ -15677,9 +15677,9 @@
       "barcodes": [
         "0840440413004"
       ],
-      "our_price": 799.0,
+      "our_price": 559.0,
       "regular_price": null,
-      "is_on_sale": false,
+      "is_on_sale": true,
       "in_stock": true,
       "source_id": "benda_store",
       "source_name": "בנדא סטור",
@@ -17917,13 +17917,13 @@
       "barcodes": [
         "0840006695820"
       ],
-      "our_price": 1500.0,
+      "our_price": 999.0,
       "regular_price": null,
-      "is_on_sale": false,
+      "is_on_sale": true,
       "in_stock": true,
-      "source_id": "dji_israel",
-      "source_name": "DJI ישראל",
-      "source_url": "https://www.djistore.benda.co.il/product/%d7%9b%d7%99%d7%a1%d7%90-%d7%91%d7%93-%d7%90%d7%a4%d7%95%d7%a8-%d7%9c%d7%91%d7%9f-corsair-t3-rush/",
+      "source_id": "benda_store",
+      "source_name": "בנדא סטור",
+      "source_url": "https://www.bendastore.co.il/product/90904-100-58/",
       "category": "",
       "image_url": "",
       "secondary_sources": []
@@ -17936,9 +17936,9 @@
       "barcodes": [
         "0840006674573"
       ],
-      "our_price": 239.0,
+      "our_price": 149.0,
       "regular_price": null,
-      "is_on_sale": false,
+      "is_on_sale": true,
       "in_stock": true,
       "source_id": "benda_store",
       "source_name": "בנדא סטור",
@@ -19169,13 +19169,13 @@
       "barcodes": [
         "0840006695806"
       ],
-      "our_price": 1500.0,
+      "our_price": 999.0,
       "regular_price": null,
-      "is_on_sale": false,
+      "is_on_sale": true,
       "in_stock": true,
-      "source_id": "dji_israel",
-      "source_name": "DJI ישראל",
-      "source_url": "https://www.djistore.benda.co.il/product/%d7%9b%d7%99%d7%a1%d7%90-%d7%91%d7%93-%d7%a4%d7%97%d7%9d-%d7%9e%d7%9c%d7%90-corsair-t3-rush/",
+      "source_id": "benda_store",
+      "source_name": "בנדא סטור",
+      "source_url": "https://www.bendastore.co.il/product/90904-100-57/",
       "category": "",
       "image_url": "",
       "secondary_sources": []
@@ -19188,13 +19188,13 @@
       "barcodes": [
         "0840006695783"
       ],
-      "our_price": 1500.0,
+      "our_price": 999.0,
       "regular_price": null,
-      "is_on_sale": false,
+      "is_on_sale": true,
       "in_stock": true,
-      "source_id": "dji_israel",
-      "source_name": "DJI ישראל",
-      "source_url": "https://www.djistore.benda.co.il/product/%d7%9b%d7%99%d7%a1%d7%90-%d7%91%d7%93-%d7%90%d7%a4%d7%95%d7%a8-%d7%a4%d7%97%d7%9d-corsair-t3-rush/",
+      "source_id": "benda_store",
+      "source_name": "בנדא סטור",
+      "source_url": "https://www.bendastore.co.il/product/90904-100-56/",
       "category": "",
       "image_url": "",
       "secondary_sources": []
@@ -19207,9 +19207,9 @@
       "barcodes": [
         "0840440484219"
       ],
-      "our_price": 699.0,
+      "our_price": 449.0,
       "regular_price": null,
-      "is_on_sale": false,
+      "is_on_sale": true,
       "in_stock": true,
       "source_id": "benda_store",
       "source_name": "בנדא סטור",
@@ -19226,9 +19226,9 @@
       "barcodes": [
         "0840440484196"
       ],
-      "our_price": 699.0,
+      "our_price": 449.0,
       "regular_price": null,
-      "is_on_sale": false,
+      "is_on_sale": true,
       "in_stock": true,
       "source_id": "benda_store",
       "source_name": "בנדא סטור",
@@ -19245,9 +19245,9 @@
       "barcodes": [
         "0840006643661"
       ],
-      "our_price": 399.0,
+      "our_price": 149.0,
       "regular_price": null,
-      "is_on_sale": false,
+      "is_on_sale": true,
       "in_stock": true,
       "source_id": "benda_store",
       "source_name": "בנדא סטור",
@@ -19264,9 +19264,9 @@
       "barcodes": [
         "0840006643623"
       ],
-      "our_price": 399.0,
+      "our_price": 149.0,
       "regular_price": null,
-      "is_on_sale": false,
+      "is_on_sale": true,
       "in_stock": true,
       "source_id": "benda_store",
       "source_name": "בנדא סטור",
@@ -19283,9 +19283,9 @@
       "barcodes": [
         "0840006693802"
       ],
-      "our_price": 1099.0,
+      "our_price": 399.0,
       "regular_price": null,
-      "is_on_sale": false,
+      "is_on_sale": true,
       "in_stock": true,
       "source_id": "benda_store",
       "source_name": "בנדא סטור",
@@ -19302,9 +19302,9 @@
       "barcodes": [
         "0840006693840"
       ],
-      "our_price": 1099.0,
+      "our_price": 399.0,
       "regular_price": null,
-      "is_on_sale": false,
+      "is_on_sale": true,
       "in_stock": true,
       "source_id": "benda_store",
       "source_name": "בנדא סטור",
@@ -21711,7 +21711,7 @@
       "barcodes": [
         "7290111740060"
       ],
-      "our_price": 826.0,
+      "our_price": 729.0,
       "regular_price": null,
       "is_on_sale": false,
       "in_stock": true,
@@ -21749,7 +21749,7 @@
       "barcodes": [
         "7290111740039"
       ],
-      "our_price": 360.0,
+      "our_price": 465.0,
       "regular_price": null,
       "is_on_sale": false,
       "in_stock": true,
@@ -22430,13 +22430,13 @@
       "barcodes": [
         "8887910000489"
       ],
-      "our_price": 299.0,
+      "our_price": 249.0,
       "regular_price": null,
       "is_on_sale": true,
       "in_stock": true,
       "source_id": "benda_store",
       "source_name": "בנדא סטור",
-      "source_url": "https://www.razer.benda.co.il/product/90903-001-44/",
+      "source_url": "https://www.bendastore.co.il/product/90903-001-44/",
       "category": "",
       "image_url": "",
       "secondary_sources": []
@@ -28770,7 +28770,7 @@
       "brand": "Benda Outlet",
       "sku": "90903-001-34",
       "barcodes": [],
-      "our_price": 499.0,
+      "our_price": 189.0,
       "regular_price": null,
       "is_on_sale": true,
       "in_stock": true,
@@ -28787,7 +28787,7 @@
       "brand": "Benda Outlet",
       "sku": "90903-001-33",
       "barcodes": [],
-      "our_price": 499.0,
+      "our_price": 189.0,
       "regular_price": null,
       "is_on_sale": true,
       "in_stock": true,
@@ -29671,7 +29671,7 @@
       "brand": "Benda Outlet",
       "sku": "90903-011-31",
       "barcodes": [],
-      "our_price": 199.0,
+      "our_price": 149.0,
       "regular_price": null,
       "is_on_sale": true,
       "in_stock": true,
@@ -36253,6 +36253,74 @@
       "source_id": "benda_store",
       "source_name": "בנדא סטור",
       "source_url": "https://www.bendastore.co.il/product/10362-001-06/",
+      "category": "",
+      "image_url": "",
+      "secondary_sources": []
+    },
+    {
+      "id": "sheet:99700-541-20",
+      "name": "כיסוי כסוף  MIRAKICK  IP 17",
+      "brand": "MIRACASE",
+      "sku": "99700-541-20",
+      "barcodes": [],
+      "our_price": 99.0,
+      "regular_price": null,
+      "is_on_sale": false,
+      "in_stock": true,
+      "source_id": "benda_store",
+      "source_name": "בנדא סטור",
+      "source_url": "https://www.bendastore.co.il/product/99700-541-20/",
+      "category": "",
+      "image_url": "",
+      "secondary_sources": []
+    },
+    {
+      "id": "sheet:99700-540-46",
+      "name": "כיסוי אפור MIRASTAND SAMSUNG S26/ S26 PRO",
+      "brand": "MIRACASE",
+      "sku": "99700-540-46",
+      "barcodes": [],
+      "our_price": 99.0,
+      "regular_price": null,
+      "is_on_sale": false,
+      "in_stock": true,
+      "source_id": "benda_store",
+      "source_name": "בנדא סטור",
+      "source_url": "https://www.bendastore.co.il/product/99700-540-46/",
+      "category": "",
+      "image_url": "",
+      "secondary_sources": []
+    },
+    {
+      "id": "sheet:90903-013-13",
+      "name": "מקלדת Huntsman V3 Pro Mini 8KHz",
+      "brand": "Razer",
+      "sku": "90903-013-13",
+      "barcodes": [],
+      "our_price": 759.0,
+      "regular_price": null,
+      "is_on_sale": false,
+      "in_stock": true,
+      "source_id": "benda_store",
+      "source_name": "בנדא סטור",
+      "source_url": "https://www.razer.benda.co.il/product/90903-013-13/",
+      "category": "",
+      "image_url": "",
+      "secondary_sources": []
+    },
+    {
+      "id": "sheet:90903-006-24",
+      "name": "Mako",
+      "brand": "Razer",
+      "sku": "90903-006-24",
+      "barcodes": [],
+      "our_price": 639.0,
+      "regular_price": null,
+      "is_on_sale": false,
+      "in_stock": true,
+      "source_id": "benda_store",
+      "source_name": "בנדא סטור",
+      "source_url": "https://www.razer.benda.co.il/product/90903-006-24/",
       "category": "",
       "image_url": "",
       "secondary_sources": []

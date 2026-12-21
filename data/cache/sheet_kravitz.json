@@ -1,7 +1,7 @@
 {
   "store_id": "sheet_kravitz",
   "store_name": "Kravitz",
-  "last_ok_at": "2026-12-21T02:33:00.971139+00:00",
+  "last_ok_at": "2026-12-21T11:21:45.536940+00:00",
   "count": 185,
   "items": [
     {
@@ -497,7 +497,7 @@
       "importer_text": "official",
       "sku": "90904-100-57",
       "barcodes": [],
-      "scraped_at": "2026-12-19 20:40"
+      "scraped_at": "2026-12-21 04:49"
     },
     {
       "store_id": "kravitz",
@@ -512,7 +512,7 @@
       "importer_text": "official",
       "sku": "90904-100-56",
       "barcodes": [],
-      "scraped_at": "2026-12-19 20:40"
+      "scraped_at": "2026-12-21 04:49"
     },
     {
       "store_id": "kravitz",
@@ -1187,7 +1187,7 @@
       "importer_text": "official",
       "sku": "90903-001-53",
       "barcodes": [],
-      "scraped_at": "2026-12-20 11:44"
+      "scraped_at": "2026-12-21 12:51"
     },
     {
       "store_id": "kravitz",
@@ -1270,14 +1270,14 @@
       "our_sku": "90905-003-08",
       "our_product_name": "עכבר גיימינג אלחוטי Turtle Beach Burst II Air לבן",
       "title": "עכבר גיימינג אלחוטי Turtle Beach Burst II Air לבן",
-      "price": 435.0,
+      "price": 279.0,
       "url": "https://www.kravitz.co.il/products/%D7%A2%D7%9B%D7%91%D7%A8-%D7%90%D7%9C%D7%97-%D7%A9%D7%97%D7%95%D7%A8-tb-burst-ii-air-ultra-light?variant=52298551099688",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "90905-003-08",
       "barcodes": [],
-      "scraped_at": "2026-11-23 08:14"
+      "scraped_at": "2026-12-21 05:49"
     },
     {
       "store_id": "kravitz",
@@ -1292,7 +1292,7 @@
       "importer_text": "official",
       "sku": "90905-003-12",
       "barcodes": [],
-      "scraped_at": "2026-11-23 08:15"
+      "scraped_at": "2026-12-21 05:49"
     },
     {
       "store_id": "kravitz",
@@ -1302,12 +1302,12 @@
       "title": "עכבר גיימינג אלחוטי Turtle Beach Kone XP Air שחור",
       "price": 669.0,
       "url": "https://www.kravitz.co.il/products/%D7%A2%D7%9B%D7%91%D7%A8-%D7%90%D7%9C%D7%97-%D7%9C%D7%91%D7%9F-tb-kone-xp-air-dock?variant=52298650353960",
-      "in_stock": false,
+      "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "90905-003-09",
       "barcodes": [],
-      "scraped_at": "2026-11-23 08:15"
+      "scraped_at": "2026-12-21 05:49"
     },
     {
       "store_id": "kravitz",
@@ -2222,7 +2222,7 @@
       "importer_text": "official",
       "sku": "30212-002-22",
       "barcodes": [],
-      "scraped_at": "2026-12-20 09:44"
+      "scraped_at": "2026-12-21 07:50"
     },
     {
       "store_id": "kravitz",
@@ -2252,7 +2252,7 @@
       "importer_text": "official",
       "sku": "30212-002-06",
       "barcodes": [],
-      "scraped_at": "2026-12-20 09:44"
+      "scraped_at": "2026-12-21 08:50"
     },
     {
       "store_id": "kravitz",
@@ -2282,7 +2282,7 @@
       "importer_text": "official",
       "sku": "30212-002-15",
       "barcodes": [],
-      "scraped_at": "2026-12-20 11:44"
+      "scraped_at": "2026-12-21 12:51"
     },
     {
       "store_id": "kravitz",
@@ -2297,7 +2297,7 @@
       "importer_text": "official",
       "sku": "30212-002-13",
       "barcodes": [],
-      "scraped_at": "2026-12-20 09:44"
+      "scraped_at": "2026-12-21 07:50"
     },
     {
       "store_id": "kravitz",
@@ -2312,7 +2312,7 @@
       "importer_text": "official",
       "sku": "30212-002-02",
       "barcodes": [],
-      "scraped_at": "2026-12-20 10:44"
+      "scraped_at": "2026-12-21 11:51"
     },
     {
       "store_id": "kravitz",
@@ -2327,7 +2327,7 @@
       "importer_text": "official",
       "sku": "30212-002-03",
       "barcodes": [],
-      "scraped_at": "2026-12-20 10:44"
+      "scraped_at": "2026-12-21 11:51"
     },
     {
       "store_id": "kravitz",
@@ -2342,7 +2342,7 @@
       "importer_text": "official",
       "sku": "30212-002-05",
       "barcodes": [],
-      "scraped_at": "2026-12-20 10:44"
+      "scraped_at": "2026-12-21 11:51"
     },
     {
       "store_id": "kravitz",
@@ -2357,7 +2357,7 @@
       "importer_text": "official",
       "sku": "30212-002-28",
       "barcodes": [],
-      "scraped_at": "2026-12-20 10:44"
+      "scraped_at": "2026-12-21 10:51"
     },
     {
       "store_id": "kravitz",
@@ -2627,7 +2627,7 @@
       "importer_text": "official",
       "sku": "91000-002-16",
       "barcodes": [],
-      "scraped_at": "2026-12-20 09:44"
+      "scraped_at": "2026-12-21 10:51"
     },
     {
       "store_id": "kravitz",
@@ -2702,7 +2702,7 @@
       "importer_text": "official",
       "sku": "30212-002-07",
       "barcodes": [],
-      "scraped_at": "2026-12-20 09:44"
+      "scraped_at": "2026-12-21 08:50"
     },
     {
       "store_id": "kravitz",
@@ -2717,7 +2717,7 @@
       "importer_text": "official",
       "sku": "30212-002-27",
       "barcodes": [],
-      "scraped_at": "2026-12-20 10:44"
+      "scraped_at": "2026-12-21 10:51"
     },
     {
       "store_id": "kravitz",
@@ -2732,7 +2732,7 @@
       "importer_text": "official",
       "sku": "30212-002-34",
       "barcodes": [],
-      "scraped_at": "2026-12-20 09:44"
+      "scraped_at": "2026-12-21 08:50"
     },
     {
       "store_id": "kravitz",

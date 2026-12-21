@@ -1,7 +1,7 @@
 {
   "store_id": "sheet_ace",
   "store_name": "ACE",
-  "last_ok_at": "2026-12-21T02:33:00.967447+00:00",
+  "last_ok_at": "2026-12-21T11:21:45.531930+00:00",
   "count": 107,
   "items": [
     {
@@ -1513,11 +1513,11 @@
       "price": 109.0,
       "url": "https://www.ace.co.il/4468032",
       "in_stock": true,
-      "importer_status": "unverified",
-      "importer_text": "unverified",
+      "importer_status": "official",
+      "importer_text": "official",
       "sku": "99219-000-14",
       "barcodes": [],
-      "scraped_at": "2026-12-11 18:54"
+      "scraped_at": "2026-12-21 10:51"
     },
     {
       "store_id": "ace",

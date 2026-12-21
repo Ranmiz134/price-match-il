@@ -1,7 +1,7 @@
 {
   "store_id": "sheet_bug",
   "store_name": "באג (Bug)",
-  "last_ok_at": "2026-12-21T02:33:00.968386+00:00",
+  "last_ok_at": "2026-12-21T11:21:45.533255+00:00",
   "count": 297,
   "items": [
     {
@@ -842,7 +842,7 @@
       "importer_text": "official",
       "sku": "91000-002-27",
       "barcodes": [],
-      "scraped_at": "2026-12-20 06:43"
+      "scraped_at": "2026-12-21 08:50"
     },
     {
       "store_id": "bug",
@@ -1082,7 +1082,7 @@
       "importer_text": "official",
       "sku": "90904-720-69",
       "barcodes": [],
-      "scraped_at": "2026-12-16 02:14"
+      "scraped_at": "2026-12-21 04:49"
     },
     {
       "store_id": "bug",
@@ -1097,7 +1097,7 @@
       "importer_text": "official",
       "sku": "90904-720-70",
       "barcodes": [],
-      "scraped_at": "2026-12-15 18:12"
+      "scraped_at": "2026-12-21 04:49"
     },
     {
       "store_id": "bug",
@@ -1247,7 +1247,7 @@
       "importer_text": "official",
       "sku": "30212-002-14",
       "barcodes": [],
-      "scraped_at": "2026-12-20 07:43"
+      "scraped_at": "2026-12-21 10:51"
     },
     {
       "store_id": "bug",
@@ -1457,7 +1457,7 @@
       "importer_text": "official",
       "sku": "36603-280-34",
       "barcodes": [],
-      "scraped_at": "2026-12-07"
+      "scraped_at": "2026-12-21 09:50"
     },
     {
       "store_id": "bug",
@@ -1472,7 +1472,7 @@
       "importer_text": "official",
       "sku": "36603-280-32",
       "barcodes": [],
-      "scraped_at": "2026-12-07"
+      "scraped_at": "2026-12-21 09:50"
     },
     {
       "store_id": "bug",
@@ -1562,7 +1562,7 @@
       "importer_text": "unverified",
       "sku": "36206-346-34",
       "barcodes": [],
-      "scraped_at": "2026-12-20 11:44"
+      "scraped_at": "2026-12-21 11:51"
     },
     {
       "store_id": "bug",
@@ -1975,14 +1975,14 @@
       "our_sku": "90904-003-36",
       "our_product_name": "מקלדת גיימינג מכנית אלחוטית דגם VANGUARD 96 Wireless מבית Corsair",
       "title": "מקלדת גיימינג מכנית אלחוטית Vanguard 96 MLX Plasma Wireless קורסר - Corsair",
-      "price": 899.0,
+      "price": 649.0,
       "url": "https://www.bug.co.il/brand/corsair/vanguard/96/mlx/plasma/wireless",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "90904-003-36",
       "barcodes": [],
-      "scraped_at": "2026-12-08 08:15"
+      "scraped_at": "2026-12-21 04:49"
     },
     {
       "store_id": "bug",
@@ -1997,7 +1997,7 @@
       "importer_text": "official",
       "sku": "90904-911-46",
       "barcodes": [],
-      "scraped_at": "2026-12-21 00:48"
+      "scraped_at": "2026-12-21 04:49"
     },
     {
       "store_id": "bug",
@@ -2050,14 +2050,14 @@
       "our_sku": "90904-112-95",
       "our_product_name": "אוזניות גיימינג אלחוטיות CORSAIR HS80 MAX WIRELESS",
       "title": "אוזניות גיימינג אלחוטיות HS80 MAX WIRELESS - שחור קורסר - Corsair",
-      "price": 1099.0,
+      "price": 399.0,
       "url": "https://www.bug.co.il/brand/corsair/hs80/max/wireless/black",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "90904-112-95",
       "barcodes": [],
-      "scraped_at": "2026-12-09 19:26"
+      "scraped_at": "2026-12-21 04:49"
     },
     {
       "store_id": "bug",
@@ -2065,14 +2065,14 @@
       "our_sku": "90904-112-96",
       "our_product_name": "אוזניות גיימינג אלחוטיות CORSAIR HS80 MAX WIRELESS White",
       "title": "אוזניות גיימינג אלחוטיות HS80 MAX WIRELESS - לבן קורסר - Corsair",
-      "price": 1099.0,
+      "price": 399.0,
       "url": "https://www.bug.co.il/brand/corsair/hs80/max/wireless/",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "90904-112-96",
       "barcodes": [],
-      "scraped_at": "2026-12-09 19:26"
+      "scraped_at": "2026-12-21 06:50"
     },
     {
       "store_id": "bug",
@@ -2080,14 +2080,14 @@
       "our_sku": "90904-100-58",
       "our_product_name": "כיסא גיימינג בד CORSAIR T3 RUSH 2023 Fabric White/Grey",
       "title": "כיסא גיימינג R3 Rush קורסר - Corsair",
-      "price": 1699.0,
+      "price": 999.0,
       "url": "https://www.bug.co.il/brand/corsair/color/white/grey/t3/rush/fabric",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "90904-100-58",
       "barcodes": [],
-      "scraped_at": "2026-12-08 04:09"
+      "scraped_at": "2026-12-21 04:49"
     },
     {
       "store_id": "bug",
@@ -2110,14 +2110,14 @@
       "our_sku": "90904-001-22",
       "our_product_name": "אוזניות גיימינג שחור CORSAIR HS35 v2 Multiplatform",
       "title": "אוזניות גיימינג HS35 v2 Multiplatform קורסר - Corsair",
-      "price": 239.0,
+      "price": 149.0,
       "url": "https://www.bug.co.il/brand/corsair/gaming/headphones/wired/hs35/v2/multiplatform/black",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "90904-001-22",
       "barcodes": [],
-      "scraped_at": "2026-12-07"
+      "scraped_at": "2026-12-21 06:50"
     },
     {
       "store_id": "bug",
@@ -2147,7 +2147,7 @@
       "importer_text": "official",
       "sku": "90904-112-60",
       "barcodes": [],
-      "scraped_at": "2026-12-18 00:27"
+      "scraped_at": "2026-12-21 06:50"
     },
     {
       "store_id": "bug",
@@ -2162,7 +2162,7 @@
       "importer_text": "official",
       "sku": "90904-112-61",
       "barcodes": [],
-      "scraped_at": "2026-12-17 16:25"
+      "scraped_at": "2026-12-21 06:50"
     },
     {
       "store_id": "bug",
@@ -2522,7 +2522,7 @@
       "importer_text": "official",
       "sku": "30212-002-25",
       "barcodes": [],
-      "scraped_at": "2026-12-20 10:44"
+      "scraped_at": "2026-12-21 12:51"
     },
     {
       "store_id": "bug",
@@ -2552,7 +2552,7 @@
       "importer_text": "official",
       "sku": "30212-002-24",
       "barcodes": [],
-      "scraped_at": "2026-12-20 05:42"
+      "scraped_at": "2026-12-21 07:50"
     },
     {
       "store_id": "bug",
@@ -3017,7 +3017,7 @@
       "importer_text": "official",
       "sku": "90909-124-05",
       "barcodes": [],
-      "scraped_at": "2026-12-20 06:43"
+      "scraped_at": "2026-12-21 10:51"
     },
     {
       "store_id": "bug",
@@ -3497,7 +3497,7 @@
       "importer_text": "official",
       "sku": "81000-201-04",
       "barcodes": [],
-      "scraped_at": "2026-12-20 06:43"
+      "scraped_at": "2026-12-21 07:50"
     },
     {
       "store_id": "bug",
@@ -3512,7 +3512,7 @@
       "importer_text": "official",
       "sku": "77001-001-99",
       "barcodes": [],
-      "scraped_at": "2026-12-20 06:43"
+      "scraped_at": "2026-12-21 08:50"
     },
     {
       "store_id": "bug",
@@ -3572,7 +3572,7 @@
       "importer_text": "official",
       "sku": "91000-002-22",
       "barcodes": [],
-      "scraped_at": "2026-12-20 05:42"
+      "scraped_at": "2026-12-21 07:50"
     },
     {
       "store_id": "bug",
@@ -3587,7 +3587,7 @@
       "importer_text": "official",
       "sku": "99219-001-15",
       "barcodes": [],
-      "scraped_at": "2026-12-20 07:43"
+      "scraped_at": "2026-12-21 11:51"
     },
     {
       "store_id": "bug",
@@ -3602,7 +3602,7 @@
       "importer_text": "official",
       "sku": "99218-001-34",
       "barcodes": [],
-      "scraped_at": "2026-12-20 06:43"
+      "scraped_at": "2026-12-21 08:50"
     },
     {
       "store_id": "bug",
@@ -3617,7 +3617,7 @@
       "importer_text": "unverified",
       "sku": "99218-000-12",
       "barcodes": [],
-      "scraped_at": "2026-12-20 11:44"
+      "scraped_at": "2026-12-21 08:50"
     },
     {
       "store_id": "bug",
@@ -3752,7 +3752,7 @@
       "importer_text": "official",
       "sku": "77000-001-47",
       "barcodes": [],
-      "scraped_at": "2026-12-20 05:42"
+      "scraped_at": "2026-12-21 07:50"
     },
     {
       "store_id": "bug",
@@ -3767,7 +3767,7 @@
       "importer_text": "official",
       "sku": "77000-000-95",
       "barcodes": [],
-      "scraped_at": "2026-12-20 05:42"
+      "scraped_at": "2026-12-21 07:50"
     },
     {
       "store_id": "bug",
@@ -3782,7 +3782,7 @@
       "importer_text": "official",
       "sku": "77001-002-02",
       "barcodes": [],
-      "scraped_at": "2026-12-20 06:43"
+      "scraped_at": "2026-12-21 08:50"
     },
     {
       "store_id": "bug",
@@ -3797,7 +3797,7 @@
       "importer_text": "official",
       "sku": "77001-002-03",
       "barcodes": [],
-      "scraped_at": "2026-12-20 05:42"
+      "scraped_at": "2026-12-21 06:50"
     },
     {
       "store_id": "bug",
@@ -3812,7 +3812,7 @@
       "importer_text": "official",
       "sku": "77001-002-05",
       "barcodes": [],
-      "scraped_at": "2026-12-20 05:42"
+      "scraped_at": "2026-12-21 06:50"
     },
     {
       "store_id": "bug",
@@ -3872,7 +3872,7 @@
       "importer_text": "official",
       "sku": "77001-001-95",
       "barcodes": [],
-      "scraped_at": "2026-12-20 05:42"
+      "scraped_at": "2026-12-21 06:50"
     },
     {
       "store_id": "bug",
@@ -3887,7 +3887,7 @@
       "importer_text": "official",
       "sku": "77000-001-76",
       "barcodes": [],
-      "scraped_at": "2026-12-20 05:42"
+      "scraped_at": "2026-12-21 06:50"
     },
     {
       "store_id": "bug",
@@ -3902,7 +3902,7 @@
       "importer_text": "official",
       "sku": "99607-870-35",
       "barcodes": [],
-      "scraped_at": "2026-12-20 07:43"
+      "scraped_at": "2026-12-21 11:51"
     },
     {
       "store_id": "bug",
@@ -3917,7 +3917,7 @@
       "importer_text": "official",
       "sku": "99700-900-65",
       "barcodes": [],
-      "scraped_at": "2026-12-20 06:43"
+      "scraped_at": "2026-12-21 07:50"
     },
     {
       "store_id": "bug",
@@ -3977,7 +3977,7 @@
       "importer_text": "official",
       "sku": "91000-002-26",
       "barcodes": [],
-      "scraped_at": "2026-12-20 10:44"
+      "scraped_at": "2026-12-21 12:51"
     },
     {
       "store_id": "bug",
@@ -3992,7 +3992,7 @@
       "importer_text": "official",
       "sku": "91000-002-15",
       "barcodes": [],
-      "scraped_at": "2026-12-20 06:43"
+      "scraped_at": "2026-12-21 10:51"
     },
     {
       "store_id": "bug",
@@ -4067,7 +4067,7 @@
       "importer_text": "official",
       "sku": "91000-002-12",
       "barcodes": [],
-      "scraped_at": "2026-12-20 07:43"
+      "scraped_at": "2026-12-21 12:51"
     },
     {
       "store_id": "bug",
@@ -4082,7 +4082,7 @@
       "importer_text": "official",
       "sku": "91000-002-18",
       "barcodes": [],
-      "scraped_at": "2026-12-20 07:43"
+      "scraped_at": "2026-12-21 12:51"
     },
     {
       "store_id": "bug",
@@ -4097,7 +4097,7 @@
       "importer_text": "official",
       "sku": "91000-002-19",
       "barcodes": [],
-      "scraped_at": "2026-12-20 07:43"
+      "scraped_at": "2026-12-21 12:51"
     },
     {
       "store_id": "bug",
@@ -4112,7 +4112,7 @@
       "importer_text": "official",
       "sku": "91000-002-20",
       "barcodes": [],
-      "scraped_at": "2026-12-20 10:44"
+      "scraped_at": "2026-12-21 12:51"
     },
     {
       "store_id": "bug",
@@ -4187,7 +4187,7 @@
       "importer_text": "official",
       "sku": "99607-870-34",
       "barcodes": [],
-      "scraped_at": "2026-12-20 07:43"
+      "scraped_at": "2026-12-21 11:51"
     },
     {
       "store_id": "bug",
@@ -4247,7 +4247,7 @@
       "importer_text": "official",
       "sku": "77001-001-90",
       "barcodes": [],
-      "scraped_at": "2026-12-20 07:43"
+      "scraped_at": "2026-12-21 11:51"
     },
     {
       "store_id": "bug",

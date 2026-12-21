@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated": "2026-12-20",
+  "updated": "2026-12-21",
   "description": "Internal eligibility hold for specifically excluded offers. Offers on hold retain their Sheet rows but are omitted from comparisons.",
   "rules": [],
   "ace_verified_urls": [],
@@ -38,6 +38,10 @@
       "store": "bug",
       "url": "https://www.bug.co.il/brand/elgato/controller/keyboard/steam/deck/neo",
       "our_sku": "90904-120-21"
+    },
+    {
+      "store": "bug",
+      "url": "https://www.bug.co.il/brand/aoc/27/c27g42e"
     }
   ]
 }

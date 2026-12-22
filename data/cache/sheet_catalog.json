@@ -1,7 +1,7 @@
 {
   "store_id": "sheet_catalog",
   "store_name": "DJI / בנדא (Sheets)",
-  "last_ok_at": "2026-12-21T11:21:45.248802+00:00",
+  "last_ok_at": "2026-12-22T02:24:29.941569+00:00",
   "count": 1999,
   "items": [
     {
@@ -6660,9 +6660,9 @@
       "regular_price": null,
       "is_on_sale": false,
       "in_stock": true,
-      "source_id": "benda_store",
-      "source_name": "בנדא סטור",
-      "source_url": "https://www.bendastore.co.il/product/99227-300-05/",
+      "source_id": "dji_israel",
+      "source_name": "DJI ישראל",
+      "source_url": "https://www.djistore.benda.co.il/product/99227-300-05/",
       "category": "",
       "image_url": "",
       "secondary_sources": []
@@ -21031,9 +21031,9 @@
       "regular_price": null,
       "is_on_sale": false,
       "in_stock": true,
-      "source_id": "benda_store",
-      "source_name": "בנדא סטור",
-      "source_url": "https://www.bendastore.co.il/product/99226-000-36/",
+      "source_id": "dji_israel",
+      "source_name": "DJI ישראל",
+      "source_url": "https://www.djistore.benda.co.il/product/%d7%a4%d7%90%d7%a0%d7%9c-%d7%98%d7%a2%d7%99%d7%a0%d7%94-%d7%a1%d7%95%d7%9c%d7%90%d7%a8%d7%99%d7%aa-ip68-jackery-80w-%d7%93%d7%95-%d7%a6%d7%93%d7%93%d7%99-%d7%a8%d7%a4%d7%9c%d7%a7%d7%98%d7%95%d7%a8/",
       "category": "",
       "image_url": "",
       "secondary_sources": []
@@ -32272,9 +32272,9 @@
       "brand": "Razer",
       "sku": "90903-007-20",
       "barcodes": [],
-      "our_price": 1599.0,
+      "our_price": 1199.0,
       "regular_price": null,
-      "is_on_sale": false,
+      "is_on_sale": true,
       "in_stock": true,
       "source_id": "benda_store",
       "source_name": "בנדא סטור",

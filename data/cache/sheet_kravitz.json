@@ -1,7 +1,7 @@
 {
   "store_id": "sheet_kravitz",
   "store_name": "Kravitz",
-  "last_ok_at": "2026-12-22T02:24:30.215754+00:00",
+  "last_ok_at": "2026-12-22T10:54:40.131661+00:00",
   "count": 185,
   "items": [
     {
@@ -242,7 +242,7 @@
       "importer_text": "official",
       "sku": "90903-005-50",
       "barcodes": [],
-      "scraped_at": "2026-12-21 14:52"
+      "scraped_at": "2026-12-22 12:04"
     },
     {
       "store_id": "kravitz",
@@ -257,7 +257,7 @@
       "importer_text": "official",
       "sku": "90903-005-51",
       "barcodes": [],
-      "scraped_at": "2026-12-21 14:52"
+      "scraped_at": "2026-12-22 12:04"
     },
     {
       "store_id": "kravitz",
@@ -1187,7 +1187,7 @@
       "importer_text": "official",
       "sku": "90903-001-53",
       "barcodes": [],
-      "scraped_at": "2026-12-21 12:51"
+      "scraped_at": "2026-12-22 12:04"
     },
     {
       "store_id": "kravitz",
@@ -1405,14 +1405,14 @@
       "our_sku": "90905-802-12",
       "our_product_name": "מקלדת גיימינג מכנית-אופטית דגם Vulcan II Mini מבית Turtle Beach",
       "title": "מקלדת גיימינג חוטית מכנית מיני Turtle Beach Vulcan II Mini",
-      "price": 499.0,
+      "price": 389.0,
       "url": "https://www.kravitz.co.il/products/%D7%9E%D7%A7%D7%9C%D7%93%D7%AA-%D7%A9%D7%97%D7%95%D7%A8%D7%94-%D7%9E%D7%99%D7%A0%D7%99-tb-vulcan-ii-mini",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "90905-802-12",
       "barcodes": [],
-      "scraped_at": "2026-11-23 09:12"
+      "scraped_at": "2026-12-22 05:56"
     },
     {
       "store_id": "kravitz",
@@ -1420,14 +1420,14 @@
       "our_sku": "90905-005-05",
       "our_product_name": "מקלדת גיימינג Turtle Beach Vulcan II Max תאורת RGB",
       "title": "מקלדת מכנית שחור Turtle Beach Vulkan II Max RED-S",
-      "price": 879.0,
+      "price": 719.0,
       "url": "https://www.kravitz.co.il/products/tb-vulcan-ii-max-red-s",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "90905-005-05",
       "barcodes": [],
-      "scraped_at": "2026-11-23 09:12"
+      "scraped_at": "2026-12-22 05:56"
     },
     {
       "store_id": "kravitz",
@@ -1502,7 +1502,7 @@
       "importer_text": "official",
       "sku": "90905-802-08",
       "barcodes": [],
-      "scraped_at": "2026-11-23 09:15"
+      "scraped_at": "2026-12-22 05:56"
     },
     {
       "store_id": "kravitz",
@@ -2222,7 +2222,7 @@
       "importer_text": "official",
       "sku": "30212-002-22",
       "barcodes": [],
-      "scraped_at": "2026-12-21 07:50"
+      "scraped_at": "2026-12-22 07:59"
     },
     {
       "store_id": "kravitz",
@@ -2252,7 +2252,7 @@
       "importer_text": "official",
       "sku": "30212-002-06",
       "barcodes": [],
-      "scraped_at": "2026-12-21 08:50"
+      "scraped_at": "2026-12-22 07:59"
     },
     {
       "store_id": "kravitz",
@@ -2282,7 +2282,7 @@
       "importer_text": "official",
       "sku": "30212-002-15",
       "barcodes": [],
-      "scraped_at": "2026-12-21 12:51"
+      "scraped_at": "2026-12-22 12:04"
     },
     {
       "store_id": "kravitz",
@@ -2297,7 +2297,7 @@
       "importer_text": "official",
       "sku": "30212-002-13",
       "barcodes": [],
-      "scraped_at": "2026-12-21 07:50"
+      "scraped_at": "2026-12-22 07:59"
     },
     {
       "store_id": "kravitz",
@@ -2312,7 +2312,7 @@
       "importer_text": "official",
       "sku": "30212-002-02",
       "barcodes": [],
-      "scraped_at": "2026-12-21 11:51"
+      "scraped_at": "2026-12-22 11:03"
     },
     {
       "store_id": "kravitz",
@@ -2327,7 +2327,7 @@
       "importer_text": "official",
       "sku": "30212-002-03",
       "barcodes": [],
-      "scraped_at": "2026-12-21 11:51"
+      "scraped_at": "2026-12-22 09:00"
     },
     {
       "store_id": "kravitz",
@@ -2342,7 +2342,7 @@
       "importer_text": "official",
       "sku": "30212-002-05",
       "barcodes": [],
-      "scraped_at": "2026-12-21 11:51"
+      "scraped_at": "2026-12-22 09:00"
     },
     {
       "store_id": "kravitz",
@@ -2357,7 +2357,7 @@
       "importer_text": "official",
       "sku": "30212-002-28",
       "barcodes": [],
-      "scraped_at": "2026-12-21 10:51"
+      "scraped_at": "2026-12-22 09:00"
     },
     {
       "store_id": "kravitz",
@@ -2627,7 +2627,7 @@
       "importer_text": "official",
       "sku": "91000-002-16",
       "barcodes": [],
-      "scraped_at": "2026-12-21 10:51"
+      "scraped_at": "2026-12-22 09:00"
     },
     {
       "store_id": "kravitz",
@@ -2702,7 +2702,7 @@
       "importer_text": "official",
       "sku": "30212-002-07",
       "barcodes": [],
-      "scraped_at": "2026-12-21 08:50"
+      "scraped_at": "2026-12-22 07:59"
     },
     {
       "store_id": "kravitz",
@@ -2717,7 +2717,7 @@
       "importer_text": "official",
       "sku": "30212-002-27",
       "barcodes": [],
-      "scraped_at": "2026-12-21 10:51"
+      "scraped_at": "2026-12-22 09:00"
     },
     {
       "store_id": "kravitz",
@@ -2732,7 +2732,7 @@
       "importer_text": "official",
       "sku": "30212-002-34",
       "barcodes": [],
-      "scraped_at": "2026-12-21 08:50"
+      "scraped_at": "2026-12-22 07:59"
     },
     {
       "store_id": "kravitz",

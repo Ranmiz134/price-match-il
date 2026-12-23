@@ -1,8 +1,8 @@
 {
   "store_id": "sheet_bug",
   "store_name": "באג (Bug)",
-  "last_ok_at": "2026-12-23T02:27:08.672429+00:00",
-  "count": 298,
+  "last_ok_at": "2026-12-23T11:03:03.326599+00:00",
+  "count": 300,
   "items": [
     {
       "store_id": "bug",
@@ -842,7 +842,7 @@
       "importer_text": "official",
       "sku": "91000-002-27",
       "barcodes": [],
-      "scraped_at": "2026-12-22 06:58"
+      "scraped_at": "2026-12-23 07:11"
     },
     {
       "store_id": "bug",
@@ -1247,7 +1247,7 @@
       "importer_text": "official",
       "sku": "30212-002-14",
       "barcodes": [],
-      "scraped_at": "2026-12-22 09:00"
+      "scraped_at": "2026-12-23 08:14"
     },
     {
       "store_id": "bug",
@@ -1562,7 +1562,7 @@
       "importer_text": "unverified",
       "sku": "36206-346-34",
       "barcodes": [],
-      "scraped_at": "2026-12-22 11:03"
+      "scraped_at": "2026-12-23 09:12"
     },
     {
       "store_id": "bug",
@@ -1982,7 +1982,7 @@
       "importer_text": "official",
       "sku": "90904-003-36",
       "barcodes": [],
-      "scraped_at": "2026-12-22 03:56"
+      "scraped_at": "2026-12-23 11:12"
     },
     {
       "store_id": "bug",
@@ -2087,7 +2087,7 @@
       "importer_text": "official",
       "sku": "90904-100-58",
       "barcodes": [],
-      "scraped_at": "2026-12-22 03:56"
+      "scraped_at": "2026-12-23 09:12"
     },
     {
       "store_id": "bug",
@@ -2522,7 +2522,7 @@
       "importer_text": "official",
       "sku": "30212-002-25",
       "barcodes": [],
-      "scraped_at": "2026-12-22 12:04"
+      "scraped_at": "2026-12-23 11:12"
     },
     {
       "store_id": "bug",
@@ -2552,7 +2552,7 @@
       "importer_text": "official",
       "sku": "30212-002-24",
       "barcodes": [],
-      "scraped_at": "2026-12-22 06:58"
+      "scraped_at": "2026-12-23 05:11"
     },
     {
       "store_id": "bug",
@@ -3017,7 +3017,7 @@
       "importer_text": "official",
       "sku": "90909-124-05",
       "barcodes": [],
-      "scraped_at": "2026-12-22 09:00"
+      "scraped_at": "2026-12-23 08:14"
     },
     {
       "store_id": "bug",
@@ -3497,7 +3497,7 @@
       "importer_text": "official",
       "sku": "81000-201-04",
       "barcodes": [],
-      "scraped_at": "2026-12-22 06:58"
+      "scraped_at": "2026-12-23 05:11"
     },
     {
       "store_id": "bug",
@@ -3602,7 +3602,7 @@
       "importer_text": "official",
       "sku": "99218-001-34",
       "barcodes": [],
-      "scraped_at": "2026-12-22 07:59"
+      "scraped_at": "2026-12-23 07:11"
     },
     {
       "store_id": "bug",
@@ -3617,7 +3617,7 @@
       "importer_text": "unverified",
       "sku": "99218-000-12",
       "barcodes": [],
-      "scraped_at": "2026-12-22 07:59"
+      "scraped_at": "2026-12-23 07:11"
     },
     {
       "store_id": "bug",
@@ -3767,7 +3767,7 @@
       "importer_text": "official",
       "sku": "77000-000-95",
       "barcodes": [],
-      "scraped_at": "2026-12-22 06:58"
+      "scraped_at": "2026-12-23 05:11"
     },
     {
       "store_id": "bug",
@@ -3797,7 +3797,7 @@
       "importer_text": "official",
       "sku": "77001-002-03",
       "barcodes": [],
-      "scraped_at": "2026-12-22 04:56"
+      "scraped_at": "2026-12-23 05:11"
     },
     {
       "store_id": "bug",
@@ -3812,7 +3812,7 @@
       "importer_text": "official",
       "sku": "77001-002-05",
       "barcodes": [],
-      "scraped_at": "2026-12-22 04:56"
+      "scraped_at": "2026-12-23 05:11"
     },
     {
       "store_id": "bug",
@@ -3872,7 +3872,7 @@
       "importer_text": "official",
       "sku": "77001-001-95",
       "barcodes": [],
-      "scraped_at": "2026-12-22 04:56"
+      "scraped_at": "2026-12-23 05:11"
     },
     {
       "store_id": "bug",
@@ -3887,7 +3887,7 @@
       "importer_text": "official",
       "sku": "77000-001-76",
       "barcodes": [],
-      "scraped_at": "2026-12-22 04:56"
+      "scraped_at": "2026-12-23 05:11"
     },
     {
       "store_id": "bug",
@@ -3902,7 +3902,7 @@
       "importer_text": "official",
       "sku": "99607-870-35",
       "barcodes": [],
-      "scraped_at": "2026-12-22 11:03"
+      "scraped_at": "2026-12-23 08:14"
     },
     {
       "store_id": "bug",
@@ -3917,7 +3917,7 @@
       "importer_text": "official",
       "sku": "99700-900-65",
       "barcodes": [],
-      "scraped_at": "2026-12-22 06:58"
+      "scraped_at": "2026-12-23 07:11"
     },
     {
       "store_id": "bug",
@@ -3977,7 +3977,7 @@
       "importer_text": "official",
       "sku": "91000-002-26",
       "barcodes": [],
-      "scraped_at": "2026-12-22 12:04"
+      "scraped_at": "2026-12-23 11:12"
     },
     {
       "store_id": "bug",
@@ -3992,7 +3992,7 @@
       "importer_text": "official",
       "sku": "91000-002-15",
       "barcodes": [],
-      "scraped_at": "2026-12-22 09:00"
+      "scraped_at": "2026-12-23 07:11"
     },
     {
       "store_id": "bug",
@@ -4022,7 +4022,7 @@
       "importer_text": "official",
       "sku": "99219-000-24",
       "barcodes": [],
-      "scraped_at": "2026-12-22 15:06"
+      "scraped_at": "2026-12-23 12:13"
     },
     {
       "store_id": "bug",
@@ -4037,7 +4037,7 @@
       "importer_text": "official",
       "sku": "99219-000-25",
       "barcodes": [],
-      "scraped_at": "2026-12-22 15:06"
+      "scraped_at": "2026-12-23 12:13"
     },
     {
       "store_id": "bug",
@@ -4052,7 +4052,7 @@
       "importer_text": "official",
       "sku": "99219-000-26",
       "barcodes": [],
-      "scraped_at": "2026-12-22 15:06"
+      "scraped_at": "2026-12-23 12:13"
     },
     {
       "store_id": "bug",
@@ -4067,7 +4067,7 @@
       "importer_text": "official",
       "sku": "91000-002-12",
       "barcodes": [],
-      "scraped_at": "2026-12-22 12:04"
+      "scraped_at": "2026-12-23 09:12"
     },
     {
       "store_id": "bug",
@@ -4082,7 +4082,7 @@
       "importer_text": "official",
       "sku": "91000-002-18",
       "barcodes": [],
-      "scraped_at": "2026-12-22 11:03"
+      "scraped_at": "2026-12-23 09:12"
     },
     {
       "store_id": "bug",
@@ -4097,7 +4097,7 @@
       "importer_text": "official",
       "sku": "91000-002-19",
       "barcodes": [],
-      "scraped_at": "2026-12-22 11:03"
+      "scraped_at": "2026-12-23 09:12"
     },
     {
       "store_id": "bug",
@@ -4112,7 +4112,7 @@
       "importer_text": "official",
       "sku": "91000-002-20",
       "barcodes": [],
-      "scraped_at": "2026-12-22 12:04"
+      "scraped_at": "2026-12-23 11:12"
     },
     {
       "store_id": "bug",
@@ -4187,7 +4187,7 @@
       "importer_text": "official",
       "sku": "99607-870-34",
       "barcodes": [],
-      "scraped_at": "2026-12-22 11:03"
+      "scraped_at": "2026-12-23 09:12"
     },
     {
       "store_id": "bug",
@@ -4247,7 +4247,7 @@
       "importer_text": "official",
       "sku": "77001-001-90",
       "barcodes": [],
-      "scraped_at": "2026-12-22 11:03"
+      "scraped_at": "2026-12-23 08:14"
     },
     {
       "store_id": "bug",
@@ -4473,6 +4473,36 @@
       "sku": "36208-498-32",
       "barcodes": [],
       "scraped_at": "2026-12-22T10:05:21.506798+02:00"
+    },
+    {
+      "store_id": "bug",
+      "store_name": "באג (Bug)",
+      "our_sku": "36603-280-37",
+      "our_product_name": "מסך גיימינג 27\" QD-OLED דגם AG276QKD2 מבית AOC",
+      "title": "איי או סי - AOC מסך מחשב גיימינג \"26.5 AG276QKD2",
+      "price": 3290.0,
+      "url": "https://www.bug.co.il/brand/aoc/26/5/ag276qkd2",
+      "in_stock": true,
+      "importer_status": "official",
+      "importer_text": "official",
+      "sku": "36603-280-37",
+      "barcodes": [],
+      "scraped_at": "2026-12-23T06:12:38.889348+02:00"
+    },
+    {
+      "store_id": "bug",
+      "store_name": "באג (Bug)",
+      "our_sku": "36603-280-40",
+      "our_product_name": "מסך גיימינג 23.8 אינץ' דגם 24G4ZRE מבית AOC",
+      "title": "איי או סי - AOC מסך מחשב גיימינג \"23.8 24G4ZRE",
+      "price": 499.0,
+      "url": "https://www.bug.co.il/brand/aoc/23/8/24g4zre",
+      "in_stock": true,
+      "importer_status": "official",
+      "importer_text": "official",
+      "sku": "36603-280-40",
+      "barcodes": [],
+      "scraped_at": "2026-12-23T06:12:38.889348+02:00"
     }
   ]
 }

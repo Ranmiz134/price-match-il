@@ -1,7 +1,7 @@
 {
   "store_id": "sheet_kravitz",
   "store_name": "Kravitz",
-  "last_ok_at": "2026-12-23T02:27:08.676360+00:00",
+  "last_ok_at": "2026-12-23T11:03:03.331285+00:00",
   "count": 185,
   "items": [
     {
@@ -242,7 +242,7 @@
       "importer_text": "official",
       "sku": "90903-005-50",
       "barcodes": [],
-      "scraped_at": "2026-12-22 12:04"
+      "scraped_at": "2026-12-23 11:12"
     },
     {
       "store_id": "kravitz",
@@ -257,7 +257,7 @@
       "importer_text": "official",
       "sku": "90903-005-51",
       "barcodes": [],
-      "scraped_at": "2026-12-22 12:04"
+      "scraped_at": "2026-12-23 11:12"
     },
     {
       "store_id": "kravitz",
@@ -272,7 +272,7 @@
       "importer_text": "official",
       "sku": "90903-005-44",
       "barcodes": [],
-      "scraped_at": "2026-12-22 13:05"
+      "scraped_at": "2026-12-23 12:13"
     },
     {
       "store_id": "kravitz",
@@ -287,7 +287,7 @@
       "importer_text": "official",
       "sku": "90903-005-45",
       "barcodes": [],
-      "scraped_at": "2026-12-22 13:05"
+      "scraped_at": "2026-12-23 12:13"
     },
     {
       "store_id": "kravitz",
@@ -302,7 +302,7 @@
       "importer_text": "official",
       "sku": "90903-011-43",
       "barcodes": [],
-      "scraped_at": "2026-12-22 13:05"
+      "scraped_at": "2026-12-23 12:13"
     },
     {
       "store_id": "kravitz",
@@ -452,7 +452,7 @@
       "importer_text": "official",
       "sku": "90903-003-42",
       "barcodes": [],
-      "scraped_at": "2026-12-22 15:06"
+      "scraped_at": "2026-12-23 12:13"
     },
     {
       "store_id": "kravitz",
@@ -497,7 +497,7 @@
       "importer_text": "official",
       "sku": "90904-100-57",
       "barcodes": [],
-      "scraped_at": "2026-12-22 03:56"
+      "scraped_at": "2026-12-23 09:12"
     },
     {
       "store_id": "kravitz",
@@ -512,7 +512,7 @@
       "importer_text": "official",
       "sku": "90904-100-56",
       "barcodes": [],
-      "scraped_at": "2026-12-22 03:56"
+      "scraped_at": "2026-12-23 09:12"
     },
     {
       "store_id": "kravitz",
@@ -1187,7 +1187,7 @@
       "importer_text": "official",
       "sku": "90903-001-53",
       "barcodes": [],
-      "scraped_at": "2026-12-22 12:04"
+      "scraped_at": "2026-12-23 11:12"
     },
     {
       "store_id": "kravitz",
@@ -2222,7 +2222,7 @@
       "importer_text": "official",
       "sku": "30212-002-22",
       "barcodes": [],
-      "scraped_at": "2026-12-22 07:59"
+      "scraped_at": "2026-12-23 05:11"
     },
     {
       "store_id": "kravitz",
@@ -2252,7 +2252,7 @@
       "importer_text": "official",
       "sku": "30212-002-06",
       "barcodes": [],
-      "scraped_at": "2026-12-22 07:59"
+      "scraped_at": "2026-12-23 07:11"
     },
     {
       "store_id": "kravitz",
@@ -2327,7 +2327,7 @@
       "importer_text": "official",
       "sku": "30212-002-03",
       "barcodes": [],
-      "scraped_at": "2026-12-22 09:00"
+      "scraped_at": "2026-12-23 08:14"
     },
     {
       "store_id": "kravitz",
@@ -2357,7 +2357,7 @@
       "importer_text": "official",
       "sku": "30212-002-28",
       "barcodes": [],
-      "scraped_at": "2026-12-22 09:00"
+      "scraped_at": "2026-12-23 08:14"
     },
     {
       "store_id": "kravitz",
@@ -2627,7 +2627,7 @@
       "importer_text": "official",
       "sku": "91000-002-16",
       "barcodes": [],
-      "scraped_at": "2026-12-22 09:00"
+      "scraped_at": "2026-12-23 08:14"
     },
     {
       "store_id": "kravitz",
@@ -2657,7 +2657,7 @@
       "importer_text": "official",
       "sku": "90902-801-78",
       "barcodes": [],
-      "scraped_at": "2026-12-22 13:05"
+      "scraped_at": "2026-12-23 11:12"
     },
     {
       "store_id": "kravitz",
@@ -2702,7 +2702,7 @@
       "importer_text": "official",
       "sku": "30212-002-07",
       "barcodes": [],
-      "scraped_at": "2026-12-22 07:59"
+      "scraped_at": "2026-12-23 07:11"
     },
     {
       "store_id": "kravitz",
@@ -2717,7 +2717,7 @@
       "importer_text": "official",
       "sku": "30212-002-27",
       "barcodes": [],
-      "scraped_at": "2026-12-22 09:00"
+      "scraped_at": "2026-12-23 08:14"
     },
     {
       "store_id": "kravitz",
@@ -2732,7 +2732,7 @@
       "importer_text": "official",
       "sku": "30212-002-34",
       "barcodes": [],
-      "scraped_at": "2026-12-22 07:59"
+      "scraped_at": "2026-12-23 07:11"
     },
     {
       "store_id": "kravitz",
@@ -2762,7 +2762,7 @@
       "importer_text": "official",
       "sku": "90903-001-57",
       "barcodes": [],
-      "scraped_at": "2026-12-22 15:06"
+      "scraped_at": "2026-12-23 12:13"
     },
     {
       "store_id": "kravitz",

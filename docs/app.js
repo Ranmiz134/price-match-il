@@ -378,7 +378,21 @@
     }
   }
 
+  function sellerSourceLabel(p) {
+    if (p.source_name !== "בנדא סטור") return p.source_name;
+    try {
+      const url = new URL(p.source_url);
+      if (url.origin === "https://www.razer.benda.co.il" && !url.username && !url.password && /^\/product\/[^/]+\/?$/.test(url.pathname)) {
+        return "Razer ישראל";
+      }
+    } catch (_) {
+      // Keep the feed label when there is no parseable product URL.
+    }
+    return p.source_name;
+  }
+
   function renderCard(p) {
+    const sourceLabel = sellerSourceLabel(p);
     const saleBadge = p.is_on_sale ? `<span class="badge badge-sale">מחיר מבצע</span>` : "";
     const best = p.best_in_stock_match;
     const cheapest = p.cheapest_overall;
@@ -481,7 +495,7 @@
             <div class="card-meta">
               ${skuText ? `<span>${escapeHtml(skuText)}</span>` : ""}
               ${barcodeText ? `<span>${escapeHtml(barcodeText)}</span>` : ""}
-              <span>מקור: ${escapeHtml(p.source_name)}</span>
+              <span>מקור: ${escapeHtml(sourceLabel)}</span>
             </div>
           </div></div>
           ${p.source_url ? `<a class="link-btn" href="${escapeHtml(p.source_url)}" target="_blank" rel="noopener">דף שלנו ↗</a>` : ""}
@@ -496,7 +510,7 @@
               ${saleBadge}
             </div>
             <div class="price-value">${formatILS(p.our_price)}</div>
-            <div class="price-sub">${p.regular_price && p.is_on_sale ? `מחיר רגיל: ${formatILS(p.regular_price)}` : escapeHtml(p.source_name)}</div>
+            <div class="price-sub">${p.regular_price && p.is_on_sale ? `מחיר רגיל: ${formatILS(p.regular_price)}` : escapeHtml(sourceLabel)}</div>
           </div>
           ${matchBoxHtml}
         </div>

@@ -1,7 +1,7 @@
 {
   "store_id": "sheet_ace",
   "store_name": "ACE",
-  "last_ok_at": "2026-12-23T11:03:03.324788+00:00",
+  "last_ok_at": "2026-12-24T02:36:16.205198+00:00",
   "count": 107,
   "items": [
     {
@@ -1187,7 +1187,7 @@
       "importer_text": "official",
       "sku": "77001-001-99",
       "barcodes": [],
-      "scraped_at": "2026-12-21 02:48"
+      "scraped_at": "2026-12-24T04:18:02.111857+02:00"
     },
     {
       "store_id": "ace",
@@ -1570,14 +1570,14 @@
       "our_sku": "77000-000-95",
       "our_product_name": "ג'קוזי מתנפח MSPA דגם Tekapo",
       "title": "Mspa מבית Tekapo Comfort CTE062 ג'קוזי 6 מקומות דגם  - ACE",
-      "price": 1899.0,
+      "price": 1799.0,
       "url": "https://www.ace.co.il/4422558",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "77000-000-95",
       "barcodes": [],
-      "scraped_at": "2026-12-22 02:56"
+      "scraped_at": "2026-12-24T03:17:54.984196+02:00"
     },
     {
       "store_id": "ace",
@@ -1592,7 +1592,7 @@
       "importer_text": "official",
       "sku": "77001-002-02",
       "barcodes": [],
-      "scraped_at": "2026-12-20 02:42"
+      "scraped_at": "2026-12-24T03:17:58.451705+02:00"
     },
     {
       "store_id": "ace",

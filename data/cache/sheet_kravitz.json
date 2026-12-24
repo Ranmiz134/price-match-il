@@ -1,7 +1,7 @@
 {
   "store_id": "sheet_kravitz",
   "store_name": "Kravitz",
-  "last_ok_at": "2026-12-23T11:03:03.331285+00:00",
+  "last_ok_at": "2026-12-24T02:36:16.211041+00:00",
   "count": 185,
   "items": [
     {
@@ -362,7 +362,7 @@
       "importer_text": "official",
       "sku": "90903-005-41",
       "barcodes": [],
-      "scraped_at": "2026-12-22 16:07"
+      "scraped_at": "2026-12-23 15:14"
     },
     {
       "store_id": "kravitz",
@@ -377,7 +377,7 @@
       "importer_text": "official",
       "sku": "90903-005-43",
       "barcodes": [],
-      "scraped_at": "2026-12-22 17:07"
+      "scraped_at": "2026-12-23 16:15"
     },
     {
       "store_id": "kravitz",
@@ -392,7 +392,7 @@
       "importer_text": "official",
       "sku": "90903-005-33",
       "barcodes": [],
-      "scraped_at": "2026-12-22 16:07"
+      "scraped_at": "2026-12-23 15:14"
     },
     {
       "store_id": "kravitz",
@@ -407,7 +407,7 @@
       "importer_text": "official",
       "sku": "90903-005-27",
       "barcodes": [],
-      "scraped_at": "2026-12-22 20:08"
+      "scraped_at": "2026-12-23 19:15"
     },
     {
       "store_id": "kravitz",
@@ -437,7 +437,7 @@
       "importer_text": "official",
       "sku": "90903-006-22",
       "barcodes": [],
-      "scraped_at": "2026-12-22 17:07"
+      "scraped_at": "2026-12-23 16:15"
     },
     {
       "store_id": "kravitz",
@@ -467,7 +467,7 @@
       "importer_text": "official",
       "sku": "90903-003-23",
       "barcodes": [],
-      "scraped_at": "2026-12-22 16:07"
+      "scraped_at": "2026-12-23 15:14"
     },
     {
       "store_id": "kravitz",
@@ -595,14 +595,14 @@
       "our_sku": "90909-112-90",
       "our_product_name": "באנדל Cricut Maker™ 4 Sage + Essentials Bundle",
       "title": "באנדל מכונה ואביזרים - Cricut Maker 4 + Essentials Bundle",
-      "price": 1959.3,
+      "price": 2799.0,
       "url": "https://www.kravitz.co.il/products/%D7%91%D7%90%D7%A0%D7%93%D7%9C-%D7%9E%D7%9B%D7%95%D7%A0%D7%94-%D7%95%D7%90%D7%91%D7%99%D7%96%D7%A8%D7%99%D7%9D-cricut-maker-4-essentials-bundle",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "90909-112-90",
       "barcodes": [],
-      "scraped_at": "2026-12-02T03:27:00+02:00"
+      "scraped_at": "2026-12-23T22:16:30.186206+02:00"
     },
     {
       "store_id": "kravitz",
@@ -872,7 +872,7 @@
       "importer_text": "official",
       "sku": "90903-011-46",
       "barcodes": [],
-      "scraped_at": "2026-12-20 23:48"
+      "scraped_at": "2026-12-23 16:15"
     },
     {
       "store_id": "kravitz",
@@ -1157,7 +1157,7 @@
       "importer_text": "official",
       "sku": "81000-011-03",
       "barcodes": [],
-      "scraped_at": "2026-12-22 19:08"
+      "scraped_at": "2026-12-23 17:14"
     },
     {
       "store_id": "kravitz",
@@ -1172,7 +1172,7 @@
       "importer_text": "official",
       "sku": "81000-011-04",
       "barcodes": [],
-      "scraped_at": "2026-12-22 19:08"
+      "scraped_at": "2026-12-23 17:14"
     },
     {
       "store_id": "kravitz",
@@ -1337,7 +1337,7 @@
       "importer_text": "unverified",
       "sku": "90903-005-28",
       "barcodes": [],
-      "scraped_at": "2026-12-22 20:08"
+      "scraped_at": "2026-12-23 19:15"
     },
     {
       "store_id": "kravitz",
@@ -1352,7 +1352,7 @@
       "importer_text": "official",
       "sku": "90905-801-34",
       "barcodes": [],
-      "scraped_at": "2026-12-20 23:48"
+      "scraped_at": "2026-12-23 17:14"
     },
     {
       "store_id": "kravitz",
@@ -2267,7 +2267,7 @@
       "importer_text": "official",
       "sku": "30212-002-01",
       "barcodes": [],
-      "scraped_at": "2026-12-22 16:07"
+      "scraped_at": "2026-12-23 13:13"
     },
     {
       "store_id": "kravitz",
@@ -2372,7 +2372,7 @@
       "importer_text": "official",
       "sku": "30212-002-16",
       "barcodes": [],
-      "scraped_at": "2026-12-22 17:07"
+      "scraped_at": "2026-12-23 16:15"
     },
     {
       "store_id": "kravitz",
@@ -2567,7 +2567,7 @@
       "importer_text": "official",
       "sku": "99227-300-20",
       "barcodes": [],
-      "scraped_at": "2026-11-25 12:29"
+      "scraped_at": "2026-12-23T22:16:25.478430+02:00"
     },
     {
       "store_id": "kravitz",
@@ -2642,7 +2642,7 @@
       "importer_text": "official",
       "sku": "99607-870-33",
       "barcodes": [],
-      "scraped_at": "2026-12-22 15:06"
+      "scraped_at": "2026-12-23 13:13"
     },
     {
       "store_id": "kravitz",
@@ -2687,7 +2687,7 @@
       "importer_text": "official",
       "sku": "99216-008-23",
       "barcodes": [],
-      "scraped_at": "2026-12-22 20:08"
+      "scraped_at": "2026-12-23 19:15"
     },
     {
       "store_id": "kravitz",
@@ -2747,7 +2747,7 @@
       "importer_text": "official",
       "sku": "90903-001-59",
       "barcodes": [],
-      "scraped_at": "2026-12-22 19:08"
+      "scraped_at": "2026-12-23 17:14"
     },
     {
       "store_id": "kravitz",
@@ -2777,7 +2777,7 @@
       "importer_text": "official",
       "sku": "90903-005-37",
       "barcodes": [],
-      "scraped_at": "2026-12-22 16:07"
+      "scraped_at": "2026-12-23 13:13"
     }
   ]
 }

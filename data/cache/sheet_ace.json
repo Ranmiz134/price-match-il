@@ -1,7 +1,7 @@
 {
   "store_id": "sheet_ace",
   "store_name": "ACE",
-  "last_ok_at": "2026-12-24T11:03:31.527062+00:00",
+  "last_ok_at": "2026-12-25T02:25:57.096889+00:00",
   "count": 107,
   "items": [
     {
@@ -302,7 +302,7 @@
       "importer_text": "official",
       "sku": "80803-001-06",
       "barcodes": [],
-      "scraped_at": "2026-12-23 00:09"
+      "scraped_at": "2026-12-25T00:23:59.517528+02:00"
     },
     {
       "store_id": "ace",

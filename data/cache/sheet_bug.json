@@ -1,8 +1,8 @@
 {
   "store_id": "sheet_bug",
   "store_name": "באג (Bug)",
-  "last_ok_at": "2026-12-25T02:25:57.098162+00:00",
-  "count": 305,
+  "last_ok_at": "2026-12-25T11:14:01.178880+00:00",
+  "count": 308,
   "items": [
     {
       "store_id": "bug",
@@ -842,7 +842,7 @@
       "importer_text": "official",
       "sku": "91000-002-27",
       "barcodes": [],
-      "scraped_at": "2026-12-24 07:18"
+      "scraped_at": "2026-12-25 05:25"
     },
     {
       "store_id": "bug",
@@ -1247,7 +1247,7 @@
       "importer_text": "official",
       "sku": "30212-002-14",
       "barcodes": [],
-      "scraped_at": "2026-12-24 09:19"
+      "scraped_at": "2026-12-25 08:25"
     },
     {
       "store_id": "bug",
@@ -1562,7 +1562,7 @@
       "importer_text": "unverified",
       "sku": "36206-346-34",
       "barcodes": [],
-      "scraped_at": "2026-12-24 09:19"
+      "scraped_at": "2026-12-25 08:25"
     },
     {
       "store_id": "bug",
@@ -1982,7 +1982,7 @@
       "importer_text": "official",
       "sku": "90904-003-36",
       "barcodes": [],
-      "scraped_at": "2026-12-24 12:20"
+      "scraped_at": "2026-12-25 11:26"
     },
     {
       "store_id": "bug",
@@ -1997,7 +1997,7 @@
       "importer_text": "official",
       "sku": "90904-911-46",
       "barcodes": [],
-      "scraped_at": "2026-12-24 16:21"
+      "scraped_at": "2026-12-25 12:26"
     },
     {
       "store_id": "bug",
@@ -2087,7 +2087,7 @@
       "importer_text": "official",
       "sku": "90904-100-58",
       "barcodes": [],
-      "scraped_at": "2026-12-24 11:19"
+      "scraped_at": "2026-12-25 08:25"
     },
     {
       "store_id": "bug",
@@ -2522,7 +2522,7 @@
       "importer_text": "official",
       "sku": "30212-002-25",
       "barcodes": [],
-      "scraped_at": "2026-12-24 12:20"
+      "scraped_at": "2026-12-25 09:26"
     },
     {
       "store_id": "bug",
@@ -2552,7 +2552,7 @@
       "importer_text": "official",
       "sku": "30212-002-24",
       "barcodes": [],
-      "scraped_at": "2026-12-24 05:18"
+      "scraped_at": "2026-12-25 05:25"
     },
     {
       "store_id": "bug",
@@ -2567,7 +2567,7 @@
       "importer_text": "official",
       "sku": "90909-068-35",
       "barcodes": [],
-      "scraped_at": "2026-12-15 10:09"
+      "scraped_at": "2026-12-25 04:28"
     },
     {
       "store_id": "bug",
@@ -2740,14 +2740,14 @@
       "our_sku": "90909-042-25",
       "our_product_name": "סכין+ראש CRI FINE POINT EXP/MAK",
       "title": "סכין Fine Point Blade + Housing קריקט",
-      "price": 90.0,
+      "price": 129.0,
       "url": "https://www.bug.co.il/brand/cricut/fine/point/blade/housing",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "90909-042-25",
       "barcodes": [],
-      "scraped_at": "2026-12-05T08:50:00+02:00"
+      "scraped_at": "2026-12-25 04:28"
     },
     {
       "store_id": "bug",
@@ -2770,14 +2770,14 @@
       "our_sku": "90909-077-93",
       "our_product_name": "משטח (CRI STANDARDGRIP 30*30)",
       "title": "משטח חיתוך 30x30 סמ StandardGrip קריקט",
-      "price": 32.0,
+      "price": 45.0,
       "url": "https://www.bug.co.il/brand/cricut/standartgrip/machine/mat/30x30cm",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "90909-077-93",
       "barcodes": [],
-      "scraped_at": "2026-12-05T09:52:00+02:00"
+      "scraped_at": "2026-12-25 04:28"
     },
     {
       "store_id": "bug",
@@ -2815,14 +2815,14 @@
       "our_sku": "90909-069-78",
       "our_product_name": "סכין 41 ENGRAVING ו-QuickSwap Tools",
       "title": "סכין Engraving + Quickswap 41 Cricut",
-      "price": 146.0,
+      "price": 209.0,
       "url": "https://www.bug.co.il/brand/cricut/engraving/blade/quickswap/tools/41",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "90909-069-78",
       "barcodes": [],
-      "scraped_at": "2026-12-05T06:50:00+02:00"
+      "scraped_at": "2026-12-25 04:28"
     },
     {
       "store_id": "bug",
@@ -3017,7 +3017,7 @@
       "importer_text": "official",
       "sku": "90909-124-05",
       "barcodes": [],
-      "scraped_at": "2026-12-24 08:19"
+      "scraped_at": "2026-12-25 07:25"
     },
     {
       "store_id": "bug",
@@ -3497,7 +3497,7 @@
       "importer_text": "official",
       "sku": "81000-201-04",
       "barcodes": [],
-      "scraped_at": "2026-12-24 07:18"
+      "scraped_at": "2026-12-25 05:25"
     },
     {
       "store_id": "bug",
@@ -3512,7 +3512,7 @@
       "importer_text": "official",
       "sku": "77001-001-99",
       "barcodes": [],
-      "scraped_at": "2026-12-24 07:18"
+      "scraped_at": "2026-12-25 05:25"
     },
     {
       "store_id": "bug",
@@ -3767,7 +3767,7 @@
       "importer_text": "official",
       "sku": "77000-000-95",
       "barcodes": [],
-      "scraped_at": "2026-12-24 07:18"
+      "scraped_at": "2026-12-25 05:25"
     },
     {
       "store_id": "bug",
@@ -3782,7 +3782,7 @@
       "importer_text": "official",
       "sku": "77001-002-02",
       "barcodes": [],
-      "scraped_at": "2026-12-24 07:18"
+      "scraped_at": "2026-12-25 05:25"
     },
     {
       "store_id": "bug",
@@ -3797,7 +3797,7 @@
       "importer_text": "official",
       "sku": "77001-002-03",
       "barcodes": [],
-      "scraped_at": "2026-12-24 05:18"
+      "scraped_at": "2026-12-25 04:28"
     },
     {
       "store_id": "bug",
@@ -3812,7 +3812,7 @@
       "importer_text": "official",
       "sku": "77001-002-05",
       "barcodes": [],
-      "scraped_at": "2026-12-24 05:18"
+      "scraped_at": "2026-12-25 04:28"
     },
     {
       "store_id": "bug",
@@ -3872,7 +3872,7 @@
       "importer_text": "official",
       "sku": "77001-001-95",
       "barcodes": [],
-      "scraped_at": "2026-12-24 05:18"
+      "scraped_at": "2026-12-25 04:28"
     },
     {
       "store_id": "bug",
@@ -3887,7 +3887,7 @@
       "importer_text": "official",
       "sku": "77000-001-76",
       "barcodes": [],
-      "scraped_at": "2026-12-24 05:18"
+      "scraped_at": "2026-12-25 04:28"
     },
     {
       "store_id": "bug",
@@ -3902,7 +3902,7 @@
       "importer_text": "official",
       "sku": "99607-870-35",
       "barcodes": [],
-      "scraped_at": "2026-12-24 09:19"
+      "scraped_at": "2026-12-25 08:25"
     },
     {
       "store_id": "bug",
@@ -3917,7 +3917,7 @@
       "importer_text": "official",
       "sku": "99700-900-65",
       "barcodes": [],
-      "scraped_at": "2026-12-24 07:18"
+      "scraped_at": "2026-12-25 05:25"
     },
     {
       "store_id": "bug",
@@ -3962,7 +3962,7 @@
       "importer_text": "official",
       "sku": "91000-002-25",
       "barcodes": [],
-      "scraped_at": "2026-12-24 15:21"
+      "scraped_at": "2026-12-25 12:26"
     },
     {
       "store_id": "bug",
@@ -3977,7 +3977,7 @@
       "importer_text": "official",
       "sku": "91000-002-26",
       "barcodes": [],
-      "scraped_at": "2026-12-24 12:20"
+      "scraped_at": "2026-12-25 09:26"
     },
     {
       "store_id": "bug",
@@ -3992,7 +3992,7 @@
       "importer_text": "official",
       "sku": "91000-002-15",
       "barcodes": [],
-      "scraped_at": "2026-12-24 08:19"
+      "scraped_at": "2026-12-25 07:25"
     },
     {
       "store_id": "bug",
@@ -4022,7 +4022,7 @@
       "importer_text": "official",
       "sku": "99219-000-24",
       "barcodes": [],
-      "scraped_at": "2026-12-24 15:21"
+      "scraped_at": "2026-12-25 12:26"
     },
     {
       "store_id": "bug",
@@ -4037,7 +4037,7 @@
       "importer_text": "official",
       "sku": "99219-000-25",
       "barcodes": [],
-      "scraped_at": "2026-12-24 15:21"
+      "scraped_at": "2026-12-25 12:26"
     },
     {
       "store_id": "bug",
@@ -4052,7 +4052,7 @@
       "importer_text": "official",
       "sku": "99219-000-26",
       "barcodes": [],
-      "scraped_at": "2026-12-24 15:21"
+      "scraped_at": "2026-12-25 12:26"
     },
     {
       "store_id": "bug",
@@ -4067,7 +4067,7 @@
       "importer_text": "official",
       "sku": "91000-002-12",
       "barcodes": [],
-      "scraped_at": "2026-12-24 11:19"
+      "scraped_at": "2026-12-25 09:26"
     },
     {
       "store_id": "bug",
@@ -4082,7 +4082,7 @@
       "importer_text": "official",
       "sku": "91000-002-18",
       "barcodes": [],
-      "scraped_at": "2026-12-24 11:19"
+      "scraped_at": "2026-12-25 09:26"
     },
     {
       "store_id": "bug",
@@ -4097,7 +4097,7 @@
       "importer_text": "official",
       "sku": "91000-002-19",
       "barcodes": [],
-      "scraped_at": "2026-12-24 11:19"
+      "scraped_at": "2026-12-25 09:26"
     },
     {
       "store_id": "bug",
@@ -4112,7 +4112,7 @@
       "importer_text": "official",
       "sku": "91000-002-20",
       "barcodes": [],
-      "scraped_at": "2026-12-24 11:19"
+      "scraped_at": "2026-12-25 09:26"
     },
     {
       "store_id": "bug",
@@ -4187,7 +4187,7 @@
       "importer_text": "official",
       "sku": "99607-870-34",
       "barcodes": [],
-      "scraped_at": "2026-12-24 11:19"
+      "scraped_at": "2026-12-25 08:25"
     },
     {
       "store_id": "bug",
@@ -4247,7 +4247,7 @@
       "importer_text": "official",
       "sku": "77001-001-90",
       "barcodes": [],
-      "scraped_at": "2026-12-24 09:19"
+      "scraped_at": "2026-12-25 08:25"
     },
     {
       "store_id": "bug",
@@ -4578,6 +4578,51 @@
       "sku": "90905-003-06",
       "barcodes": [],
       "scraped_at": "2026-12-24T18:22:37.886419+02:00"
+    },
+    {
+      "store_id": "bug",
+      "store_name": "באג (Bug)",
+      "our_sku": "90905-801-66",
+      "our_product_name": "אוזניות גיימינג דגם Stealth™ 500 PS בצבע שחור מבית Turtle Beach",
+      "title": "אוזניות גיימינג Stealth 500 PS Turtle Beach",
+      "price": 369.0,
+      "url": "https://www.bug.co.il/brand/turtlebeach/stealth/500/ps",
+      "in_stock": true,
+      "importer_status": "official",
+      "importer_text": "official",
+      "sku": "90905-801-66",
+      "barcodes": [],
+      "scraped_at": "2026-12-25 06:26"
+    },
+    {
+      "store_id": "bug",
+      "store_name": "באג (Bug)",
+      "our_sku": "90905-801-41",
+      "our_product_name": "Turtle Beach Stealth 500 XBOX – אוזניות גיימינג אלחוטיות Turtle Beach – שחור",
+      "title": "אוזניות אלחוטיות Stealth 500 XBOX Turtle Beach",
+      "price": 369.0,
+      "url": "https://www.bug.co.il/brand/turtlebeach/stealth/500/xbox",
+      "in_stock": true,
+      "importer_status": "official",
+      "importer_text": "official",
+      "sku": "90905-801-41",
+      "barcodes": [],
+      "scraped_at": "2026-12-25 06:26"
+    },
+    {
+      "store_id": "bug",
+      "store_name": "באג (Bug)",
+      "our_sku": "90905-500-01",
+      "our_product_name": "אוזניות אלחוטיות Turtle Beach Stealth 500 PC",
+      "title": "אוזניות אלחוטיות Stealth 500 PC Turtle Beach",
+      "price": 369.0,
+      "url": "https://www.bug.co.il/brand/turtlebeach/stealth/500/pc",
+      "in_stock": true,
+      "importer_status": "official",
+      "importer_text": "official",
+      "sku": "90905-500-01",
+      "barcodes": [],
+      "scraped_at": "2026-12-25 06:26"
     }
   ]
 }

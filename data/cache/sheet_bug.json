@@ -1,8 +1,8 @@
 {
   "store_id": "sheet_bug",
   "store_name": "באג (Bug)",
-  "last_ok_at": "2026-12-26T10:43:47.043536+00:00",
-  "count": 310,
+  "last_ok_at": "2026-12-26T15:19:21.214746+00:00",
+  "count": 313,
   "items": [
     {
       "store_id": "bug",
@@ -1982,7 +1982,7 @@
       "importer_text": "official",
       "sku": "90904-003-36",
       "barcodes": [],
-      "scraped_at": "2026-12-25 11:26"
+      "scraped_at": "2026-12-26 13:34"
     },
     {
       "store_id": "bug",
@@ -2522,7 +2522,7 @@
       "importer_text": "official",
       "sku": "30212-002-25",
       "barcodes": [],
-      "scraped_at": "2026-12-25 09:26"
+      "scraped_at": "2026-12-26 13:34"
     },
     {
       "store_id": "bug",
@@ -3977,7 +3977,7 @@
       "importer_text": "official",
       "sku": "91000-002-26",
       "barcodes": [],
-      "scraped_at": "2026-12-25 09:26"
+      "scraped_at": "2026-12-26 13:34"
     },
     {
       "store_id": "bug",
@@ -4022,7 +4022,7 @@
       "importer_text": "official",
       "sku": "99219-000-24",
       "barcodes": [],
-      "scraped_at": "2026-12-25 12:26"
+      "scraped_at": "2026-12-26 15:35"
     },
     {
       "store_id": "bug",
@@ -4202,7 +4202,7 @@
       "importer_text": "official",
       "sku": "99607-870-26",
       "barcodes": [],
-      "scraped_at": "2026-12-25 03:24"
+      "scraped_at": "2026-12-26 15:35"
     },
     {
       "store_id": "bug",
@@ -4217,7 +4217,7 @@
       "importer_text": "official",
       "sku": "99607-870-25",
       "barcodes": [],
-      "scraped_at": "2026-12-25 03:24"
+      "scraped_at": "2026-12-26 14:35"
     },
     {
       "store_id": "bug",
@@ -4277,7 +4277,7 @@
       "importer_text": "official",
       "sku": "99216-001-06",
       "barcodes": [],
-      "scraped_at": "2026-12-25 03:24"
+      "scraped_at": "2026-12-26 14:35"
     },
     {
       "store_id": "bug",
@@ -4292,7 +4292,7 @@
       "importer_text": "official",
       "sku": "99216-011-07",
       "barcodes": [],
-      "scraped_at": "2026-12-25 03:24"
+      "scraped_at": "2026-12-26 14:35"
     },
     {
       "store_id": "bug",
@@ -4653,6 +4653,51 @@
       "sku": "90905-801-93",
       "barcodes": [],
       "scraped_at": "2026-12-25 22:30"
+    },
+    {
+      "store_id": "bug",
+      "store_name": "באג (Bug)",
+      "our_sku": "41209-652-60",
+      "our_product_name": "אוזניות אלחוטיות Shokz OpenDots ONE אפור",
+      "title": "אוזניות אלחוטיות OpenDots ONE shokz",
+      "price": 799.0,
+      "url": "https://www.bug.co.il/brand/shokz/opendots/one/grey",
+      "in_stock": true,
+      "importer_status": "official",
+      "importer_text": "official",
+      "sku": "41209-652-60",
+      "barcodes": [],
+      "scraped_at": "2026-12-26 16:35"
+    },
+    {
+      "store_id": "bug",
+      "store_name": "באג (Bug)",
+      "our_sku": "41209-652-53",
+      "our_product_name": "אוזניות הולכת עצם Shokz OpenRun USB-C שחור",
+      "title": "אוזניות ספורט טכנולוגיית הולכת עצם OpenRun USB-C",
+      "price": 499.0,
+      "url": "https://www.bug.co.il/brand/shokz/openrun/usb/c/black",
+      "in_stock": true,
+      "importer_status": "official",
+      "importer_text": "official",
+      "sku": "41209-652-53",
+      "barcodes": [],
+      "scraped_at": "2026-12-26 16:35"
+    },
+    {
+      "store_id": "bug",
+      "store_name": "באג (Bug)",
+      "our_sku": "41209-652-49",
+      "our_product_name": "אוז ספו עצם SHOKZ OPENRUN Pro 2 שח",
+      "title": "אוזניות עצם OpenRun Pro 2 shokz",
+      "price": 699.0,
+      "url": "https://www.bug.co.il/brand/shokz/openrun/pro/2/black",
+      "in_stock": true,
+      "importer_status": "official",
+      "importer_text": "official",
+      "sku": "41209-652-49",
+      "barcodes": [],
+      "scraped_at": "2026-12-26 16:35"
     }
   ]
 }

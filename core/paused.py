@@ -40,5 +40,8 @@ def apply_paused_store_status(store_health: list[dict[str, Any]], hold_path: Pat
             entry["status"] = "stale"
             entry["status_label"] = "מושהה — לא נבדק לאחרונה"
             entry["message"] = "הרשת מושהית: ההשוואה האחרונה אינה עדכנית"
+            # A paused chain was not checked now; drop the timestamp so the pill cannot
+            # read as a fresh check.
+            entry["last_ok_at"] = ""
         out.append(entry)
     return out

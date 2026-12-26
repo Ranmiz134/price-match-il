@@ -1,8 +1,8 @@
 {
   "store_id": "sheet_bug",
   "store_name": "באג (Bug)",
-  "last_ok_at": "2026-12-25T11:14:01.178880+00:00",
-  "count": 308,
+  "last_ok_at": "2026-12-26T02:31:34.300414+00:00",
+  "count": 310,
   "items": [
     {
       "store_id": "bug",
@@ -820,14 +820,14 @@
       "our_sku": "90904-911-30",
       "our_product_name": "מקלדת גיימינג מכנית K70 CORE TKL RGB קצרה",
       "title": "קורסר - Corsair מקלדת מכנית קצרה K70 Core Tkl RGB",
-      "price": 589.0,
+      "price": 399.0,
       "url": "https://www.bug.co.il/brand/corsair/k70/core/tkl/rgb",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "90904-911-30",
       "barcodes": [],
-      "scraped_at": "2026-12-09 19:26"
+      "scraped_at": "2026-12-26 03:31"
     },
     {
       "store_id": "bug",
@@ -1007,7 +1007,7 @@
       "importer_text": "official",
       "sku": "90905-710-05",
       "barcodes": [],
-      "scraped_at": "2026-12-08 02:08"
+      "scraped_at": "2026-12-26 03:31"
     },
     {
       "store_id": "bug",
@@ -1082,7 +1082,7 @@
       "importer_text": "official",
       "sku": "90904-720-69",
       "barcodes": [],
-      "scraped_at": "2026-12-24 16:21"
+      "scraped_at": "2026-12-25 13:27"
     },
     {
       "store_id": "bug",
@@ -1097,7 +1097,7 @@
       "importer_text": "official",
       "sku": "90904-720-70",
       "barcodes": [],
-      "scraped_at": "2026-12-24 17:21"
+      "scraped_at": "2026-12-25 13:27"
     },
     {
       "store_id": "bug",
@@ -1135,14 +1135,14 @@
       "our_sku": "90904-911-31",
       "our_product_name": "מקלדת אלחוטית מכנית לגיימינג CORSAIR K70 CORE TKL WIRELESS RGB",
       "title": "קורסר - Corsair מקלדת גיימינג מכנית אלחוטית K70 Core TKL RGB",
-      "price": 799.0,
+      "price": 449.0,
       "url": "https://www.bug.co.il/brand/corsair/keyboard/k70/core/tkl",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "90904-911-31",
       "barcodes": [],
-      "scraped_at": "2026-12-08 08:15"
+      "scraped_at": "2026-12-26 03:31"
     },
     {
       "store_id": "bug",
@@ -1262,7 +1262,7 @@
       "importer_text": "official",
       "sku": "30212-002-16",
       "barcodes": [],
-      "scraped_at": "2026-12-24 19:22"
+      "scraped_at": "2026-12-25 15:27"
     },
     {
       "store_id": "bug",
@@ -1937,7 +1937,7 @@
       "importer_text": "official",
       "sku": "99218-001-03",
       "barcodes": [],
-      "scraped_at": "2026-12-24 23:23"
+      "scraped_at": "2026-12-25 20:29"
     },
     {
       "store_id": "bug",
@@ -2057,7 +2057,7 @@
       "importer_text": "official",
       "sku": "90904-112-95",
       "barcodes": [],
-      "scraped_at": "2026-12-24 17:21"
+      "scraped_at": "2026-12-25 15:27"
     },
     {
       "store_id": "bug",
@@ -2072,7 +2072,7 @@
       "importer_text": "official",
       "sku": "90904-112-96",
       "barcodes": [],
-      "scraped_at": "2026-12-24 17:21"
+      "scraped_at": "2026-12-25 15:27"
     },
     {
       "store_id": "bug",
@@ -2117,7 +2117,7 @@
       "importer_text": "official",
       "sku": "90904-001-22",
       "barcodes": [],
-      "scraped_at": "2026-12-24 23:23"
+      "scraped_at": "2026-12-25 19:29"
     },
     {
       "store_id": "bug",
@@ -2147,7 +2147,7 @@
       "importer_text": "official",
       "sku": "90904-112-60",
       "barcodes": [],
-      "scraped_at": "2026-12-24 23:23"
+      "scraped_at": "2026-12-25 19:29"
     },
     {
       "store_id": "bug",
@@ -2162,7 +2162,7 @@
       "importer_text": "official",
       "sku": "90904-112-61",
       "barcodes": [],
-      "scraped_at": "2026-12-24 23:23"
+      "scraped_at": "2026-12-25 19:29"
     },
     {
       "store_id": "bug",
@@ -2537,7 +2537,7 @@
       "importer_text": "official",
       "sku": "30212-002-17",
       "barcodes": [],
-      "scraped_at": "2026-12-24 21:22"
+      "scraped_at": "2026-12-25 17:28"
     },
     {
       "store_id": "bug",
@@ -3032,7 +3032,7 @@
       "importer_text": "official",
       "sku": "99216-008-28",
       "barcodes": [],
-      "scraped_at": "2026-12-24 23:23"
+      "scraped_at": "2026-12-25 20:29"
     },
     {
       "store_id": "bug",
@@ -3092,7 +3092,7 @@
       "importer_text": "official",
       "sku": "99700-900-57",
       "barcodes": [],
-      "scraped_at": "2026-12-24 21:22"
+      "scraped_at": "2026-12-25 19:29"
     },
     {
       "store_id": "bug",
@@ -3107,7 +3107,7 @@
       "importer_text": "official",
       "sku": "99700-900-58",
       "barcodes": [],
-      "scraped_at": "2026-12-24 21:22"
+      "scraped_at": "2026-12-25 19:29"
     },
     {
       "store_id": "bug",
@@ -3122,7 +3122,7 @@
       "importer_text": "official",
       "sku": "99700-900-61",
       "barcodes": [],
-      "scraped_at": "2026-12-24 20:22"
+      "scraped_at": "2026-12-25 17:28"
     },
     {
       "store_id": "bug",
@@ -3137,7 +3137,7 @@
       "importer_text": "official",
       "sku": "99700-900-62",
       "barcodes": [],
-      "scraped_at": "2026-12-24 20:22"
+      "scraped_at": "2026-12-25 17:28"
     },
     {
       "store_id": "bug",
@@ -3467,7 +3467,7 @@
       "importer_text": "official",
       "sku": "99216-008-21",
       "barcodes": [],
-      "scraped_at": "2026-12-24 16:21"
+      "scraped_at": "2026-12-25 13:27"
     },
     {
       "store_id": "bug",
@@ -3482,7 +3482,7 @@
       "importer_text": "official",
       "sku": "77000-000-77",
       "barcodes": [],
-      "scraped_at": "2026-12-24 16:21"
+      "scraped_at": "2026-12-25 13:27"
     },
     {
       "store_id": "bug",
@@ -3947,7 +3947,7 @@
       "importer_text": "official",
       "sku": "91000-002-24",
       "barcodes": [],
-      "scraped_at": "2026-12-24 20:22"
+      "scraped_at": "2026-12-25 17:28"
     },
     {
       "store_id": "bug",
@@ -4007,7 +4007,7 @@
       "importer_text": "official",
       "sku": "99700-900-63",
       "barcodes": [],
-      "scraped_at": "2026-12-24 17:21"
+      "scraped_at": "2026-12-25 15:27"
     },
     {
       "store_id": "bug",
@@ -4142,7 +4142,7 @@
       "importer_text": "official",
       "sku": "99216-008-29",
       "barcodes": [],
-      "scraped_at": "2026-12-24 17:21"
+      "scraped_at": "2026-12-25 15:27"
     },
     {
       "store_id": "bug",
@@ -4157,7 +4157,7 @@
       "importer_text": "official",
       "sku": "99216-008-30",
       "barcodes": [],
-      "scraped_at": "2026-12-24 17:21"
+      "scraped_at": "2026-12-25 15:27"
     },
     {
       "store_id": "bug",
@@ -4172,7 +4172,7 @@
       "importer_text": "official",
       "sku": "99914-014-11",
       "barcodes": [],
-      "scraped_at": "2026-12-24 21:22"
+      "scraped_at": "2026-12-25 19:29"
     },
     {
       "store_id": "bug",
@@ -4262,7 +4262,7 @@
       "importer_text": "official",
       "sku": "99216-008-26",
       "barcodes": [],
-      "scraped_at": "2026-12-24 21:22"
+      "scraped_at": "2026-12-25 17:28"
     },
     {
       "store_id": "bug",
@@ -4307,7 +4307,7 @@
       "importer_text": "official",
       "sku": "81000-011-03",
       "barcodes": [],
-      "scraped_at": "2026-12-24 20:22"
+      "scraped_at": "2026-12-25 16:28"
     },
     {
       "store_id": "bug",
@@ -4322,7 +4322,7 @@
       "importer_text": "official",
       "sku": "81000-011-04",
       "barcodes": [],
-      "scraped_at": "2026-12-24 20:22"
+      "scraped_at": "2026-12-25 16:28"
     },
     {
       "store_id": "bug",
@@ -4623,6 +4623,36 @@
       "sku": "90905-500-01",
       "barcodes": [],
       "scraped_at": "2026-12-25 06:26"
+    },
+    {
+      "store_id": "bug",
+      "store_name": "באג (Bug)",
+      "our_sku": "90905-003-08",
+      "our_product_name": "עכבר גיימינג אלחוטי Turtle Beach Burst II Air לבן",
+      "title": "עכבר גיימינג אלחוטי Burst II Air - לבן Turtle Beach",
+      "price": 435.0,
+      "url": "https://www.bug.co.il/brand/burst/ii/air/",
+      "in_stock": true,
+      "importer_status": "official",
+      "importer_text": "official",
+      "sku": "90905-003-08",
+      "barcodes": [],
+      "scraped_at": "2026-12-25 22:30"
+    },
+    {
+      "store_id": "bug",
+      "store_name": "באג (Bug)",
+      "our_sku": "90905-801-93",
+      "our_product_name": "הגה מרוצים אלחוטי Racer Wireless Racing Wheel מבית Turtle Beach",
+      "title": "הגה מרוצים אלחוטי Racer Turtle Beach",
+      "price": 599.0,
+      "url": "https://www.bug.co.il/brand/turtlebeach/racer/wireless/wheel",
+      "in_stock": true,
+      "importer_status": "official",
+      "importer_text": "official",
+      "sku": "90905-801-93",
+      "barcodes": [],
+      "scraped_at": "2026-12-25 22:30"
     }
   ]
 }

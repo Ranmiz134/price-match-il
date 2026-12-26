@@ -11,6 +11,7 @@ from typing import Any
 from core.cache import StickyCache
 from core.loader import merge_base_catalog
 from core.matcher import match_catalog_to_competitors
+from core.paused import apply_paused_store_status
 from scrapers.base import ScraperBase
 from scrapers.bug import BugScraper
 from scrapers.google_sheet import DEFAULT_SHEET_ID, GoogleSheetSync
@@ -159,6 +160,8 @@ def main() -> None:
         f"[SUMMARY] source={args.source} | base={len(base_catalog)} | "
         f"comp_offers={len(comp_offers)} | matched_products={with_matches}"
     )
+
+    store_health = apply_paused_store_status(store_health)
 
     output_payload = {
         "generated_at": datetime.now(timezone.utc).isoformat(),

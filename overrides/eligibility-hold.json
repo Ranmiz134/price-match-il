@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "description": "Internal eligibility hold for specifically excluded offers. Offers on hold retain their Sheet rows but are omitted from comparisons.",
   "rules": [
     {
@@ -52,6 +52,11 @@
       "store": "ace",
       "url": "https://www.ace.co.il/4498880",
       "our_sku": "30212-002-18"
+    },
+    {
+      "store": "bug",
+      "url": "https://www.bug.co.il/brand/miracase/mwms200/black/grey",
+      "our_sku": "91000-002-10"
     }
   ],
   "paused_stores": [

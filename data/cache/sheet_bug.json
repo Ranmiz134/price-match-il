@@ -1,8 +1,8 @@
 {
   "store_id": "sheet_bug",
   "store_name": "באג (Bug)",
-  "last_ok_at": "2026-12-26T15:22:25.360760+00:00",
-  "count": 313,
+  "last_ok_at": "2026-12-27T02:25:46.430210+00:00",
+  "count": 316,
   "items": [
     {
       "store_id": "bug",
@@ -250,14 +250,14 @@
       "our_sku": "99999-958-40",
       "our_product_name": "רחפן – (DJI Avata 360 Motion Fly More Combo (DJI Goggles N3",
       "title": "רחפן Avata 360 Motion Fly More Combo DJI",
-      "price": 3499.0,
+      "price": 4399.0,
       "url": "https://www.bug.co.il/brand/dji/avata/360/motion/fly/more/combo",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "99999-958-40",
       "barcodes": [],
-      "scraped_at": "2026-12-13 15:41"
+      "scraped_at": "2026-12-26 18:38"
     },
     {
       "store_id": "bug",
@@ -280,14 +280,14 @@
       "our_sku": "99999-958-41",
       "our_product_name": "רחפן – (DJI Avata 360 Fly More Combo (DJI RC 2",
       "title": "רחפן Avata 360 Fly More Combo (DJI RC 2) DJI",
-      "price": 3499.0,
+      "price": 4399.0,
       "url": "https://www.bug.co.il/brand/dji/avata/360/fly/more/combo/dji/rc/2/",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "99999-958-41",
       "barcodes": [],
-      "scraped_at": "2026-12-13 15:41"
+      "scraped_at": "2026-12-26 18:38"
     },
     {
       "store_id": "bug",
@@ -490,14 +490,14 @@
       "our_sku": "99999-955-05",
       "our_product_name": "DJI Mini 5 Pro Fly More Combo Plus",
       "title": "רחפן Mini 5 Pro Fly More Combo Plus DJI",
-      "price": 3999.0,
+      "price": 4799.0,
       "url": "https://www.bug.co.il/brand/dji/mini/5/pro/fly/more/combo/plus",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "99999-955-05",
       "barcodes": [],
-      "scraped_at": "2026-12-13 15:41"
+      "scraped_at": "2026-12-26 18:38"
     },
     {
       "store_id": "bug",
@@ -902,7 +902,7 @@
       "importer_text": "official",
       "sku": "90905-802-11",
       "barcodes": [],
-      "scraped_at": "2026-12-22T10:05:21.506798+02:00"
+      "scraped_at": "2026-12-27 00:38"
     },
     {
       "store_id": "bug",
@@ -940,14 +940,14 @@
       "our_sku": "90902-815-06",
       "our_product_name": "ערכת היגוי SIMTASK WW VERSION",
       "title": "תראסטמאסטר - Thrustmaster ערכת היגוי SimTask WW",
-      "price": 419.0,
+      "price": 249.0,
       "url": "https://www.bug.co.il/brand/thrustmaster/simtask/ww",
       "in_stock": true,
       "importer_status": "unverified",
       "importer_text": "unverified",
       "sku": "90902-815-06",
       "barcodes": [],
-      "scraped_at": "2026-12-08 00:10"
+      "scraped_at": "2026-12-26 20:37"
     },
     {
       "store_id": "bug",
@@ -985,14 +985,14 @@
       "our_sku": "90902-815-26",
       "our_product_name": "TM SOL-R 3 AVA ADD-ON GRIP בקר טיסה",
       "title": "תראסטמאסטר - Thrustmaster ג'ויסטיק טיסה Sol-R 3 AVA Add-On Grip",
-      "price": 489.0,
+      "price": 399.0,
       "url": "https://www.bug.co.il/brand/thrustmaster/sol/r/3/ava/add/on",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "90902-815-26",
       "barcodes": [],
-      "scraped_at": "2026-12-08 00:10"
+      "scraped_at": "2026-12-26 20:37"
     },
     {
       "store_id": "bug",
@@ -1015,14 +1015,14 @@
       "our_sku": "90902-805-42",
       "our_product_name": "הגה מירוצים ודוושות דגם T248R מבית THRUSTMASTER",
       "title": "תראסטמאסטר - Thrustmaster הגה מירוצים ודוושות T248R",
-      "price": 1599.0,
+      "price": 1049.0,
       "url": "https://www.bug.co.il/brand/thrustmaster/t248r",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "90902-805-42",
       "barcodes": [],
-      "scraped_at": "2026-12-09 21:27"
+      "scraped_at": "2026-12-26 20:37"
     },
     {
       "store_id": "bug",
@@ -1187,7 +1187,7 @@
       "importer_text": "official",
       "sku": "90905-005-01",
       "barcodes": [],
-      "scraped_at": "2026-12-22T10:05:21.506798+02:00"
+      "scraped_at": "2026-12-27 00:38"
     },
     {
       "store_id": "bug",
@@ -1487,7 +1487,7 @@
       "importer_text": "official",
       "sku": "36302-240-23",
       "barcodes": [],
-      "scraped_at": "2026-12-22 01:55"
+      "scraped_at": "2026-12-26 22:37"
     },
     {
       "store_id": "bug",
@@ -2492,7 +2492,7 @@
       "importer_text": "official",
       "sku": "90905-802-15",
       "barcodes": [],
-      "scraped_at": "2026-12-16 16:18"
+      "scraped_at": "2026-12-27 00:38"
     },
     {
       "store_id": "bug",
@@ -2605,14 +2605,14 @@
       "our_sku": "99360-211-11",
       "our_product_name": "מצלמת אבטחה ממונעת 2K דגם Tapo C211 מבית TP-Link",
       "title": "טי פי-לינק - TP-Link מצלמת אבטחה Tapo C211",
-      "price": 139.0,
+      "price": 109.0,
       "url": "https://www.bug.co.il/brand/tp/link/tapo/c211",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "99360-211-11",
       "barcodes": [],
-      "scraped_at": "2026-12-08 02:08"
+      "scraped_at": "2026-12-27 02:38"
     },
     {
       "store_id": "bug",
@@ -4382,7 +4382,7 @@
       "importer_text": "official",
       "sku": "90905-801-61",
       "barcodes": [],
-      "scraped_at": "2026-12-13 20:44"
+      "scraped_at": "2026-12-27 00:38"
     },
     {
       "store_id": "bug",
@@ -4397,7 +4397,7 @@
       "importer_text": "official",
       "sku": "90905-001-12",
       "barcodes": [],
-      "scraped_at": "2026-12-13 20:44"
+      "scraped_at": "2026-12-27 00:38"
     },
     {
       "store_id": "bug",
@@ -4442,7 +4442,7 @@
       "importer_text": "official",
       "sku": "90905-700-02",
       "barcodes": [],
-      "scraped_at": "2026-12-14 17:52"
+      "scraped_at": "2026-12-27 00:38"
     },
     {
       "store_id": "bug",
@@ -4487,7 +4487,7 @@
       "importer_text": "official",
       "sku": "36603-280-37",
       "barcodes": [],
-      "scraped_at": "2026-12-23T06:12:38.889348+02:00"
+      "scraped_at": "2026-12-26 22:37"
     },
     {
       "store_id": "bug",
@@ -4502,7 +4502,7 @@
       "importer_text": "official",
       "sku": "36603-280-40",
       "barcodes": [],
-      "scraped_at": "2026-12-23T06:12:38.889348+02:00"
+      "scraped_at": "2026-12-26 22:37"
     },
     {
       "store_id": "bug",
@@ -4517,7 +4517,7 @@
       "importer_text": "official",
       "sku": "90905-003-03",
       "barcodes": [],
-      "scraped_at": "2026-12-23T18:15:26.282848+02:00"
+      "scraped_at": "2026-12-27 00:38"
     },
     {
       "store_id": "bug",
@@ -4532,7 +4532,7 @@
       "importer_text": "official",
       "sku": "36603-280-43",
       "barcodes": [],
-      "scraped_at": "2026-12-24 06:18"
+      "scraped_at": "2026-12-26 22:37"
     },
     {
       "store_id": "bug",
@@ -4547,7 +4547,7 @@
       "importer_text": "official",
       "sku": "36603-280-41",
       "barcodes": [],
-      "scraped_at": "2026-12-24 06:19"
+      "scraped_at": "2026-12-26 22:37"
     },
     {
       "store_id": "bug",
@@ -4577,7 +4577,7 @@
       "importer_text": "official",
       "sku": "90905-003-06",
       "barcodes": [],
-      "scraped_at": "2026-12-24T18:22:37.886419+02:00"
+      "scraped_at": "2026-12-27 00:38"
     },
     {
       "store_id": "bug",
@@ -4622,7 +4622,7 @@
       "importer_text": "official",
       "sku": "90905-500-01",
       "barcodes": [],
-      "scraped_at": "2026-12-25 06:26"
+      "scraped_at": "2026-12-27 00:38"
     },
     {
       "store_id": "bug",
@@ -4637,7 +4637,7 @@
       "importer_text": "official",
       "sku": "90905-003-08",
       "barcodes": [],
-      "scraped_at": "2026-12-25 22:30"
+      "scraped_at": "2026-12-27 00:38"
     },
     {
       "store_id": "bug",
@@ -4698,6 +4698,51 @@
       "sku": "41209-652-49",
       "barcodes": [],
       "scraped_at": "2026-12-26 16:35"
+    },
+    {
+      "store_id": "bug",
+      "store_name": "באג (Bug)",
+      "our_sku": "90905-600-02",
+      "our_product_name": "אוזניות גיימינג אלחוטיות Turtle Beach Stealth 600 Gen 3 PS לבן",
+      "title": "אוזניות גיימינג אלחוטיות Stealth 600 Gen 3 PlayStation - לבן Turtle Beach",
+      "price": 419.0,
+      "url": "https://www.bug.co.il/brand/turtlebeach/stealth/600/gen/3/ps/white",
+      "in_stock": true,
+      "importer_status": "official",
+      "importer_text": "official",
+      "sku": "90905-600-02",
+      "barcodes": [],
+      "scraped_at": "2026-12-27 00:38"
+    },
+    {
+      "store_id": "bug",
+      "store_name": "באג (Bug)",
+      "our_sku": "99360-425-11",
+      "our_product_name": "מצלמת אבטחה סולארית 2K דגם Tapo C425 KIT מבית TP-Link",
+      "title": "מצלמת אבטחה + פאנל סולארי Tapo C425 KIT TP-Link",
+      "price": 335.0,
+      "url": "https://www.bug.co.il/brand/tp/link/tapo/c425",
+      "in_stock": true,
+      "importer_status": "official",
+      "importer_text": "official",
+      "sku": "99360-425-11",
+      "barcodes": [],
+      "scraped_at": "2026-12-27 02:38"
+    },
+    {
+      "store_id": "bug",
+      "store_name": "באג (Bug)",
+      "our_sku": "99360-025-02",
+      "our_product_name": "מערכת Mesh ביתית WiFi 7 דגם Deco BE25 (2 יחידות) מבית TP-Link",
+      "title": "מערכת אינטרנט ביתית Deco BE25 BE3600 Mesh WiFi 7 - (2 יחידות)",
+      "price": 1150.0,
+      "url": "https://www.bug.co.il/brand/tp/link/deco/be25/be3600/mesh/wifi/7/2",
+      "in_stock": true,
+      "importer_status": "official",
+      "importer_text": "official",
+      "sku": "99360-025-02",
+      "barcodes": [],
+      "scraped_at": "2026-12-27 02:38"
     }
   ]
 }

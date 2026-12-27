@@ -1,8 +1,8 @@
 {
   "store_id": "sheet_catalog",
   "store_name": "DJI / בנדא (Sheets)",
-  "last_ok_at": "2026-12-27T02:25:46.021891+00:00",
-  "count": 2012,
+  "last_ok_at": "2026-12-27T02:28:07.130943+00:00",
+  "count": 2013,
   "items": [
     {
       "id": "sheet:99999-959-03",
@@ -3497,6 +3497,23 @@
       "source_id": "dji_israel",
       "source_name": "DJI ישראל",
       "source_url": "https://www.djistore.benda.co.il/product/dji-googles-to-g24-mount-adapter/",
+      "category": "",
+      "image_url": "",
+      "secondary_sources": []
+    },
+    {
+      "id": "sheet:99999-600-84",
+      "name": "DJI AVATA 1 FAST DEPLOYMENT POUCH",
+      "brand": "DJI",
+      "sku": "99999-600-84",
+      "barcodes": [],
+      "our_price": 2219.0,
+      "regular_price": null,
+      "is_on_sale": false,
+      "in_stock": true,
+      "source_id": "dji_israel",
+      "source_name": "DJI ישראל",
+      "source_url": "https://www.djistore.benda.co.il/product/dji-avata-1-fast-deployment-pouch/",
       "category": "",
       "image_url": "",
       "secondary_sources": []

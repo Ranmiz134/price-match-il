@@ -57,6 +57,11 @@
       "store": "bug",
       "url": "https://www.bug.co.il/brand/miracase/mwms200/black/grey",
       "our_sku": "91000-002-10"
+    },
+    {
+      "store": "kravitz",
+      "url": "https://www.kravitz.co.il/products/%D7%9B%D7%A1%D7%90-%D7%9E%D7%A2%D7%91%D7%93%D7%94-lumi-%D7%A9%D7%97%D7%95%D7%A8?variant=48875493884200",
+      "our_sku": "90902-807-16"
     }
   ],
   "paused_stores": [

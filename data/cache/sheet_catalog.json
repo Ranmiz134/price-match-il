@@ -1,8 +1,8 @@
 {
   "store_id": "sheet_catalog",
   "store_name": "DJI / בנדא (Sheets)",
-  "last_ok_at": "2026-12-27T10:49:10.226278+00:00",
-  "count": 2013,
+  "last_ok_at": "2026-12-28T02:28:39.180658+00:00",
+  "count": 2016,
   "items": [
     {
       "id": "sheet:99999-959-03",
@@ -1836,9 +1836,9 @@
       "barcodes": [
         "6937224131422"
       ],
-      "our_price": 2449.0,
+      "our_price": 2069.0,
       "regular_price": null,
-      "is_on_sale": false,
+      "is_on_sale": true,
       "in_stock": true,
       "source_id": "benda_store",
       "source_name": "בנדא סטור",
@@ -1855,9 +1855,9 @@
       "barcodes": [
         "6937224131712"
       ],
-      "our_price": 2099.0,
+      "our_price": 1769.0,
       "regular_price": null,
-      "is_on_sale": false,
+      "is_on_sale": true,
       "in_stock": true,
       "source_id": "benda_store",
       "source_name": "בנדא סטור",
@@ -2335,13 +2335,13 @@
       "barcodes": [
         "6937224116405"
       ],
-      "our_price": 799.0,
+      "our_price": 679.0,
       "regular_price": null,
-      "is_on_sale": false,
+      "is_on_sale": true,
       "in_stock": true,
-      "source_id": "benda_store",
-      "source_name": "בנדא סטור",
-      "source_url": "https://www.bendastore.co.il/product/99999-954-11/",
+      "source_id": "dji_israel",
+      "source_name": "DJI ישראל",
+      "source_url": "https://www.djistore.benda.co.il/product/99999-954-11/",
       "category": "",
       "image_url": "",
       "secondary_sources": []
@@ -2764,9 +2764,9 @@
       "barcodes": [
         "6941565991959"
       ],
-      "our_price": 1549.0,
+      "our_price": 1309.0,
       "regular_price": null,
-      "is_on_sale": false,
+      "is_on_sale": true,
       "in_stock": true,
       "source_id": "benda_store",
       "source_name": "בנדא סטור",
@@ -2783,9 +2783,9 @@
       "barcodes": [
         "6941565995230"
       ],
-      "our_price": 1299.0,
+      "our_price": 1099.0,
       "regular_price": null,
-      "is_on_sale": false,
+      "is_on_sale": true,
       "in_stock": true,
       "source_id": "benda_store",
       "source_name": "בנדא סטור",
@@ -3734,13 +3734,13 @@
       "barcodes": [
         "6941565974679"
       ],
-      "our_price": 4199.0,
+      "our_price": 3569.0,
       "regular_price": null,
-      "is_on_sale": false,
+      "is_on_sale": true,
       "in_stock": true,
-      "source_id": "benda_store",
-      "source_name": "בנדא סטור",
-      "source_url": "https://www.bendastore.co.il/product/99999-600-99/",
+      "source_id": "dji_israel",
+      "source_name": "DJI ישראל",
+      "source_url": "https://www.djistore.benda.co.il/product/dji-rs-4-pro-combo/",
       "category": "",
       "image_url": "",
       "secondary_sources": []
@@ -3753,9 +3753,9 @@
       "barcodes": [
         "6941565974686"
       ],
-      "our_price": 3549.0,
+      "our_price": 2999.0,
       "regular_price": null,
-      "is_on_sale": false,
+      "is_on_sale": true,
       "in_stock": true,
       "source_id": "benda_store",
       "source_name": "בנדא סטור",
@@ -16302,7 +16302,7 @@
       "brand": "GLAMP",
       "sku": "99702-001-97",
       "barcodes": [],
-      "our_price": 969.0,
+      "our_price": 968.0,
       "regular_price": null,
       "is_on_sale": true,
       "in_stock": true,
@@ -36559,6 +36559,57 @@
       "source_id": "benda_store",
       "source_name": "בנדא סטור",
       "source_url": "https://www.bendastore.co.il/product/%d7%9e-%d7%a7%d7%99%d7%a8-18w20w-%d7%9b%d7%91%d7%9c-mir-c-to-c/",
+      "category": "",
+      "image_url": "",
+      "secondary_sources": []
+    },
+    {
+      "id": "sheet:81000-011-16",
+      "name": "מזרן זוגי דק מתנפח דגם GTAB46 בצבע אפור כהה ובהיר מבית GLAMP",
+      "brand": "GLAMP",
+      "sku": "81000-011-16",
+      "barcodes": [],
+      "our_price": 339.0,
+      "regular_price": null,
+      "is_on_sale": false,
+      "in_stock": true,
+      "source_id": "benda_store",
+      "source_name": "בנדא סטור",
+      "source_url": "https://www.bendastore.co.il/product/81000-011-16/",
+      "category": "",
+      "image_url": "",
+      "secondary_sources": []
+    },
+    {
+      "id": "sheet:81000-011-15",
+      "name": "מזרן זוגי דק מתנפח דגם GTAB46 בצבע ירוק חום מבית GLAMP",
+      "brand": "GLAMP",
+      "sku": "81000-011-15",
+      "barcodes": [],
+      "our_price": 339.0,
+      "regular_price": null,
+      "is_on_sale": false,
+      "in_stock": true,
+      "source_id": "benda_store",
+      "source_name": "בנדא סטור",
+      "source_url": "https://www.bendastore.co.il/product/81000-011-15/",
+      "category": "",
+      "image_url": "",
+      "secondary_sources": []
+    },
+    {
+      "id": "sheet:81000-011-13",
+      "name": "מזרן יחיד דק מתנפח דגם GSAB22 בצבע ירוק וחום מבית GLAMP",
+      "brand": "GLAMP",
+      "sku": "81000-011-13",
+      "barcodes": [],
+      "our_price": 259.0,
+      "regular_price": null,
+      "is_on_sale": false,
+      "in_stock": true,
+      "source_id": "benda_store",
+      "source_name": "בנדא סטור",
+      "source_url": "https://www.bendastore.co.il/product/81000-011-13/",
       "category": "",
       "image_url": "",
       "secondary_sources": []

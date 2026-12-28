@@ -1,7 +1,7 @@
 {
   "store_id": "sheet_dugit",
   "store_name": "Dugit",
-  "last_ok_at": "2026-12-28T02:28:39.723074+00:00",
+  "last_ok_at": "2026-12-28T12:39:30.018861+00:00",
   "count": 99,
   "items": [
     {
@@ -17,7 +17,7 @@
       "importer_text": "official",
       "sku": "99999-956-81",
       "barcodes": [],
-      "scraped_at": "2026-12-27 20:44"
+      "scraped_at": "2026-12-28 09:47"
     },
     {
       "store_id": "dugit",
@@ -47,7 +47,7 @@
       "importer_text": "official",
       "sku": "99999-956-79",
       "barcodes": [],
-      "scraped_at": "2026-12-27 20:44"
+      "scraped_at": "2026-12-28 09:47"
     },
     {
       "store_id": "dugit",
@@ -62,7 +62,7 @@
       "importer_text": "official",
       "sku": "99999-601-16",
       "barcodes": [],
-      "scraped_at": "2026-12-12 02:20"
+      "scraped_at": "2026-12-28 13:48"
     },
     {
       "store_id": "dugit",
@@ -257,7 +257,7 @@
       "importer_text": "official",
       "sku": "99999-951-93",
       "barcodes": [],
-      "scraped_at": "2026-12-12 02:20"
+      "scraped_at": "2026-12-28 04:46"
     },
     {
       "store_id": "dugit",
@@ -452,7 +452,7 @@
       "importer_text": "official",
       "sku": "77001-002-04",
       "barcodes": [],
-      "scraped_at": "2026-12-28 00:44"
+      "scraped_at": "2026-12-28 12:47"
     },
     {
       "store_id": "dugit",
@@ -467,7 +467,7 @@
       "importer_text": "official",
       "sku": "77001-002-05",
       "barcodes": [],
-      "scraped_at": "2026-12-12 05:21"
+      "scraped_at": "2026-12-28 13:48"
     },
     {
       "store_id": "dugit",
@@ -482,7 +482,7 @@
       "importer_text": "official",
       "sku": "77001-002-03",
       "barcodes": [],
-      "scraped_at": "2026-12-12 05:21"
+      "scraped_at": "2026-12-28 12:47"
     },
     {
       "store_id": "dugit",
@@ -497,7 +497,7 @@
       "importer_text": "official",
       "sku": "77000-001-47",
       "barcodes": [],
-      "scraped_at": "2026-12-12 06:21"
+      "scraped_at": "2026-12-28 10:47"
     },
     {
       "store_id": "dugit",
@@ -737,7 +737,7 @@
       "importer_text": "official",
       "sku": "99999-958-41",
       "barcodes": [],
-      "scraped_at": "2026-12-12 11:24"
+      "scraped_at": "2026-12-28 08:50"
     },
     {
       "store_id": "dugit",
@@ -812,7 +812,7 @@
       "importer_text": "official",
       "sku": "99999-956-23",
       "barcodes": [],
-      "scraped_at": "2026-12-12 02:20"
+      "scraped_at": "2026-12-28 04:46"
     },
     {
       "store_id": "dugit",
@@ -827,7 +827,7 @@
       "importer_text": "official",
       "sku": "99999-959-04",
       "barcodes": [],
-      "scraped_at": "2026-12-27 20:44"
+      "scraped_at": "2026-12-28 10:47"
     },
     {
       "store_id": "dugit",
@@ -940,14 +940,14 @@
       "our_sku": "99999-952-98",
       "our_product_name": "באנדל Dji Avata 2 + Goggles Integra + RC Motion 2",
       "title": "DJI Avata 2 + Goggles Integra + RC Motion 2 ערכת רחפן מקצועי",
-      "price": 2999.0,
+      "price": 3999.0,
       "url": "https://www.dugit.co.il/products/dji-avata-2-goggles-integra-rc-motion",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "99999-952-98",
       "barcodes": [],
-      "scraped_at": "2026-12-27 20:44"
+      "scraped_at": "2026-12-28 10:47"
     },
     {
       "store_id": "dugit",
@@ -962,7 +962,7 @@
       "importer_text": "official",
       "sku": "99999-952-78",
       "barcodes": [],
-      "scraped_at": "2026-12-12 02:20"
+      "scraped_at": "2026-12-28 12:47"
     },
     {
       "store_id": "dugit",
@@ -1000,14 +1000,14 @@
       "our_sku": "99999-955-05",
       "our_product_name": "DJI Mini 5 Pro Fly More Combo Plus",
       "title": "DJI Mini 5 Pro Fly More Combo Plus ערכת רחפן מיני רב תכליתי המתאים לולוגרים עם שלט חכם",
-      "price": 3999.0,
+      "price": 4799.0,
       "url": "https://www.dugit.co.il/products/dji-mini-5-pro-fly-more-combo-plus",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "99999-955-05",
       "barcodes": [],
-      "scraped_at": "2026-12-12 11:24"
+      "scraped_at": "2026-12-28 08:50"
     },
     {
       "store_id": "dugit",
@@ -1097,7 +1097,7 @@
       "importer_text": "official",
       "sku": "99999-951-94",
       "barcodes": [],
-      "scraped_at": "2026-12-12 02:20"
+      "scraped_at": "2026-12-28 04:46"
     },
     {
       "store_id": "dugit",
@@ -1112,7 +1112,7 @@
       "importer_text": "official",
       "sku": "99999-600-99",
       "barcodes": [],
-      "scraped_at": "2026-12-12 02:20"
+      "scraped_at": "2026-12-28 04:46"
     },
     {
       "store_id": "dugit",
@@ -1127,7 +1127,7 @@
       "importer_text": "official",
       "sku": "99999-952-76",
       "barcodes": [],
-      "scraped_at": "2026-12-12 02:20"
+      "scraped_at": "2026-12-28 13:48"
     },
     {
       "store_id": "dugit",
@@ -1172,7 +1172,7 @@
       "importer_text": "official",
       "sku": "99999-600-59",
       "barcodes": [],
-      "scraped_at": "2026-12-12 02:20"
+      "scraped_at": "2026-12-28 09:47"
     },
     {
       "store_id": "dugit",
@@ -1232,7 +1232,7 @@
       "importer_text": "official",
       "sku": "99999-955-06",
       "barcodes": [],
-      "scraped_at": "2026-12-12 02:20"
+      "scraped_at": "2026-12-28 08:50"
     },
     {
       "store_id": "dugit",
@@ -1270,14 +1270,14 @@
       "our_sku": "99999-951-66",
       "our_product_name": "רחפן DJI Flip Fly More Combo",
       "title": "DJI Flip Fly More Combo (DJI RC 2) ערכת רחפן מיני רב תכליתי המתאים לולוגרים עם שלט חכם",
-      "price": 1999.0,
+      "price": 3399.0,
       "url": "https://www.dugit.co.il/products/dji-flip-fly-more-combo-dji-rc-2",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "99999-951-66",
       "barcodes": [],
-      "scraped_at": "2026-12-12 06:21"
+      "scraped_at": "2026-12-28 09:47"
     },
     {
       "store_id": "dugit",
@@ -1292,7 +1292,7 @@
       "importer_text": "official",
       "sku": "77001-001-95",
       "barcodes": [],
-      "scraped_at": "2026-12-12 05:21"
+      "scraped_at": "2026-12-28 12:47"
     },
     {
       "store_id": "dugit",
@@ -1307,7 +1307,7 @@
       "importer_text": "official",
       "sku": "77000-001-76",
       "barcodes": [],
-      "scraped_at": "2026-12-12 05:21"
+      "scraped_at": "2026-12-28 13:48"
     },
     {
       "store_id": "dugit",

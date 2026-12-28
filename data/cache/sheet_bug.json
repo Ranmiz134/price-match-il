@@ -1,7 +1,7 @@
 {
   "store_id": "sheet_bug",
   "store_name": "באג (Bug)",
-  "last_ok_at": "2026-12-28T02:28:39.720416+00:00",
+  "last_ok_at": "2026-12-28T12:39:30.016373+00:00",
   "count": 316,
   "items": [
     {
@@ -17,7 +17,7 @@
       "importer_text": "official",
       "sku": "99999-958-91",
       "barcodes": [],
-      "scraped_at": "2026-12-27 05:39"
+      "scraped_at": "2026-12-28 10:47"
     },
     {
       "store_id": "bug",
@@ -85,14 +85,14 @@
       "our_sku": "99999-956-23",
       "our_product_name": "DJI RS 5 Combo",
       "title": "מייצב Ronin RS5 Combo DJI",
-      "price": 2449.0,
+      "price": 2075.0,
       "url": "https://www.bug.co.il/brand/dji/ronin/rs5/combo",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "99999-956-23",
       "barcodes": [],
-      "scraped_at": "2026-12-11 15:50"
+      "scraped_at": "2026-12-28 04:46"
     },
     {
       "store_id": "bug",
@@ -100,14 +100,14 @@
       "our_sku": "99999-951-94",
       "our_product_name": "מייצב DJI RS 4 Mini Combo",
       "title": "מייצב RS 4 Mini Combo DJI",
-      "price": 1549.0,
+      "price": 1317.0,
       "url": "https://www.bug.co.il/brand/dji/rs/4/mini/combo",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "99999-951-94",
       "barcodes": [],
-      "scraped_at": "2026-12-11 15:50"
+      "scraped_at": "2026-12-28 04:46"
     },
     {
       "store_id": "bug",
@@ -115,14 +115,14 @@
       "our_sku": "99999-956-24",
       "our_product_name": "DJI RS 5",
       "title": "מייצב Ronin RS5 DJI",
-      "price": 2099.0,
+      "price": 1779.0,
       "url": "https://www.bug.co.il/brand/dji/ronin/rs5",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "99999-956-24",
       "barcodes": [],
-      "scraped_at": "2026-12-11 15:50"
+      "scraped_at": "2026-12-28 04:46"
     },
     {
       "store_id": "bug",
@@ -212,7 +212,7 @@
       "importer_text": "official",
       "sku": "99999-958-42",
       "barcodes": [],
-      "scraped_at": "2026-12-27 05:39"
+      "scraped_at": "2026-12-28 10:47"
     },
     {
       "store_id": "bug",
@@ -242,7 +242,7 @@
       "importer_text": "official",
       "sku": "99999-958-43",
       "barcodes": [],
-      "scraped_at": "2026-12-27 05:39"
+      "scraped_at": "2026-12-28 10:47"
     },
     {
       "store_id": "bug",
@@ -257,7 +257,7 @@
       "importer_text": "official",
       "sku": "99999-958-40",
       "barcodes": [],
-      "scraped_at": "2026-12-27 04:39"
+      "scraped_at": "2026-12-28 08:50"
     },
     {
       "store_id": "bug",
@@ -287,7 +287,7 @@
       "importer_text": "official",
       "sku": "99999-958-41",
       "barcodes": [],
-      "scraped_at": "2026-12-27 04:39"
+      "scraped_at": "2026-12-28 08:50"
     },
     {
       "store_id": "bug",
@@ -302,7 +302,7 @@
       "importer_text": "official",
       "sku": "99999-958-39",
       "barcodes": [],
-      "scraped_at": "2026-12-27 05:39"
+      "scraped_at": "2026-12-28 09:47"
     },
     {
       "store_id": "bug",
@@ -332,7 +332,7 @@
       "importer_text": "official",
       "sku": "99999-955-06",
       "barcodes": [],
-      "scraped_at": "2026-12-27 04:39"
+      "scraped_at": "2026-12-28 08:50"
     },
     {
       "store_id": "bug",
@@ -347,7 +347,7 @@
       "importer_text": "official",
       "sku": "99999-952-78",
       "barcodes": [],
-      "scraped_at": "2026-12-27 04:39"
+      "scraped_at": "2026-12-28 12:47"
     },
     {
       "store_id": "bug",
@@ -497,7 +497,7 @@
       "importer_text": "official",
       "sku": "99999-955-05",
       "barcodes": [],
-      "scraped_at": "2026-12-27 04:39"
+      "scraped_at": "2026-12-28 08:50"
     },
     {
       "store_id": "bug",
@@ -505,14 +505,14 @@
       "our_sku": "99999-954-11",
       "our_product_name": "מיקרופון אלחוטי DJI 3 בודד",
       "title": "מיקרופון אלחוטי Mic 3 בודד DJI",
-      "price": 799.0,
+      "price": 679.0,
       "url": "https://www.bug.co.il/brand/dji/wireless/microphone/mic/3/single",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "99999-954-11",
       "barcodes": [],
-      "scraped_at": "2026-12-11 15:50"
+      "scraped_at": "2026-12-28 04:46"
     },
     {
       "store_id": "bug",
@@ -557,7 +557,7 @@
       "importer_text": "official",
       "sku": "99999-952-76",
       "barcodes": [],
-      "scraped_at": "2026-12-27 04:39"
+      "scraped_at": "2026-12-28 13:48"
     },
     {
       "store_id": "bug",
@@ -572,7 +572,7 @@
       "importer_text": "official",
       "sku": "99999-952-77",
       "barcodes": [],
-      "scraped_at": "2026-12-27 04:39"
+      "scraped_at": "2026-12-28 12:47"
     },
     {
       "store_id": "bug",
@@ -617,7 +617,7 @@
       "importer_text": "official",
       "sku": "99999-601-16",
       "barcodes": [],
-      "scraped_at": "2026-12-27 04:39"
+      "scraped_at": "2026-12-28 13:48"
     },
     {
       "store_id": "bug",
@@ -632,7 +632,7 @@
       "importer_text": "official",
       "sku": "99999-951-66",
       "barcodes": [],
-      "scraped_at": "2026-12-27 05:39"
+      "scraped_at": "2026-12-28 09:47"
     },
     {
       "store_id": "bug",
@@ -707,7 +707,7 @@
       "importer_text": "official",
       "sku": "99999-600-59",
       "barcodes": [],
-      "scraped_at": "2026-12-27 05:39"
+      "scraped_at": "2026-12-28 09:47"
     },
     {
       "store_id": "bug",
@@ -1082,7 +1082,7 @@
       "importer_text": "official",
       "sku": "90904-720-69",
       "barcodes": [],
-      "scraped_at": "2026-12-25 13:27"
+      "scraped_at": "2026-12-28 11:47"
     },
     {
       "store_id": "bug",
@@ -1097,7 +1097,7 @@
       "importer_text": "official",
       "sku": "90904-720-70",
       "barcodes": [],
-      "scraped_at": "2026-12-25 13:27"
+      "scraped_at": "2026-12-28 11:47"
     },
     {
       "store_id": "bug",
@@ -1262,7 +1262,7 @@
       "importer_text": "official",
       "sku": "30212-002-16",
       "barcodes": [],
-      "scraped_at": "2026-12-25 15:27"
+      "scraped_at": "2026-12-28 11:47"
     },
     {
       "store_id": "bug",
@@ -2057,7 +2057,7 @@
       "importer_text": "official",
       "sku": "90904-112-95",
       "barcodes": [],
-      "scraped_at": "2026-12-25 15:27"
+      "scraped_at": "2026-12-28 11:47"
     },
     {
       "store_id": "bug",
@@ -2072,7 +2072,7 @@
       "importer_text": "official",
       "sku": "90904-112-96",
       "barcodes": [],
-      "scraped_at": "2026-12-25 15:27"
+      "scraped_at": "2026-12-28 11:47"
     },
     {
       "store_id": "bug",
@@ -2552,7 +2552,7 @@
       "importer_text": "official",
       "sku": "30212-002-24",
       "barcodes": [],
-      "scraped_at": "2026-12-27 13:41"
+      "scraped_at": "2026-12-28 09:47"
     },
     {
       "store_id": "bug",
@@ -3467,7 +3467,7 @@
       "importer_text": "official",
       "sku": "99216-008-21",
       "barcodes": [],
-      "scraped_at": "2026-12-25 13:27"
+      "scraped_at": "2026-12-28 11:47"
     },
     {
       "store_id": "bug",
@@ -3482,7 +3482,7 @@
       "importer_text": "official",
       "sku": "77000-000-77",
       "barcodes": [],
-      "scraped_at": "2026-12-25 13:27"
+      "scraped_at": "2026-12-28 11:47"
     },
     {
       "store_id": "bug",
@@ -3572,7 +3572,7 @@
       "importer_text": "official",
       "sku": "91000-002-22",
       "barcodes": [],
-      "scraped_at": "2026-12-27 13:41"
+      "scraped_at": "2026-12-28 08:50"
     },
     {
       "store_id": "bug",
@@ -3752,7 +3752,7 @@
       "importer_text": "official",
       "sku": "77000-001-47",
       "barcodes": [],
-      "scraped_at": "2026-12-27 13:41"
+      "scraped_at": "2026-12-28 10:47"
     },
     {
       "store_id": "bug",
@@ -3797,7 +3797,7 @@
       "importer_text": "official",
       "sku": "77001-002-03",
       "barcodes": [],
-      "scraped_at": "2026-12-27 11:40"
+      "scraped_at": "2026-12-28 12:47"
     },
     {
       "store_id": "bug",
@@ -3812,7 +3812,7 @@
       "importer_text": "official",
       "sku": "77001-002-05",
       "barcodes": [],
-      "scraped_at": "2026-12-27 13:41"
+      "scraped_at": "2026-12-28 13:48"
     },
     {
       "store_id": "bug",
@@ -3872,7 +3872,7 @@
       "importer_text": "official",
       "sku": "77001-001-95",
       "barcodes": [],
-      "scraped_at": "2026-12-27 13:41"
+      "scraped_at": "2026-12-28 12:47"
     },
     {
       "store_id": "bug",
@@ -3887,7 +3887,7 @@
       "importer_text": "official",
       "sku": "77000-001-76",
       "barcodes": [],
-      "scraped_at": "2026-12-27 13:41"
+      "scraped_at": "2026-12-28 13:48"
     },
     {
       "store_id": "bug",
@@ -4157,7 +4157,7 @@
       "importer_text": "official",
       "sku": "99216-008-30",
       "barcodes": [],
-      "scraped_at": "2026-12-25 15:27"
+      "scraped_at": "2026-12-28 11:47"
     },
     {
       "store_id": "bug",

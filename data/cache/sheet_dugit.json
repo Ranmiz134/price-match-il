@@ -1,7 +1,7 @@
 {
   "store_id": "sheet_dugit",
   "store_name": "Dugit",
-  "last_ok_at": "2026-12-29T02:27:58.591398+00:00",
+  "last_ok_at": "2026-12-29T11:50:06.559788+00:00",
   "count": 99,
   "items": [
     {
@@ -77,7 +77,7 @@
       "importer_text": "official",
       "sku": "99999-954-11",
       "barcodes": [],
-      "scraped_at": "2026-12-12 02:20"
+      "scraped_at": "2026-12-29 06:53"
     },
     {
       "store_id": "dugit",
@@ -167,7 +167,7 @@
       "importer_text": "official",
       "sku": "99999-956-29",
       "barcodes": [],
-      "scraped_at": "2026-12-27 22:44"
+      "scraped_at": "2026-12-29 06:53"
     },
     {
       "store_id": "dugit",
@@ -212,7 +212,7 @@
       "importer_text": "official",
       "sku": "99999-955-17",
       "barcodes": [],
-      "scraped_at": "2026-12-12 02:20"
+      "scraped_at": "2026-12-29 05:53"
     },
     {
       "store_id": "dugit",
@@ -700,14 +700,14 @@
       "our_sku": "99999-958-73",
       "our_product_name": "מייצב לסמארטפון Osmo Mobile 8P AdvancedTracking Combo",
       "title": "DJI Osmo Mobile 8P AdvancedTracking Combo מייצב גימבל לסמארטפונים",
-      "price": 699.0,
+      "price": 799.0,
       "url": "https://www.dugit.co.il/products/dji-osmo-mobile-8p-advancedtracking-combo",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "99999-958-73",
       "barcodes": [],
-      "scraped_at": "2026-12-12 14:26"
+      "scraped_at": "2026-12-29 06:53"
     },
     {
       "store_id": "dugit",
@@ -715,14 +715,14 @@
       "our_sku": "99999-958-40",
       "our_product_name": "רחפן – (DJI Avata 360 Motion Fly More Combo (DJI Goggles N3",
       "title": "DJI Avata 360 Motion Fly More Combo (DJI Goggles N3) ערכת רחפן עם משקפי הטסה",
-      "price": 3499.0,
+      "price": 4399.0,
       "url": "https://www.dugit.co.il/products/dji-avata-360-motion-fly-more-combo-dji-goggles-n3",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "99999-958-40",
       "barcodes": [],
-      "scraped_at": "2026-12-12 11:24"
+      "scraped_at": "2026-12-29 05:53"
     },
     {
       "store_id": "dugit",
@@ -857,7 +857,7 @@
       "importer_text": "official",
       "sku": "99999-958-66",
       "barcodes": [],
-      "scraped_at": "2026-12-12 02:20"
+      "scraped_at": "2026-12-29 05:53"
     },
     {
       "store_id": "dugit",
@@ -1210,14 +1210,14 @@
       "our_sku": "99999-952-79",
       "our_product_name": "DJI Osmo 360",
       "title": "DJI Osmo 360 מצלמת אקסטרים",
-      "price": 899.0,
+      "price": 1749.0,
       "url": "https://www.dugit.co.il/products/dji-osmo-360",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "99999-952-79",
       "barcodes": [],
-      "scraped_at": "2026-12-12 14:26"
+      "scraped_at": "2026-12-29 05:53"
     },
     {
       "store_id": "dugit",

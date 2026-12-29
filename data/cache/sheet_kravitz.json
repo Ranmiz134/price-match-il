@@ -1,7 +1,7 @@
 {
   "store_id": "sheet_kravitz",
   "store_name": "Kravitz",
-  "last_ok_at": "2026-12-29T02:27:58.592493+00:00",
+  "last_ok_at": "2026-12-29T11:50:06.560962+00:00",
   "count": 185,
   "items": [
     {
@@ -332,7 +332,7 @@
       "importer_text": "official",
       "sku": "90903-001-44",
       "barcodes": [],
-      "scraped_at": "2026-12-27 14:41"
+      "scraped_at": "2026-12-29 07:53"
     },
     {
       "store_id": "kravitz",
@@ -347,7 +347,7 @@
       "importer_text": "official",
       "sku": "90903-001-43",
       "barcodes": [],
-      "scraped_at": "2026-12-27 14:41"
+      "scraped_at": "2026-12-29 07:53"
     },
     {
       "store_id": "kravitz",
@@ -362,7 +362,7 @@
       "importer_text": "official",
       "sku": "90903-005-41",
       "barcodes": [],
-      "scraped_at": "2026-12-27 21:44"
+      "scraped_at": "2026-12-29 07:53"
     },
     {
       "store_id": "kravitz",
@@ -392,7 +392,7 @@
       "importer_text": "official",
       "sku": "90903-005-33",
       "barcodes": [],
-      "scraped_at": "2026-12-27 21:44"
+      "scraped_at": "2026-12-29 07:53"
     },
     {
       "store_id": "kravitz",
@@ -452,7 +452,7 @@
       "importer_text": "official",
       "sku": "90903-003-42",
       "barcodes": [],
-      "scraped_at": "2026-12-27 14:41"
+      "scraped_at": "2026-12-29 07:53"
     },
     {
       "store_id": "kravitz",
@@ -467,7 +467,7 @@
       "importer_text": "official",
       "sku": "90903-003-23",
       "barcodes": [],
-      "scraped_at": "2026-12-27 21:44"
+      "scraped_at": "2026-12-29 07:53"
     },
     {
       "store_id": "kravitz",
@@ -565,14 +565,14 @@
       "our_sku": "90909-125-94",
       "our_product_name": "מכבש חום דגם Cricut EasyPress SE בצבע כחול מבית Cricut",
       "title": "מכבש חום Cricut EasyPress SE כחול",
-      "price": 749.25,
+      "price": 799.2,
       "url": "https://www.kravitz.co.il/products/cricut-easypress-se?variant=67942886768936",
-      "in_stock": false,
+      "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "90909-125-94",
       "barcodes": [],
-      "scraped_at": "2026-12-02T03:27:00+02:00"
+      "scraped_at": "2026-12-29 04:53"
     },
     {
       "store_id": "kravitz",
@@ -595,14 +595,14 @@
       "our_sku": "90909-112-90",
       "our_product_name": "באנדל Cricut Maker™ 4 Sage + Essentials Bundle",
       "title": "באנדל מכונה ואביזרים - Cricut Maker 4 + Essentials Bundle",
-      "price": 2799.0,
+      "price": 2239.2,
       "url": "https://www.kravitz.co.il/products/%D7%91%D7%90%D7%A0%D7%93%D7%9C-%D7%9E%D7%9B%D7%95%D7%A0%D7%94-%D7%95%D7%90%D7%91%D7%99%D7%96%D7%A8%D7%99%D7%9D-cricut-maker-4-essentials-bundle",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "90909-112-90",
       "barcodes": [],
-      "scraped_at": "2026-12-23T22:16:30.186206+02:00"
+      "scraped_at": "2026-12-29 04:53"
     },
     {
       "store_id": "kravitz",
@@ -610,14 +610,14 @@
       "our_sku": "90909-124-67",
       "our_product_name": "מכונת חום CRICUT EASY PRESS SE 22*22",
       "title": "מכבש חום + משטח עבודה (23*23ס\"מ) Cricut EasyPress SE",
-      "price": 674.25,
+      "price": 719.2,
       "url": "https://www.kravitz.co.il/products/%D7%9E%D7%9B%D7%91%D7%A9-%D7%97%D7%95%D7%9D-%D7%9E%D7%A9%D7%98%D7%97-%D7%A2%D7%91%D7%95%D7%93%D7%94-23-23%D7%A1%D7%9E-cricut-easypress-se",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "90909-124-67",
       "barcodes": [],
-      "scraped_at": "2026-12-02T03:27:00+02:00"
+      "scraped_at": "2026-12-29 05:53"
     },
     {
       "store_id": "kravitz",
@@ -625,14 +625,14 @@
       "our_sku": "90909-121-85",
       "our_product_name": "מכונת חיתוך joy 2",
       "title": "מכונת חיתוך חכמה Cricut Joy 2 + Essential Bundle",
-      "price": 664.3,
+      "price": 759.2,
       "url": "https://www.kravitz.co.il/products/%D7%9E%D7%9B%D7%95%D7%A0%D7%AA-%D7%97%D7%99%D7%AA%D7%95%D7%9A-%D7%97%D7%9B%D7%9E%D7%94-cricut-joy-2-essential-bundle",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "90909-121-85",
       "barcodes": [],
-      "scraped_at": "2026-12-02T03:27:00+02:00"
+      "scraped_at": "2026-12-29 04:53"
     },
     {
       "store_id": "kravitz",
@@ -640,14 +640,14 @@
       "our_sku": "90909-118-71",
       "our_product_name": "מכשיר לחיצה בחום  Cricut EasyPress Mini Zen Blue",
       "title": "מכבש חום מיני Cricut EasyPress",
-      "price": 224.25,
+      "price": 239.2,
       "url": "https://www.kravitz.co.il/products/%D7%9E%D7%9B%D7%91%D7%A9-%D7%97%D7%95%D7%9D-%D7%9E%D7%99%D7%A0%D7%99-cricut-easypress",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "90909-118-71",
       "barcodes": [],
-      "scraped_at": "2026-12-02T04:30:00+02:00"
+      "scraped_at": "2026-12-29 05:53"
     },
     {
       "store_id": "kravitz",
@@ -655,14 +655,14 @@
       "our_sku": "90909-103-14",
       "our_product_name": "Cricut Joy Xtra™-מכונת חיתוך חכמה ומתקדמת",
       "title": "מכונת חיתוך Cricut Joy Xtra",
-      "price": 839.93,
+      "price": 1039.2,
       "url": "https://www.kravitz.co.il/products/%D7%9E%D7%9B%D7%95%D7%A0%D7%AA-%D7%97%D7%99%D7%AA%D7%95%D7%9A-cricut-joy-xtra",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "90909-103-14",
       "barcodes": [],
-      "scraped_at": "2026-12-02T03:27:00+02:00"
+      "scraped_at": "2026-12-29 04:53"
     },
     {
       "store_id": "kravitz",
@@ -685,14 +685,14 @@
       "our_sku": "90909-125-17",
       "our_product_name": "מכונת חיתוך Cricut Joy Xtra Lavender",
       "title": "מכונת חיתוך Cricut Joy Xtra Lavender",
-      "price": 944.3,
+      "price": 1079.2,
       "url": "https://www.kravitz.co.il/products/%D7%9E%D7%9B%D7%95%D7%A0%D7%AA-%D7%97%D7%99%D7%AA%D7%95%D7%9A-cricut-joy-xtra-lavender",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "90909-125-17",
       "barcodes": [],
-      "scraped_at": "2026-12-02T03:27:00+02:00"
+      "scraped_at": "2026-12-29 04:53"
     },
     {
       "store_id": "kravitz",
@@ -2267,7 +2267,7 @@
       "importer_text": "official",
       "sku": "30212-002-01",
       "barcodes": [],
-      "scraped_at": "2026-12-27 14:41"
+      "scraped_at": "2026-12-29 07:53"
     },
     {
       "store_id": "kravitz",
@@ -2777,7 +2777,7 @@
       "importer_text": "official",
       "sku": "90903-005-37",
       "barcodes": [],
-      "scraped_at": "2026-12-27 14:41"
+      "scraped_at": "2026-12-29 07:53"
     }
   ]
 }

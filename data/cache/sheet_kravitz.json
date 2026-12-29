@@ -1,7 +1,7 @@
 {
   "store_id": "sheet_kravitz",
   "store_name": "Kravitz",
-  "last_ok_at": "2026-12-28T12:39:30.019793+00:00",
+  "last_ok_at": "2026-12-29T02:27:58.592493+00:00",
   "count": 185,
   "items": [
     {
@@ -10,14 +10,14 @@
       "our_sku": "99999-958-66",
       "our_product_name": "מצלמה- Osmo Pocket 4 Creator Combo",
       "title": "מייצב Osmo Pocket 4 Creator Combo",
-      "price": 2199.0,
+      "price": 1869.0,
       "url": "https://www.kravitz.co.il/products/%D7%9E%D7%99%D7%99%D7%A6%D7%91-osmo-pocket-4-creator-combo?variant=52029696508200",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "99999-958-66",
       "barcodes": [],
-      "scraped_at": "2026-12-26 17:37"
+      "scraped_at": "2026-12-28 15:49"
     },
     {
       "store_id": "kravitz",
@@ -25,14 +25,14 @@
       "our_sku": "99999-955-18",
       "our_product_name": "מצלמת DJI ACTION 6 STANDARD COMBO",
       "title": "מצלמת Dji Action 6 Standard Combo",
-      "price": 1549.0,
+      "price": 1317.0,
       "url": "https://www.kravitz.co.il/products/%D7%9E%D7%A6%D7%9C%D7%9E%D7%AA-dji-action-6-standard-combo?variant=51335546503464",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "99999-955-18",
       "barcodes": [],
-      "scraped_at": "2026-11-22 10:39"
+      "scraped_at": "2026-12-28 15:49"
     },
     {
       "store_id": "kravitz",
@@ -40,14 +40,14 @@
       "our_sku": "99999-955-17",
       "our_product_name": "מצלמת DJI ACTION 6 ADVENTURE COMBO",
       "title": "מצלמת Dji Action 6 Adventure Combo",
-      "price": 1949.0,
+      "price": 1657.0,
       "url": "https://www.kravitz.co.il/products/%D7%9E%D7%A6%D7%9C%D7%9E%D7%AA-dji-action-6-adventure-combo?variant=51337185624360",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "99999-955-17",
       "barcodes": [],
-      "scraped_at": "2026-11-22 10:39"
+      "scraped_at": "2026-12-28 15:49"
     },
     {
       "store_id": "kravitz",
@@ -55,14 +55,14 @@
       "our_sku": "99999-955-09",
       "our_product_name": "מייצב OSMO   MOBILE 8",
       "title": "Osmo Mobile 8 - מייצב לטלפון",
-      "price": 499.0,
+      "price": 509.0,
       "url": "https://www.kravitz.co.il/products/osmo-mobile-8-%D7%9E%D7%99%D7%99%D7%A6%D7%91-%D7%9C%D7%98%D7%9C%D7%A4%D7%95%D7%9F?variant=52105625764136",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "99999-955-09",
       "barcodes": [],
-      "scraped_at": "2026-12-13 08:35"
+      "scraped_at": "2026-12-28 15:49"
     },
     {
       "store_id": "kravitz",
@@ -242,7 +242,7 @@
       "importer_text": "official",
       "sku": "90903-005-50",
       "barcodes": [],
-      "scraped_at": "2026-12-27 01:37"
+      "scraped_at": "2026-12-28 15:49"
     },
     {
       "store_id": "kravitz",
@@ -257,7 +257,7 @@
       "importer_text": "official",
       "sku": "90903-005-51",
       "barcodes": [],
-      "scraped_at": "2026-12-27 01:37"
+      "scraped_at": "2026-12-28 23:50"
     },
     {
       "store_id": "kravitz",
@@ -272,7 +272,7 @@
       "importer_text": "official",
       "sku": "90903-005-44",
       "barcodes": [],
-      "scraped_at": "2026-12-27 03:38"
+      "scraped_at": "2026-12-28 23:50"
     },
     {
       "store_id": "kravitz",
@@ -287,7 +287,7 @@
       "importer_text": "official",
       "sku": "90903-005-45",
       "barcodes": [],
-      "scraped_at": "2026-12-27 03:38"
+      "scraped_at": "2026-12-28 23:50"
     },
     {
       "store_id": "kravitz",
@@ -302,7 +302,7 @@
       "importer_text": "official",
       "sku": "90903-011-43",
       "barcodes": [],
-      "scraped_at": "2026-12-27 03:38"
+      "scraped_at": "2026-12-28 23:50"
     },
     {
       "store_id": "kravitz",
@@ -317,7 +317,7 @@
       "importer_text": "official",
       "sku": "90903-011-44",
       "barcodes": [],
-      "scraped_at": "2026-12-27 03:38"
+      "scraped_at": "2026-12-28 23:50"
     },
     {
       "store_id": "kravitz",
@@ -1187,7 +1187,7 @@
       "importer_text": "official",
       "sku": "90903-001-53",
       "barcodes": [],
-      "scraped_at": "2026-12-27 01:37"
+      "scraped_at": "2026-12-28 15:49"
     },
     {
       "store_id": "kravitz",
@@ -1337,7 +1337,7 @@
       "importer_text": "unverified",
       "sku": "90903-005-28",
       "barcodes": [],
-      "scraped_at": "2026-12-26 21:36"
+      "scraped_at": "2026-12-28 15:49"
     },
     {
       "store_id": "kravitz",
@@ -2605,14 +2605,14 @@
       "our_sku": "99999-958-45",
       "our_product_name": "רחפן -(DJI Lito 1 Fly More Combo (DJI RC-RN3",
       "title": "רחפן - DJI Lito 1 Fly More Combo (DJI RC-N3)",
-      "price": 2149.0,
+      "price": 1827.0,
       "url": "https://www.kravitz.co.il/products/%D7%A8%D7%97%D7%A4%D7%9F-dji-lito-1-fly-more-combo-dji-rc-n3",
       "in_stock": true,
       "importer_status": "unverified",
       "importer_text": "unverified",
       "sku": "99999-958-45",
       "barcodes": [],
-      "scraped_at": "2026-11-25 23:35"
+      "scraped_at": "2026-12-28 15:49"
     },
     {
       "store_id": "kravitz",
@@ -2642,7 +2642,7 @@
       "importer_text": "official",
       "sku": "99607-870-33",
       "barcodes": [],
-      "scraped_at": "2026-12-27 14:41"
+      "scraped_at": "2026-12-28 23:50"
     },
     {
       "store_id": "kravitz",
@@ -2657,7 +2657,7 @@
       "importer_text": "official",
       "sku": "90902-801-78",
       "barcodes": [],
-      "scraped_at": "2026-12-27 03:38"
+      "scraped_at": "2026-12-28 23:50"
     },
     {
       "store_id": "kravitz",
@@ -2762,7 +2762,7 @@
       "importer_text": "official",
       "sku": "90903-001-57",
       "barcodes": [],
-      "scraped_at": "2026-12-27 14:41"
+      "scraped_at": "2026-12-28 23:50"
     },
     {
       "store_id": "kravitz",

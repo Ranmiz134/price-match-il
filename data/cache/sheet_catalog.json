@@ -1,8 +1,8 @@
 {
   "store_id": "sheet_catalog",
   "store_name": "DJI / בנדא (Sheets)",
-  "last_ok_at": "2026-12-28T12:39:29.765589+00:00",
-  "count": 2016,
+  "last_ok_at": "2026-12-29T02:27:58.338790+00:00",
+  "count": 2018,
   "items": [
     {
       "id": "sheet:99999-959-03",
@@ -5423,9 +5423,9 @@
       "barcodes": [
         "0093573458675"
       ],
-      "our_price": 999.0,
+      "our_price": 799.0,
       "regular_price": null,
-      "is_on_sale": false,
+      "is_on_sale": true,
       "in_stock": true,
       "source_id": "benda_store",
       "source_name": "בנדא סטור",
@@ -7279,9 +7279,9 @@
       "barcodes": [
         "0093573897207"
       ],
-      "our_price": 2799.0,
+      "our_price": 2239.0,
       "regular_price": null,
-      "is_on_sale": false,
+      "is_on_sale": true,
       "in_stock": true,
       "source_id": "benda_store",
       "source_name": "בנדא סטור",
@@ -7298,9 +7298,9 @@
       "barcodes": [
         "0093573589980"
       ],
-      "our_price": 899.0,
+      "our_price": 719.0,
       "regular_price": null,
-      "is_on_sale": false,
+      "is_on_sale": true,
       "in_stock": true,
       "source_id": "benda_store",
       "source_name": "בנדא סטור",
@@ -7336,9 +7336,9 @@
       "barcodes": [
         "0093573060663"
       ],
-      "our_price": 949.0,
+      "our_price": 759.0,
       "regular_price": null,
-      "is_on_sale": false,
+      "is_on_sale": true,
       "in_stock": true,
       "source_id": "benda_store",
       "source_name": "בנדא סטור",
@@ -16152,9 +16152,9 @@
       "barcodes": [
         "0093573949531"
       ],
-      "our_price": 299.0,
+      "our_price": 239.0,
       "regular_price": null,
-      "is_on_sale": false,
+      "is_on_sale": true,
       "in_stock": true,
       "source_id": "benda_store",
       "source_name": "בנדא סטור",
@@ -18713,9 +18713,9 @@
       "barcodes": [
         "0093573272974"
       ],
-      "our_price": 1299.0,
+      "our_price": 1039.0,
       "regular_price": null,
-      "is_on_sale": false,
+      "is_on_sale": true,
       "in_stock": true,
       "source_id": "benda_store",
       "source_name": "בנדא סטור",
@@ -18770,9 +18770,9 @@
       "barcodes": [
         "0093573686290"
       ],
-      "our_price": 1349.0,
+      "our_price": 1079.0,
       "regular_price": null,
-      "is_on_sale": false,
+      "is_on_sale": true,
       "in_stock": true,
       "source_id": "benda_store",
       "source_name": "בנדא סטור",
@@ -36610,6 +36610,40 @@
       "source_id": "benda_store",
       "source_name": "בנדא סטור",
       "source_url": "https://www.bendastore.co.il/product/81000-011-13/",
+      "category": "",
+      "image_url": "",
+      "secondary_sources": []
+    },
+    {
+      "id": "sheet:90904-120-23",
+      "name": "כרטיס לכידת וידאו דגם Game Capture 4K S מבית ELGATO",
+      "brand": "Elgato",
+      "sku": "90904-120-23",
+      "barcodes": [],
+      "our_price": 899.0,
+      "regular_price": null,
+      "is_on_sale": false,
+      "in_stock": true,
+      "source_id": "benda_store",
+      "source_name": "בנדא סטור",
+      "source_url": "https://www.bendastore.co.il/product/90904-120-23/",
+      "category": "",
+      "image_url": "",
+      "secondary_sources": []
+    },
+    {
+      "id": "sheet:90903-011-67",
+      "name": "לבן – RAZER Kraken Kitty V3",
+      "brand": "Razer",
+      "sku": "90903-011-67",
+      "barcodes": [],
+      "our_price": 439.0,
+      "regular_price": null,
+      "is_on_sale": false,
+      "in_stock": true,
+      "source_id": "benda_store",
+      "source_name": "בנדא סטור",
+      "source_url": "https://www.razer.benda.co.il/product/90903-011-67/",
       "category": "",
       "image_url": "",
       "secondary_sources": []

@@ -1,7 +1,7 @@
 {
   "store_id": "sheet_dugit",
   "store_name": "Dugit",
-  "last_ok_at": "2026-12-28T12:39:30.018861+00:00",
+  "last_ok_at": "2026-12-29T02:27:58.591398+00:00",
   "count": 99,
   "items": [
     {
@@ -32,7 +32,7 @@
       "importer_text": "official",
       "sku": "99999-956-80",
       "barcodes": [],
-      "scraped_at": "2026-12-27 20:44"
+      "scraped_at": "2026-12-28 16:49"
     },
     {
       "store_id": "dugit",
@@ -242,7 +242,7 @@
       "importer_text": "official",
       "sku": "99999-601-03",
       "barcodes": [],
-      "scraped_at": "2026-12-27 22:44"
+      "scraped_at": "2026-12-29 02:52"
     },
     {
       "store_id": "dugit",
@@ -302,7 +302,7 @@
       "importer_text": "official",
       "sku": "99999-955-03",
       "barcodes": [],
-      "scraped_at": "2026-12-27 20:44"
+      "scraped_at": "2026-12-29 01:51"
     },
     {
       "store_id": "dugit",
@@ -317,7 +317,7 @@
       "importer_text": "official",
       "sku": "99999-955-04",
       "barcodes": [],
-      "scraped_at": "2026-12-12 02:20"
+      "scraped_at": "2026-12-29 00:51"
     },
     {
       "store_id": "dugit",
@@ -422,7 +422,7 @@
       "importer_text": "official",
       "sku": "77001-001-90",
       "barcodes": [],
-      "scraped_at": "2026-12-12 10:22"
+      "scraped_at": "2026-12-28 22:51"
     },
     {
       "store_id": "dugit",
@@ -437,7 +437,7 @@
       "importer_text": "official",
       "sku": "77001-002-02",
       "barcodes": [],
-      "scraped_at": "2026-12-12 07:21"
+      "scraped_at": "2026-12-28 18:50"
     },
     {
       "store_id": "dugit",
@@ -512,7 +512,7 @@
       "importer_text": "official",
       "sku": "77000-000-95",
       "barcodes": [],
-      "scraped_at": "2026-12-12 06:21"
+      "scraped_at": "2026-12-28 17:49"
     },
     {
       "store_id": "dugit",
@@ -572,7 +572,7 @@
       "importer_text": "official",
       "sku": "77001-001-89",
       "barcodes": [],
-      "scraped_at": "2026-12-12 02:20"
+      "scraped_at": "2026-12-29 02:52"
     },
     {
       "store_id": "dugit",
@@ -632,7 +632,7 @@
       "importer_text": "official",
       "sku": "99218-001-35",
       "barcodes": [],
-      "scraped_at": "2026-12-12 11:24"
+      "scraped_at": "2026-12-28 22:51"
     },
     {
       "store_id": "dugit",
@@ -737,7 +737,7 @@
       "importer_text": "official",
       "sku": "99999-958-41",
       "barcodes": [],
-      "scraped_at": "2026-12-28 08:50"
+      "scraped_at": "2026-12-28 14:48"
     },
     {
       "store_id": "dugit",
@@ -752,7 +752,7 @@
       "importer_text": "official",
       "sku": "99999-958-88",
       "barcodes": [],
-      "scraped_at": "2026-12-12 02:20"
+      "scraped_at": "2026-12-28 16:49"
     },
     {
       "store_id": "dugit",
@@ -767,7 +767,7 @@
       "importer_text": "official",
       "sku": "99999-958-89",
       "barcodes": [],
-      "scraped_at": "2026-12-12 02:20"
+      "scraped_at": "2026-12-28 17:49"
     },
     {
       "store_id": "dugit",
@@ -842,7 +842,7 @@
       "importer_text": "official",
       "sku": "99999-959-03",
       "barcodes": [],
-      "scraped_at": "2026-12-27 20:44"
+      "scraped_at": "2026-12-28 16:49"
     },
     {
       "store_id": "dugit",
@@ -872,7 +872,7 @@
       "importer_text": "official",
       "sku": "99999-958-67",
       "barcodes": [],
-      "scraped_at": "2026-12-12 02:20"
+      "scraped_at": "2026-12-28 20:50"
     },
     {
       "store_id": "dugit",
@@ -932,7 +932,7 @@
       "importer_text": "official",
       "sku": "99999-601-17",
       "barcodes": [],
-      "scraped_at": "2026-12-27 20:44"
+      "scraped_at": "2026-12-28 16:49"
     },
     {
       "store_id": "dugit",
@@ -1007,7 +1007,7 @@
       "importer_text": "official",
       "sku": "99999-955-05",
       "barcodes": [],
-      "scraped_at": "2026-12-28 08:50"
+      "scraped_at": "2026-12-28 14:48"
     },
     {
       "store_id": "dugit",
@@ -1037,7 +1037,7 @@
       "importer_text": "official",
       "sku": "99999-955-18",
       "barcodes": [],
-      "scraped_at": "2026-12-12 02:20"
+      "scraped_at": "2026-12-28 21:50"
     },
     {
       "store_id": "dugit",
@@ -1052,7 +1052,7 @@
       "importer_text": "official",
       "sku": "99999-601-15",
       "barcodes": [],
-      "scraped_at": "2026-12-12 02:20"
+      "scraped_at": "2026-12-28 21:50"
     },
     {
       "store_id": "dugit",
@@ -1082,7 +1082,7 @@
       "importer_text": "official",
       "sku": "99999-600-79",
       "barcodes": [],
-      "scraped_at": "2026-12-27 22:44"
+      "scraped_at": "2026-12-29 01:51"
     },
     {
       "store_id": "dugit",
@@ -1187,7 +1187,7 @@
       "importer_text": "official",
       "sku": "99999-958-45",
       "barcodes": [],
-      "scraped_at": "2026-12-12 02:20"
+      "scraped_at": "2026-12-28 18:50"
     },
     {
       "store_id": "dugit",
@@ -1195,14 +1195,14 @@
       "our_sku": "99999-954-01",
       "our_product_name": "DJI Osmo 360 Adventure Combo",
       "title": "DJI Osmo 360 Adventure Combo ערכת מצלמת אקסטרים",
-      "price": 1499.0,
+      "price": 2349.0,
       "url": "https://www.dugit.co.il/products/dji-osmo-360-adventure-combo",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "99999-954-01",
       "barcodes": [],
-      "scraped_at": "2026-12-12 11:24"
+      "scraped_at": "2026-12-28 17:49"
     },
     {
       "store_id": "dugit",
@@ -1232,7 +1232,7 @@
       "importer_text": "official",
       "sku": "99999-955-06",
       "barcodes": [],
-      "scraped_at": "2026-12-28 08:50"
+      "scraped_at": "2026-12-28 14:48"
     },
     {
       "store_id": "dugit",
@@ -1247,7 +1247,7 @@
       "importer_text": "official",
       "sku": "99999-955-11",
       "barcodes": [],
-      "scraped_at": "2026-12-12 02:20"
+      "scraped_at": "2026-12-28 20:50"
     },
     {
       "store_id": "dugit",
@@ -1367,7 +1367,7 @@
       "importer_text": "official",
       "sku": "99218-001-34",
       "barcodes": [],
-      "scraped_at": "2026-12-12 09:22"
+      "scraped_at": "2026-12-28 20:50"
     },
     {
       "store_id": "dugit",

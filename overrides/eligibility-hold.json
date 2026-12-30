@@ -1,11 +1,15 @@
 {
   "version": 2,
-  "updated": "2026-12-27",
+  "updated": "2026-12-30",
   "description": "Internal eligibility hold for specifically excluded offers. Offers on hold retain their Sheet rows but are omitted from comparisons.",
   "rules": [
     {
       "store": "ace",
       "reason": "ACE automated requests are paused indefinitely (2026-12-26). Offers from this chain are not current: hold them out of matching, best-price, ranking, gap and in-stock claims until an explicit restart."
+    },
+    {
+      "store": "bug",
+      "reason": "Bug automated requests are blocked (Cloudflare challenge since 2026-12-30 12:00). Offers from this chain are not current: hold them out of matching, best-price, ranking, gap and in-stock claims until an explicit restart. Sheet rows keep their last verified values for audit."
     }
   ],
   "ace_verified_urls": [],
@@ -65,6 +69,7 @@
     }
   ],
   "paused_stores": [
-    "ace"
+    "ace",
+    "bug"
   ]
 }

@@ -1,7 +1,7 @@
 {
   "store_id": "sheet_kravitz",
   "store_name": "Kravitz",
-  "last_ok_at": "2026-12-31T02:24:43.445861+00:00",
+  "last_ok_at": "2026-12-31T11:44:27.575352+00:00",
   "count": 185,
   "items": [
     {
@@ -17,7 +17,7 @@
       "importer_text": "official",
       "sku": "99999-958-66",
       "barcodes": [],
-      "scraped_at": "2026-12-28 15:49"
+      "scraped_at": "2026-12-31 09:08"
     },
     {
       "store_id": "kravitz",
@@ -32,7 +32,7 @@
       "importer_text": "official",
       "sku": "99999-955-18",
       "barcodes": [],
-      "scraped_at": "2026-12-28 15:49"
+      "scraped_at": "2026-12-31 10:08"
     },
     {
       "store_id": "kravitz",
@@ -47,7 +47,7 @@
       "importer_text": "official",
       "sku": "99999-955-17",
       "barcodes": [],
-      "scraped_at": "2026-12-28 15:49"
+      "scraped_at": "2026-12-31 10:08"
     },
     {
       "store_id": "kravitz",
@@ -242,7 +242,7 @@
       "importer_text": "official",
       "sku": "90903-005-50",
       "barcodes": [],
-      "scraped_at": "2026-12-30 15:02"
+      "scraped_at": "2026-12-31 13:08"
     },
     {
       "store_id": "kravitz",
@@ -497,7 +497,7 @@
       "importer_text": "official",
       "sku": "90904-100-57",
       "barcodes": [],
-      "scraped_at": "2026-12-30 14:02"
+      "scraped_at": "2026-12-31 13:08"
     },
     {
       "store_id": "kravitz",
@@ -512,7 +512,7 @@
       "importer_text": "official",
       "sku": "90904-100-56",
       "barcodes": [],
-      "scraped_at": "2026-12-30 15:02"
+      "scraped_at": "2026-12-31 13:08"
     },
     {
       "store_id": "kravitz",
@@ -572,7 +572,7 @@
       "importer_text": "official",
       "sku": "90909-125-94",
       "barcodes": [],
-      "scraped_at": "2026-12-30 15:02"
+      "scraped_at": "2026-12-31 13:08"
     },
     {
       "store_id": "kravitz",
@@ -602,7 +602,7 @@
       "importer_text": "official",
       "sku": "90909-112-90",
       "barcodes": [],
-      "scraped_at": "2026-12-29 04:53"
+      "scraped_at": "2026-12-31 09:08"
     },
     {
       "store_id": "kravitz",
@@ -617,7 +617,7 @@
       "importer_text": "official",
       "sku": "90909-124-67",
       "barcodes": [],
-      "scraped_at": "2026-12-30 15:02"
+      "scraped_at": "2026-12-31 13:08"
     },
     {
       "store_id": "kravitz",
@@ -632,7 +632,7 @@
       "importer_text": "official",
       "sku": "90909-121-85",
       "barcodes": [],
-      "scraped_at": "2026-12-30 15:02"
+      "scraped_at": "2026-12-31 13:08"
     },
     {
       "store_id": "kravitz",
@@ -662,7 +662,7 @@
       "importer_text": "official",
       "sku": "90909-103-14",
       "barcodes": [],
-      "scraped_at": "2026-12-30 14:02"
+      "scraped_at": "2026-12-31 11:08"
     },
     {
       "store_id": "kravitz",
@@ -692,7 +692,7 @@
       "importer_text": "official",
       "sku": "90909-125-17",
       "barcodes": [],
-      "scraped_at": "2026-12-30 14:02"
+      "scraped_at": "2026-12-31 11:08"
     },
     {
       "store_id": "kravitz",
@@ -1007,7 +1007,7 @@
       "importer_text": "official",
       "sku": "90905-003-03",
       "barcodes": [],
-      "scraped_at": "2026-12-20 20:47"
+      "scraped_at": "2026-12-31 06:07"
     },
     {
       "store_id": "kravitz",
@@ -1067,7 +1067,7 @@
       "importer_text": "official",
       "sku": "90905-500-01",
       "barcodes": [],
-      "scraped_at": "2026-12-21 13:52"
+      "scraped_at": "2026-12-31 06:07"
     },
     {
       "store_id": "kravitz",
@@ -1187,7 +1187,7 @@
       "importer_text": "official",
       "sku": "90903-001-53",
       "barcodes": [],
-      "scraped_at": "2026-12-30 15:02"
+      "scraped_at": "2026-12-31 13:08"
     },
     {
       "store_id": "kravitz",
@@ -1277,7 +1277,7 @@
       "importer_text": "official",
       "sku": "90905-003-08",
       "barcodes": [],
-      "scraped_at": "2026-12-21 05:49"
+      "scraped_at": "2026-12-31 06:07"
     },
     {
       "store_id": "kravitz",
@@ -1367,7 +1367,7 @@
       "importer_text": "official",
       "sku": "90905-801-67",
       "barcodes": [],
-      "scraped_at": "2026-12-30 22:04"
+      "scraped_at": "2026-12-31 11:08"
     },
     {
       "store_id": "kravitz",
@@ -1397,7 +1397,7 @@
       "importer_text": "official",
       "sku": "90905-003-07",
       "barcodes": [],
-      "scraped_at": "2026-12-21 13:52"
+      "scraped_at": "2026-12-31 06:07"
     },
     {
       "store_id": "kravitz",
@@ -1412,7 +1412,7 @@
       "importer_text": "official",
       "sku": "90905-802-12",
       "barcodes": [],
-      "scraped_at": "2026-12-22 05:56"
+      "scraped_at": "2026-12-31 05:07"
     },
     {
       "store_id": "kravitz",
@@ -1427,7 +1427,7 @@
       "importer_text": "official",
       "sku": "90905-005-05",
       "barcodes": [],
-      "scraped_at": "2026-12-22 05:56"
+      "scraped_at": "2026-12-31 05:07"
     },
     {
       "store_id": "kravitz",
@@ -1457,7 +1457,7 @@
       "importer_text": "official",
       "sku": "90905-802-10",
       "barcodes": [],
-      "scraped_at": "2026-12-30 22:04"
+      "scraped_at": "2026-12-31 11:08"
     },
     {
       "store_id": "kravitz",
@@ -1472,7 +1472,7 @@
       "importer_text": "official",
       "sku": "90905-700-01",
       "barcodes": [],
-      "scraped_at": "2026-12-21 21:54"
+      "scraped_at": "2026-12-31 05:07"
     },
     {
       "store_id": "kravitz",
@@ -1487,7 +1487,7 @@
       "importer_text": "official",
       "sku": "90905-700-02",
       "barcodes": [],
-      "scraped_at": "2026-12-24T22:23:20.755999+02:00"
+      "scraped_at": "2026-12-31 05:07"
     },
     {
       "store_id": "kravitz",
@@ -1577,7 +1577,7 @@
       "importer_text": "official",
       "sku": "90905-801-64",
       "barcodes": [],
-      "scraped_at": "2026-12-30 23:05"
+      "scraped_at": "2026-12-31 07:07"
     },
     {
       "store_id": "kravitz",
@@ -1592,7 +1592,7 @@
       "importer_text": "official",
       "sku": "90905-801-65",
       "barcodes": [],
-      "scraped_at": "2026-12-30 23:05"
+      "scraped_at": "2026-12-31 07:07"
     },
     {
       "store_id": "kravitz",
@@ -1607,7 +1607,7 @@
       "importer_text": "official",
       "sku": "90905-005-02",
       "barcodes": [],
-      "scraped_at": "2026-12-30 23:05"
+      "scraped_at": "2026-12-31 05:07"
     },
     {
       "store_id": "kravitz",
@@ -1645,14 +1645,14 @@
       "our_sku": "90905-801-83",
       "our_product_name": "בקר גיימינג אלחוטי ל-Nintendo Switch 2 דגם Afterglow Wave Wireless Controller בצבע כחול מבית Turtle Beach",
       "title": "בקר גיימינג אלחוטי TB Afterglow Wave NS2",
-      "price": 259.0,
+      "price": 219.0,
       "url": "https://www.kravitz.co.il/products/%D7%91%D7%A7%D7%A8-%D7%90%D7%9C%D7%97%D7%95%D7%98%D7%99-%D7%9B%D7%97%D7%95%D7%9C-tb-afterglow-wave-ns2",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "90905-801-83",
       "barcodes": [],
-      "scraped_at": "2026-11-23 09:39"
+      "scraped_at": "2026-12-31 07:07"
     },
     {
       "store_id": "kravitz",
@@ -1667,7 +1667,7 @@
       "importer_text": "official",
       "sku": "90905-801-85",
       "barcodes": [],
-      "scraped_at": "2026-12-31 02:06"
+      "scraped_at": "2026-12-31 06:07"
     },
     {
       "store_id": "kravitz",
@@ -1682,7 +1682,7 @@
       "importer_text": "official",
       "sku": "90905-801-84",
       "barcodes": [],
-      "scraped_at": "2026-12-31 02:06"
+      "scraped_at": "2026-12-31 06:07"
     },
     {
       "store_id": "kravitz",
@@ -1750,14 +1750,14 @@
       "our_sku": "90905-003-13",
       "our_product_name": "עכבר גיימינג חוטי Turtle Beach Pure SEL שחור – סופר־קל, מדויק ומואר",
       "title": "עכבר גיימינג חוטי Turtle Beach PURE Sel Ultra light",
-      "price": 159.0,
+      "price": 99.0,
       "url": "https://www.kravitz.co.il/products/%D7%A2%D7%9B%D7%91%D7%A8-%D7%92%D7%99%D7%99%D7%9E%D7%99%D7%A0%D7%92-%D7%97%D7%95%D7%98%D7%99-turtle-beach-pure-sel-ultra-light",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "90905-003-13",
       "barcodes": [],
-      "scraped_at": "2026-11-23 09:41"
+      "scraped_at": "2026-12-31 09:08"
     },
     {
       "store_id": "kravitz",
@@ -1802,7 +1802,7 @@
       "importer_text": "official",
       "sku": "90905-801-91",
       "barcodes": [],
-      "scraped_at": "2026-12-31 01:06"
+      "scraped_at": "2026-12-31 07:07"
     },
     {
       "store_id": "kravitz",
@@ -1862,7 +1862,7 @@
       "importer_text": "official",
       "sku": "90905-801-73",
       "barcodes": [],
-      "scraped_at": "2026-12-31 01:06"
+      "scraped_at": "2026-12-31 07:07"
     },
     {
       "store_id": "kravitz",
@@ -2057,7 +2057,7 @@
       "importer_text": "official",
       "sku": "90905-801-90",
       "barcodes": [],
-      "scraped_at": "2026-12-31 03:06"
+      "scraped_at": "2026-12-31 07:07"
     },
     {
       "store_id": "kravitz",
@@ -2147,7 +2147,7 @@
       "importer_text": "official",
       "sku": "90905-801-27",
       "barcodes": [],
-      "scraped_at": "2026-11-23 10:34"
+      "scraped_at": "2026-12-31 08:07"
     },
     {
       "store_id": "kravitz",
@@ -2155,14 +2155,14 @@
       "our_sku": "90905-005-01",
       "our_product_name": "מקלדת גיימינג מכנית קומפקטית Turtle Beach Vulcan TKL",
       "title": "מקלדת גיימינג חוטית מכנית קצרה Turtle Beach Vulkan TKL RED-S",
-      "price": 499.0,
+      "price": 389.0,
       "url": "https://www.kravitz.co.il/products/tb-vulcan-tkl-red-s",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "90905-005-01",
       "barcodes": [],
-      "scraped_at": "2026-11-23 10:35"
+      "scraped_at": "2026-12-31 05:07"
     },
     {
       "store_id": "kravitz",
@@ -2170,14 +2170,14 @@
       "our_sku": "90905-802-11",
       "our_product_name": "מקלדת גיימינג אלחוטית דגם Vulcan II Mini Air מבית Turtle Beach",
       "title": "מקלדת מיני אלחוטית Turtle Beach Vulcan II Mini Air שחור",
-      "price": 649.0,
+      "price": 499.0,
       "url": "https://www.kravitz.co.il/products/%D7%9E%D7%A7%D7%9C%D7%93%D7%AA-%D7%A9%D7%97%D7%95%D7%A8%D7%94-%D7%9E%D7%99%D7%A0%D7%99-%D7%90%D7%9C%D7%97%D7%95%D7%98%D7%99%D7%AA-tb-vulcan-ii-mini-air",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "90905-802-11",
       "barcodes": [],
-      "scraped_at": "2026-11-23 10:35"
+      "scraped_at": "2026-12-31 05:07"
     },
     {
       "store_id": "kravitz",
@@ -2185,14 +2185,14 @@
       "our_sku": "90905-801-60",
       "our_product_name": "מקלדת גיימינג דגם Vulcan II TKL מבית Turtle Beach",
       "title": "מקלדת גיימינג חוטית מכנית Turtle Beach Vulcan Ii TKL",
-      "price": 399.0,
+      "price": 319.0,
       "url": "https://www.kravitz.co.il/products/%D7%9E%D7%A7%D7%9C%D7%93%D7%AA-%D7%92%D7%99%D7%99%D7%9E%D7%99%D7%A0%D7%92-%D7%97%D7%95%D7%98%D7%99%D7%AA-%D7%9E%D7%9B%D7%A0%D7%99%D7%AA-turtle-beach-vulcan-ii-tkl",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "90905-801-60",
       "barcodes": [],
-      "scraped_at": "2026-11-23 10:36"
+      "scraped_at": "2026-12-31 06:07"
     },
     {
       "store_id": "kravitz",
@@ -2200,14 +2200,14 @@
       "our_sku": "90905-003-04",
       "our_product_name": "עכבר גיימינג אלחוטי Turtle Beach Pure Air לבן",
       "title": "עכבר גיימינג אלחוטי Turtle Beach Pure Air",
-      "price": 399.0,
+      "price": 249.0,
       "url": "https://www.kravitz.co.il/products/%D7%A2%D7%9B%D7%91%D7%A8-%D7%92%D7%99%D7%99%D7%9E%D7%99%D7%A0%D7%92-%D7%90%D7%9C%D7%97%D7%95%D7%98%D7%99-turtle-beach-pure-air?variant=51414264086824",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "90905-003-04",
       "barcodes": [],
-      "scraped_at": "2026-11-23 10:38"
+      "scraped_at": "2026-12-31 06:07"
     },
     {
       "store_id": "kravitz",
@@ -2222,7 +2222,7 @@
       "importer_text": "official",
       "sku": "30212-002-22",
       "barcodes": [],
-      "scraped_at": "2026-12-30 13:01"
+      "scraped_at": "2026-12-31 11:08"
     },
     {
       "store_id": "kravitz",
@@ -2252,7 +2252,7 @@
       "importer_text": "official",
       "sku": "30212-002-06",
       "barcodes": [],
-      "scraped_at": "2026-12-30 13:01"
+      "scraped_at": "2026-12-31 10:08"
     },
     {
       "store_id": "kravitz",
@@ -2282,7 +2282,7 @@
       "importer_text": "official",
       "sku": "30212-002-15",
       "barcodes": [],
-      "scraped_at": "2026-12-30 15:02"
+      "scraped_at": "2026-12-31 13:08"
     },
     {
       "store_id": "kravitz",
@@ -2297,7 +2297,7 @@
       "importer_text": "official",
       "sku": "30212-002-13",
       "barcodes": [],
-      "scraped_at": "2026-12-30 13:01"
+      "scraped_at": "2026-12-31 09:08"
     },
     {
       "store_id": "kravitz",
@@ -2312,7 +2312,7 @@
       "importer_text": "official",
       "sku": "30212-002-02",
       "barcodes": [],
-      "scraped_at": "2026-12-30 14:02"
+      "scraped_at": "2026-12-31 11:08"
     },
     {
       "store_id": "kravitz",
@@ -2327,7 +2327,7 @@
       "importer_text": "official",
       "sku": "30212-002-03",
       "barcodes": [],
-      "scraped_at": "2026-12-30 14:02"
+      "scraped_at": "2026-12-31 11:08"
     },
     {
       "store_id": "kravitz",
@@ -2342,7 +2342,7 @@
       "importer_text": "official",
       "sku": "30212-002-05",
       "barcodes": [],
-      "scraped_at": "2026-12-30 14:02"
+      "scraped_at": "2026-12-31 11:08"
     },
     {
       "store_id": "kravitz",
@@ -2357,7 +2357,7 @@
       "importer_text": "official",
       "sku": "30212-002-28",
       "barcodes": [],
-      "scraped_at": "2026-12-30 13:01"
+      "scraped_at": "2026-12-31 10:08"
     },
     {
       "store_id": "kravitz",
@@ -2395,14 +2395,14 @@
       "our_sku": "99914-014-17",
       "our_product_name": "רינג לייט מקצועי בקוטר 54 ס״מ MSSL21 מבית Miracase",
       "title": "רינגלייט מקצועי 21 אינץ' Miracase MSSL21 55W",
-      "price": 239.2,
+      "price": 179.4,
       "url": "https://www.kravitz.co.il/products/%D7%A8%D7%99%D7%A0%D7%92%D7%9C%D7%99%D7%99%D7%98-%D7%9E%D7%A7%D7%A6%D7%95%D7%A2%D7%99-21-%D7%90%D7%99%D7%A0%D7%A5-miracase-mssl21-55w?variant=51633455989032",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "99914-014-17",
       "barcodes": [],
-      "scraped_at": "2026-11-23 14:54"
+      "scraped_at": "2026-12-31 08:07"
     },
     {
       "store_id": "kravitz",
@@ -2410,14 +2410,14 @@
       "our_sku": "99914-014-16",
       "our_product_name": "רינגלייט מקצועי 18 אינץ' MIR MSSL18 45W",
       "title": "רינגלייט מקצועי 18 אינץ' Miracase MSSL18 45W",
-      "price": 199.2,
+      "price": 149.4,
       "url": "https://www.kravitz.co.il/products/%D7%A8%D7%99%D7%A0%D7%92%D7%9C%D7%99%D7%99%D7%98-%D7%9E%D7%A7%D7%A6%D7%95%D7%A2%D7%99-18-%D7%90%D7%99%D7%A0%D7%A5-miracase-mssl18-45w?variant=51633389044008",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "99914-014-16",
       "barcodes": [],
-      "scraped_at": "2026-11-23 14:54"
+      "scraped_at": "2026-12-31 08:07"
     },
     {
       "store_id": "kravitz",
@@ -2425,14 +2425,14 @@
       "our_sku": "99317-000-64",
       "our_product_name": "סוללת גיבוי MPB10PD45WRC מבית Miracase",
       "title": "סוללת גיבוי דגם MPB10PD45WRC Miracase",
-      "price": 199.2,
+      "price": 249.0,
       "url": "https://www.kravitz.co.il/products/%D7%A1%D7%95%D7%9C%D7%9C%D7%AA-%D7%92%D7%99%D7%91%D7%95%D7%99-%D7%93%D7%92%D7%9D-mpb10pd45wrc-%D7%9E%D7%91%D7%99%D7%AA-miracase?variant=51742589190440",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "99317-000-64",
       "barcodes": [],
-      "scraped_at": "2026-11-23 14:54"
+      "scraped_at": "2026-12-31 08:07"
     },
     {
       "store_id": "kravitz",
@@ -2440,14 +2440,14 @@
       "our_sku": "99317-000-65",
       "our_product_name": "סוללת טעינה  MWPB45W QI2.2 10000 אפור כהה MIR",
       "title": "סוללת טעינה מגנטית דגם MWPB45W Miracase אפור כהה",
-      "price": 223.2,
+      "price": 279.0,
       "url": "https://www.kravitz.co.il/products/%D7%A1%D7%95%D7%9C%D7%9C%D7%AA-%D7%98%D7%A2%D7%99%D7%A0%D7%94-%D7%9E%D7%92%D7%A0%D7%98%D7%99%D7%AA-%D7%91%D7%A6%D7%91%D7%A2-%D7%90%D7%A4%D7%95%D7%A8-%D7%9B%D7%94%D7%94-%D7%93%D7%92%D7%9D-mwpb45w-%D7%9E%D7%91%D7%99%D7%AA-miracase?variant=51742570774824",
       "in_stock": false,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "99317-000-65",
       "barcodes": [],
-      "scraped_at": "2026-11-23 14:55"
+      "scraped_at": "2026-12-31 08:07"
     },
     {
       "store_id": "kravitz",
@@ -2455,14 +2455,14 @@
       "our_sku": "81000-001-27",
       "our_product_name": "מסך גלילה מכני למקרן LUMI ESBB112",
       "title": "מסך גלילה להקרנה Lumi ESBB112",
-      "price": 304.0,
+      "price": 380.0,
       "url": "https://www.kravitz.co.il/products/%D7%9E%D7%A1%D7%9A-%D7%92%D7%9C%D7%99%D7%9C%D7%94-%D7%9C%D7%94%D7%A7%D7%A8%D7%A0%D7%94lumi-esbb96",
       "in_stock": false,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "81000-001-27",
       "barcodes": [],
-      "scraped_at": "2026-11-23 19:55"
+      "scraped_at": "2026-12-31 12:08"
     },
     {
       "store_id": "kravitz",
@@ -2485,14 +2485,14 @@
       "our_sku": "90902-807-49",
       "our_product_name": "שולחן גיימינג בצורת GMD09-2 L מבית LUMI",
       "title": "שולחן גיימינג בצורת - LUMI GMD09-2 L",
-      "price": 449.0,
+      "price": 749.0,
       "url": "https://www.kravitz.co.il/products/%D7%A9%D7%95%D7%9C%D7%97%D7%9F-%D7%92%D7%99%D7%99%D7%9E%D7%99%D7%A0%D7%92-%D7%91%D7%A6%D7%95%D7%A8%D7%AA-lumi-gmd09-2-l",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "90902-807-49",
       "barcodes": [],
-      "scraped_at": "2026-11-23 19:55"
+      "scraped_at": "2026-12-31 12:08"
     },
     {
       "store_id": "kravitz",
@@ -2502,12 +2502,12 @@
       "title": "שולחן גיימינג עם גובה צג - LUMI GMD10-1D",
       "price": 649.0,
       "url": "https://www.kravitz.co.il/products/%D7%A9%D7%95%D7%9C%D7%97%D7%9F-%D7%92%D7%99%D7%99%D7%9E%D7%99%D7%A0%D7%92-%D7%A2%D7%9D-%D7%92%D7%95%D7%91%D7%94-%D7%A6%D7%92-lumi-gmd10-1d",
-      "in_stock": true,
+      "in_stock": false,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "90902-807-48",
       "barcodes": [],
-      "scraped_at": "2026-11-23 19:55"
+      "scraped_at": "2026-12-31 12:08"
     },
     {
       "store_id": "kravitz",
@@ -2515,14 +2515,14 @@
       "our_sku": "90902-807-51",
       "our_product_name": "שולחן גיימינג RGB 140 Lumi spaceXL",
       "title": "שולחן גיימינג מקצועי - LUMI GMD08-2 RGB",
-      "price": 449.0,
+      "price": 849.0,
       "url": "https://www.kravitz.co.il/products/%D7%A9%D7%95%D7%9C%D7%97%D7%9F-%D7%92%D7%99%D7%99%D7%9E%D7%99%D7%A0%D7%92-%D7%9E%D7%A7%D7%A6%D7%95%D7%A2%D7%99-lumi-gmd08-2-rgb",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "90902-807-51",
       "barcodes": [],
-      "scraped_at": "2026-11-23 20:16"
+      "scraped_at": "2026-12-31 12:08"
     },
     {
       "store_id": "kravitz",
@@ -2612,7 +2612,7 @@
       "importer_text": "unverified",
       "sku": "99999-958-45",
       "barcodes": [],
-      "scraped_at": "2026-12-28 15:49"
+      "scraped_at": "2026-12-31 09:08"
     },
     {
       "store_id": "kravitz",
@@ -2627,7 +2627,7 @@
       "importer_text": "official",
       "sku": "91000-002-16",
       "barcodes": [],
-      "scraped_at": "2026-12-30 13:01"
+      "scraped_at": "2026-12-31 10:08"
     },
     {
       "store_id": "kravitz",
@@ -2702,7 +2702,7 @@
       "importer_text": "official",
       "sku": "30212-002-07",
       "barcodes": [],
-      "scraped_at": "2026-12-30 13:01"
+      "scraped_at": "2026-12-31 10:08"
     },
     {
       "store_id": "kravitz",
@@ -2717,7 +2717,7 @@
       "importer_text": "official",
       "sku": "30212-002-27",
       "barcodes": [],
-      "scraped_at": "2026-12-30 14:02"
+      "scraped_at": "2026-12-31 10:08"
     },
     {
       "store_id": "kravitz",
@@ -2732,7 +2732,7 @@
       "importer_text": "official",
       "sku": "30212-002-34",
       "barcodes": [],
-      "scraped_at": "2026-12-30 13:01"
+      "scraped_at": "2026-12-31 10:08"
     },
     {
       "store_id": "kravitz",

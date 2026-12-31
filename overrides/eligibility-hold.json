@@ -1,75 +1,100 @@
 {
-  "version": 2,
-  "updated": "2026-12-30",
-  "description": "Internal eligibility hold for specifically excluded offers. Offers on hold retain their Sheet rows but are omitted from comparisons.",
-  "rules": [
-    {
-      "store": "ace",
-      "reason": "ACE automated requests are paused indefinitely (2026-12-26). Offers from this chain are not current: hold them out of matching, best-price, ranking, gap and in-stock claims until an explicit restart."
-    },
-    {
-      "store": "bug",
-      "reason": "Bug automated requests are blocked (Cloudflare challenge since 2026-12-30 12:00). Offers from this chain are not current: hold them out of matching, best-price, ranking, gap and in-stock claims until an explicit restart. Sheet rows keep their last verified values for audit."
-    }
-  ],
-  "ace_verified_urls": [],
-  "held_urls": [
-    {
-      "store": "kravitz",
-      "url": "https://www.kravitz.co.il/products/%D7%A9%D7%A2%D7%95%D7%9F-%D7%97%D7%9B%D7%9D-polar-grit-x2-pro-s-l-%D7%9B%D7%95%D7%9C%D7%9C-gps?variant=49752687640872"
-    },
-    {
-      "store": "bug",
-      "url": "https://www.bug.co.il/brand/benda/brc710/white"
-    },
-    {
-      "store": "bug",
-      "url": "https://www.bug.co.il/brand/mira/p/140"
-    },
-    {
-      "store": "bug",
-      "url": "https://www.bug.co.il/brand/miracase/black/mcb450"
-    },
-    {
-      "store": "ace",
-      "url": "https://www.ace.co.il/4498883"
-    },
-    {
-      "store": "ace",
-      "url": "https://www.ace.co.il/4498882"
-    },
-    {
-      "store": "bug",
-      "url": "https://www.bug.co.il/brand/philips/24b2n2200",
-      "our_sku": "36208-241-24"
-    },
-    {
-      "store": "bug",
-      "url": "https://www.bug.co.il/brand/elgato/controller/keyboard/steam/deck/neo",
-      "our_sku": "90904-120-21"
-    },
-    {
-      "store": "bug",
-      "url": "https://www.bug.co.il/brand/aoc/27/c27g42e"
-    },
-    {
-      "store": "ace",
-      "url": "https://www.ace.co.il/4498880",
-      "our_sku": "30212-002-18"
-    },
-    {
-      "store": "bug",
-      "url": "https://www.bug.co.il/brand/miracase/mwms200/black/grey",
-      "our_sku": "91000-002-10"
-    },
-    {
-      "store": "kravitz",
-      "url": "https://www.kravitz.co.il/products/%D7%9B%D7%A1%D7%90-%D7%9E%D7%A2%D7%91%D7%93%D7%94-lumi-%D7%A9%D7%97%D7%95%D7%A8?variant=48875493884200",
-      "our_sku": "90902-807-16"
-    }
-  ],
-  "paused_stores": [
-    "ace",
-    "bug"
-  ]
+ "version": 2,
+ "updated": "2026-12-31",
+ "description": "Internal eligibility hold for specifically excluded offers. Offers on hold retain their Sheet rows but are omitted from comparisons.",
+ "rules": [
+  {
+   "store": "ace",
+   "reason": "ACE automated requests are paused indefinitely (2026-12-26). Offers from this chain are not current: hold them out of matching, best-price, ranking, gap and in-stock claims until an explicit restart."
+  },
+  {
+   "store": "bug",
+   "reason": "Bug automated requests are blocked (Cloudflare challenge since 2026-12-30 12:00). Offers from this chain are not current: hold them out of matching, best-price, ranking, gap and in-stock claims until an explicit restart. Sheet rows keep their last verified values for audit."
+  }
+ ],
+ "ace_verified_urls": [],
+ "held_urls": [
+  {
+   "store": "kravitz",
+   "url": "https://www.kravitz.co.il/products/%D7%A9%D7%A2%D7%95%D7%9F-%D7%97%D7%9B%D7%9D-polar-grit-x2-pro-s-l-%D7%9B%D7%95%D7%9C%D7%9C-gps?variant=49752687640872"
+  },
+  {
+   "store": "bug",
+   "url": "https://www.bug.co.il/brand/benda/brc710/white"
+  },
+  {
+   "store": "bug",
+   "url": "https://www.bug.co.il/brand/mira/p/140"
+  },
+  {
+   "store": "bug",
+   "url": "https://www.bug.co.il/brand/miracase/black/mcb450"
+  },
+  {
+   "store": "ace",
+   "url": "https://www.ace.co.il/4498883"
+  },
+  {
+   "store": "ace",
+   "url": "https://www.ace.co.il/4498882"
+  },
+  {
+   "store": "bug",
+   "url": "https://www.bug.co.il/brand/philips/24b2n2200",
+   "our_sku": "36208-241-24"
+  },
+  {
+   "store": "bug",
+   "url": "https://www.bug.co.il/brand/elgato/controller/keyboard/steam/deck/neo",
+   "our_sku": "90904-120-21"
+  },
+  {
+   "store": "bug",
+   "url": "https://www.bug.co.il/brand/aoc/27/c27g42e"
+  },
+  {
+   "store": "ace",
+   "url": "https://www.ace.co.il/4498880",
+   "our_sku": "30212-002-18"
+  },
+  {
+   "store": "bug",
+   "url": "https://www.bug.co.il/brand/miracase/mwms200/black/grey",
+   "our_sku": "91000-002-10"
+  },
+  {
+   "store": "kravitz",
+   "url": "https://www.kravitz.co.il/products/%D7%9B%D7%A1%D7%90-%D7%9E%D7%A2%D7%91%D7%93%D7%94-lumi-%D7%A9%D7%97%D7%95%D7%A8?variant=48875493884200",
+   "our_sku": "90902-807-16"
+  },
+  {
+   "store": "kravitz",
+   "url": "https://www.kravitz.co.il/products/mf833u1-usb-zte?variant=51352319230248",
+   "our_sku": "99369-833-00"
+  },
+  {
+   "store": "kravitz",
+   "url": "https://www.kravitz.co.il/products/%D7%9E%D7%98%D7%A2%D7%9F-%D7%A7%D7%99%D7%A8-6-%D7%99%D7%A6%D7%99%D7%90%D7%95%D7%AA-gan-140w-%D7%95%D7%9E%D7%AA%D7%90%D7%99%D7%9D-miracase?variant=51738901512488",
+   "our_sku": "99702-001-59"
+  },
+  {
+   "store": "kravitz",
+   "url": "https://www.kravitz.co.il/products/%D7%9E%D7%98%D7%A2%D7%9F-%D7%A7%D7%99%D7%A8-65w-%D7%90%D7%95%D7%A0%D7%99%D7%91%D7%A8%D7%A1%D7%9C%D7%99-%D7%9E%D7%AA%D7%90%D7%99%D7%9D-miracase?variant=51738911310120",
+   "our_sku": "99702-001-52"
+  },
+  {
+   "store": "kravitz",
+   "url": "https://www.kravitz.co.il/products/%D7%90%D7%95%D7%96%D7%A0%D7%99%D7%95%D7%AA-%D7%92%D7%99%D7%99%D7%9E%D7%99%D7%A0%D7%92-%D7%97%D7%95%D7%98%D7%99%D7%95%D7%AA-turtle-beach-recon-70-%D7%99%D7%A8%D7%95%D7%A7-%D7%94%D7%A1%D7%95%D7%95%D7%90%D7%94",
+   "our_sku": "90905-645-50"
+  },
+  {
+   "store": "kravitz",
+   "url": "https://www.kravitz.co.il/products/%D7%90%D7%95%D7%96%D7%A0%D7%99%D7%95%D7%AA-%D7%92%D7%99%D7%99%D7%9E%D7%99%D7%A0%D7%92-turtle-beach-recon-70p-%D7%9C%D7%91%D7%9F",
+   "our_sku": "90905-300-11"
+  }
+ ],
+ "paused_stores": [
+  "ace",
+  "bug"
+ ]
 }

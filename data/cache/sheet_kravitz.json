@@ -1,7 +1,7 @@
 {
   "store_id": "sheet_kravitz",
   "store_name": "Kravitz",
-  "last_ok_at": "2026-12-30T15:16:28.788010+00:00",
+  "last_ok_at": "2026-12-31T02:24:43.445861+00:00",
   "count": 185,
   "items": [
     {
@@ -177,12 +177,12 @@
       "title": "סוללת הרחבה Bluetti B230",
       "price": 6990.0,
       "url": "https://www.kravitz.co.il/products/%D7%A1%D7%95%D7%9C%D7%9C%D7%AA-%D7%94%D7%A8%D7%97%D7%91%D7%94-bluetti-b230?variant=47567215493416",
-      "in_stock": true,
+      "in_stock": false,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "99226-000-11",
       "barcodes": [],
-      "scraped_at": "2026-11-22 13:21"
+      "scraped_at": "2026-12-30 20:03"
     },
     {
       "store_id": "kravitz",
@@ -332,7 +332,7 @@
       "importer_text": "official",
       "sku": "90903-001-44",
       "barcodes": [],
-      "scraped_at": "2026-12-29 07:53"
+      "scraped_at": "2026-12-30 18:02"
     },
     {
       "store_id": "kravitz",
@@ -377,7 +377,7 @@
       "importer_text": "official",
       "sku": "90903-005-43",
       "barcodes": [],
-      "scraped_at": "2026-12-27 21:44"
+      "scraped_at": "2026-12-30 18:02"
     },
     {
       "store_id": "kravitz",
@@ -407,7 +407,7 @@
       "importer_text": "official",
       "sku": "90903-005-27",
       "barcodes": [],
-      "scraped_at": "2026-12-28 07:46"
+      "scraped_at": "2026-12-30 19:03"
     },
     {
       "store_id": "kravitz",
@@ -422,7 +422,7 @@
       "importer_text": "official",
       "sku": "90903-004-19",
       "barcodes": [],
-      "scraped_at": "2026-11-22 11:21"
+      "scraped_at": "2026-12-30 20:03"
     },
     {
       "store_id": "kravitz",
@@ -437,7 +437,7 @@
       "importer_text": "official",
       "sku": "90903-006-22",
       "barcodes": [],
-      "scraped_at": "2026-12-27 21:44"
+      "scraped_at": "2026-12-30 18:02"
     },
     {
       "store_id": "kravitz",
@@ -587,7 +587,7 @@
       "importer_text": "official",
       "sku": "90909-129-45",
       "barcodes": [],
-      "scraped_at": "2026-11-22T11:35:04.158868+02:00"
+      "scraped_at": "2026-12-30 20:03"
     },
     {
       "store_id": "kravitz",
@@ -647,7 +647,7 @@
       "importer_text": "official",
       "sku": "90909-118-71",
       "barcodes": [],
-      "scraped_at": "2026-12-29 05:53"
+      "scraped_at": "2026-12-30 19:03"
     },
     {
       "store_id": "kravitz",
@@ -670,14 +670,14 @@
       "our_sku": "90909-110-82",
       "our_product_name": "מכונת חיתוך מתקדמת MAKER 4 מבית CRICUT",
       "title": "מכונת חיתוך Cricut Maker 4",
-      "price": 1819.3,
+      "price": 2079.2,
       "url": "https://www.kravitz.co.il/products/%D7%9E%D7%9B%D7%95%D7%A0%D7%AA-%D7%97%D7%99%D7%AA%D7%95%D7%9A-cricut-maker-4",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "90909-110-82",
       "barcodes": [],
-      "scraped_at": "2026-11-22T11:35:05.402433+02:00"
+      "scraped_at": "2026-12-30 20:03"
     },
     {
       "store_id": "kravitz",
@@ -872,7 +872,7 @@
       "importer_text": "official",
       "sku": "90903-011-46",
       "barcodes": [],
-      "scraped_at": "2026-12-27 21:44"
+      "scraped_at": "2026-12-30 18:02"
     },
     {
       "store_id": "kravitz",
@@ -1022,7 +1022,7 @@
       "importer_text": "unverified",
       "sku": "90905-004-01",
       "barcodes": [],
-      "scraped_at": "2026-11-23 08:08"
+      "scraped_at": "2026-12-30 21:04"
     },
     {
       "store_id": "kravitz",
@@ -1037,7 +1037,7 @@
       "importer_text": "unverified",
       "sku": "90905-004-02",
       "barcodes": [],
-      "scraped_at": "2026-11-23 08:08"
+      "scraped_at": "2026-12-30 21:04"
     },
     {
       "store_id": "kravitz",
@@ -1052,7 +1052,7 @@
       "importer_text": "unverified",
       "sku": "90905-004-03",
       "barcodes": [],
-      "scraped_at": "2026-11-23 08:09"
+      "scraped_at": "2026-12-30 21:04"
     },
     {
       "store_id": "kravitz",
@@ -1157,7 +1157,7 @@
       "importer_text": "official",
       "sku": "81000-011-03",
       "barcodes": [],
-      "scraped_at": "2026-12-28 07:46"
+      "scraped_at": "2026-12-30 18:02"
     },
     {
       "store_id": "kravitz",
@@ -1172,7 +1172,7 @@
       "importer_text": "official",
       "sku": "81000-011-04",
       "barcodes": [],
-      "scraped_at": "2026-12-28 07:46"
+      "scraped_at": "2026-12-30 18:02"
     },
     {
       "store_id": "kravitz",
@@ -1202,7 +1202,7 @@
       "importer_text": "official",
       "sku": "90905-801-28",
       "barcodes": [],
-      "scraped_at": "2026-11-23 08:13"
+      "scraped_at": "2026-12-30 21:04"
     },
     {
       "store_id": "kravitz",
@@ -1217,7 +1217,7 @@
       "importer_text": "official",
       "sku": "90905-801-39",
       "barcodes": [],
-      "scraped_at": "2026-11-23 08:13"
+      "scraped_at": "2026-12-30 22:04"
     },
     {
       "store_id": "kravitz",
@@ -1262,7 +1262,7 @@
       "importer_text": "official",
       "sku": "90905-004-04",
       "barcodes": [],
-      "scraped_at": "2026-11-23 08:14"
+      "scraped_at": "2026-12-30 22:04"
     },
     {
       "store_id": "kravitz",
@@ -1337,7 +1337,7 @@
       "importer_text": "unverified",
       "sku": "90903-005-28",
       "barcodes": [],
-      "scraped_at": "2026-12-28 15:49"
+      "scraped_at": "2026-12-30 19:03"
     },
     {
       "store_id": "kravitz",
@@ -1352,7 +1352,7 @@
       "importer_text": "official",
       "sku": "90905-801-34",
       "barcodes": [],
-      "scraped_at": "2026-12-28 07:46"
+      "scraped_at": "2026-12-30 19:03"
     },
     {
       "store_id": "kravitz",
@@ -1360,14 +1360,14 @@
       "our_sku": "90905-801-67",
       "our_product_name": "אוזניות גיימינג דגם Atlas 200 Multiplatform בצבע שחור מבית Turtle Beach",
       "title": "אוזניות גיימינג חוטיות Turtle Beach Atlas 200 Multi-Platforms",
-      "price": 229.0,
+      "price": 189.0,
       "url": "https://www.kravitz.co.il/products/%D7%90%D7%95%D7%96%D7%A0%D7%99%D7%95%D7%AA-%D7%92%D7%99%D7%99%D7%9E%D7%99%D7%A0%D7%92-%D7%93%D7%92%D7%9D-atlas-200-multiplatform-%D7%91%D7%A6%D7%91%D7%A2-%D7%A9%D7%97%D7%95%D7%A8-%D7%9E%D7%91%D7%99%D7%AA-turtle-beach",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "90905-801-67",
       "barcodes": [],
-      "scraped_at": "2026-11-23 09:10"
+      "scraped_at": "2026-12-30 22:04"
     },
     {
       "store_id": "kravitz",
@@ -1442,7 +1442,7 @@
       "importer_text": "official",
       "sku": "90905-801-96",
       "barcodes": [],
-      "scraped_at": "2026-11-23 09:12"
+      "scraped_at": "2026-12-30 22:04"
     },
     {
       "store_id": "kravitz",
@@ -1450,14 +1450,14 @@
       "our_sku": "90905-802-10",
       "our_product_name": "אוזניות גיימינג חוטיות דגם Atlas 200 (PC) בצבע שחור מבית Turtle Beach",
       "title": "אוזניות גיימינג חוטיות Turtle Beach Atlas 200 PC",
-      "price": 229.0,
+      "price": 189.0,
       "url": "https://www.kravitz.co.il/products/tb-atlas-200-pc-usb",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "90905-802-10",
       "barcodes": [],
-      "scraped_at": "2026-11-23 09:14"
+      "scraped_at": "2026-12-30 22:04"
     },
     {
       "store_id": "kravitz",
@@ -1517,7 +1517,7 @@
       "importer_text": "official",
       "sku": "90905-801-93",
       "barcodes": [],
-      "scraped_at": "2026-11-23 09:16"
+      "scraped_at": "2026-12-30 22:04"
     },
     {
       "store_id": "kravitz",
@@ -1547,7 +1547,7 @@
       "importer_text": "official",
       "sku": "90905-801-82",
       "barcodes": [],
-      "scraped_at": "2026-11-23 09:16"
+      "scraped_at": "2026-12-30 23:05"
     },
     {
       "store_id": "kravitz",
@@ -1562,7 +1562,7 @@
       "importer_text": "official",
       "sku": "90905-801-59",
       "barcodes": [],
-      "scraped_at": "2026-11-23 09:17"
+      "scraped_at": "2026-12-30 23:05"
     },
     {
       "store_id": "kravitz",
@@ -1570,14 +1570,14 @@
       "our_sku": "90905-801-64",
       "our_product_name": "אוזניות גיימינג דגם Atlas 200 בצבע שחור מבית Turtle Beach",
       "title": "אוזניות גיימינג חוטיות Turtle Beach Atlas 200 For PS4/PS5 שחור",
-      "price": 229.0,
+      "price": 189.0,
       "url": "https://www.kravitz.co.il/products/%D7%90%D7%95%D7%96%D7%A0%D7%99%D7%95%D7%AA-%D7%92%D7%99%D7%99%D7%9E%D7%99%D7%A0%D7%92-%D7%97%D7%95%D7%98%D7%99%D7%95%D7%AA-turtle-beach-atlas-200-for-ps4-ps5-%D7%A9%D7%97%D7%95%D7%A8",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "90905-801-64",
       "barcodes": [],
-      "scraped_at": "2026-11-23 09:17"
+      "scraped_at": "2026-12-30 23:05"
     },
     {
       "store_id": "kravitz",
@@ -1585,14 +1585,14 @@
       "our_sku": "90905-801-65",
       "our_product_name": "אוזניות גיימינג דגם Atlas 200 בצבע לבן מבית Turtle Beach",
       "title": "אוזניות גיימינג חוטיות Turtle Beach Atlas 200 For PS4/PS5 לבן",
-      "price": 229.0,
+      "price": 189.0,
       "url": "https://www.kravitz.co.il/products/%D7%90%D7%95%D7%96%D7%A0%D7%99%D7%95%D7%AA-%D7%92%D7%99%D7%99%D7%9E%D7%99%D7%A0%D7%92-%D7%97%D7%95%D7%98%D7%99%D7%95%D7%AA-turtle-beach-atlas-200-for-ps4-ps5",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "90905-801-65",
       "barcodes": [],
-      "scraped_at": "2026-11-23 09:17"
+      "scraped_at": "2026-12-30 23:05"
     },
     {
       "store_id": "kravitz",
@@ -1600,14 +1600,14 @@
       "our_sku": "90905-005-02",
       "our_product_name": "מקלדת גיימינג חוטית Turtle Beach Vulcan II TKL Pro",
       "title": "מקלדת גיימינג מכנית Turtle Beach Vulcan II TKL Pro",
-      "price": 599.0,
+      "price": 489.0,
       "url": "https://www.kravitz.co.il/products/%D7%9E%D7%A7%D7%9C%D7%93%D7%AA-%D7%92%D7%99%D7%99%D7%9E%D7%99%D7%A0%D7%92-%D7%9E%D7%9B%D7%A0%D7%99%D7%AA-turtle-beach-vulcan-ii-tkl-pro",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "90905-005-02",
       "barcodes": [],
-      "scraped_at": "2026-11-23 09:18"
+      "scraped_at": "2026-12-30 23:05"
     },
     {
       "store_id": "kravitz",
@@ -1632,12 +1632,12 @@
       "title": "בקר גיימינג אלחוטי ל- Turtle Beach Victrix Pro BFG Reloaded PS",
       "price": 799.0,
       "url": "https://www.kravitz.co.il/products/%D7%91%D7%A7%D7%A8-%D7%90%D7%9C%D7%97%D7%95%D7%98%D7%99-%D7%9C%D7%91%D7%9F-tb-victrix-pro-bfg-re-ps?variant=51964087435560",
-      "in_stock": true,
+      "in_stock": false,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "90905-801-88",
       "barcodes": [],
-      "scraped_at": "2026-11-23 09:49"
+      "scraped_at": "2026-12-31 02:06"
     },
     {
       "store_id": "kravitz",
@@ -1660,14 +1660,14 @@
       "our_sku": "90905-801-85",
       "our_product_name": "בקר גיימינג אלחוטי ל-Nintendo Switch 2 דגם Afterglow Wave Wireless Controller בצבע לבן מבית Turtle Beach",
       "title": "בקר גיימינג אלחוטי TB Afterglow Wave NS2",
-      "price": 259.0,
+      "price": 219.0,
       "url": "https://www.kravitz.co.il/products/%D7%91%D7%A7%D7%A8-%D7%90%D7%9C%D7%97%D7%95%D7%98%D7%99-%D7%9B%D7%97%D7%95%D7%9C-tb-afterglow-wave-ns2?variant=51926257664296",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "90905-801-85",
       "barcodes": [],
-      "scraped_at": "2026-11-23 09:47"
+      "scraped_at": "2026-12-31 02:06"
     },
     {
       "store_id": "kravitz",
@@ -1675,14 +1675,14 @@
       "our_sku": "90905-801-84",
       "our_product_name": "בקר גיימינג אלחוטי ל-Nintendo Switch 2 דגם Afterglow Wave Wireless Controller בצבע סגול מבית Turtle Beach",
       "title": "בקר גיימינג אלחוטי TB Afterglow Wave NS2",
-      "price": 259.0,
+      "price": 219.0,
       "url": "https://www.kravitz.co.il/products/%D7%91%D7%A7%D7%A8-%D7%90%D7%9C%D7%97%D7%95%D7%98%D7%99-%D7%9B%D7%97%D7%95%D7%9C-tb-afterglow-wave-ns2?variant=51926257697064",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "90905-801-84",
       "barcodes": [],
-      "scraped_at": "2026-11-23 09:47"
+      "scraped_at": "2026-12-31 02:06"
     },
     {
       "store_id": "kravitz",
@@ -1692,12 +1692,12 @@
       "title": "בקר גיימינג חוטי Turtle Beach Rematch Advanced Wired Blue Kitsune PC/Xbox",
       "price": 159.0,
       "url": "https://www.kravitz.co.il/products/%D7%91%D7%A7%D7%A8-%D7%92%D7%99%D7%99%D7%9E%D7%99%D7%A0%D7%92-%D7%97%D7%95%D7%98%D7%99-%D7%93%D7%92%D7%9D-rematch-advanced-wired-%D7%91%D7%A6%D7%91%D7%A2-%D7%9B%D7%97%D7%95%D7%9C-%D7%9E%D7%91%D7%99%D7%AA-turtle-beach",
-      "in_stock": true,
+      "in_stock": false,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "90905-801-51",
       "barcodes": [],
-      "scraped_at": "2026-11-23 09:40"
+      "scraped_at": "2026-12-31 00:05"
     },
     {
       "store_id": "kravitz",
@@ -1712,7 +1712,7 @@
       "importer_text": "official",
       "sku": "90905-801-54",
       "barcodes": [],
-      "scraped_at": "2026-11-23 09:40"
+      "scraped_at": "2026-12-31 00:05"
     },
     {
       "store_id": "kravitz",
@@ -1720,14 +1720,14 @@
       "our_sku": "90905-801-86",
       "our_product_name": "בקר גיימינג אלחוטי ל-Nintendo Switch 2 דגם Rematch Wireless Controller בצבע שחור מבית Turtle Beach",
       "title": "בקר גיימינג אלחוטי ל-Nintendo Switch 2 דגם Turtle Beach Rematch Wireless Controller",
-      "price": 149.0,
+      "price": 229.0,
       "url": "https://www.kravitz.co.il/products/%D7%91%D7%A7%D7%A8-%D7%90%D7%9C%D7%97%D7%95%D7%98%D7%99-%D7%A9%D7%97%D7%95%D7%A8-tb-rematch-ns2",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "90905-801-86",
       "barcodes": [],
-      "scraped_at": "2026-11-23 09:40"
+      "scraped_at": "2026-12-31 00:05"
     },
     {
       "store_id": "kravitz",
@@ -1735,14 +1735,14 @@
       "our_sku": "90905-801-58",
       "our_product_name": "בקר גיימינג אלחוטי דגם Rematch™ Wireless Controller – Donkey Kong עבור Nintendo Switch, מבית Turtle Beach",
       "title": "בקר גיימינג אלחוטי Turtle Beach Rematch Nintendo Donkey Kong",
-      "price": 149.0,
+      "price": 229.0,
       "url": "https://www.kravitz.co.il/products/%D7%91%D7%A7%D7%A8-%D7%90%D7%9C%D7%97%D7%95%D7%98%D7%99-tb-rematch-nintendo-donkey-kong",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "90905-801-58",
       "barcodes": [],
-      "scraped_at": "2026-11-23 09:41"
+      "scraped_at": "2026-12-31 00:05"
     },
     {
       "store_id": "kravitz",
@@ -1787,7 +1787,7 @@
       "importer_text": "official",
       "sku": "90905-003-11",
       "barcodes": [],
-      "scraped_at": "2026-11-23 09:48"
+      "scraped_at": "2026-12-31 02:06"
     },
     {
       "store_id": "kravitz",
@@ -1795,14 +1795,14 @@
       "our_sku": "90905-801-91",
       "our_product_name": "בקר גיימינג חוטי ל-Nintendo Switch 2 דגם Rematch בעיצוב Zelda מבית Turtle Beach",
       "title": "בקר גיימינג חוטי Turtle Beach Rematch NS2 Legend of Zelda",
-      "price": 119.0,
+      "price": 99.0,
       "url": "https://www.kravitz.co.il/products/tb-rematch-ns2-legend-of-zelda",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "90905-801-91",
       "barcodes": [],
-      "scraped_at": "2026-11-23 09:42"
+      "scraped_at": "2026-12-31 01:06"
     },
     {
       "store_id": "kravitz",
@@ -1817,7 +1817,7 @@
       "importer_text": "official",
       "sku": "90905-801-52",
       "barcodes": [],
-      "scraped_at": "2026-11-23 09:43"
+      "scraped_at": "2026-12-31 01:06"
     },
     {
       "store_id": "kravitz",
@@ -1832,7 +1832,7 @@
       "importer_text": "official",
       "sku": "90905-801-53",
       "barcodes": [],
-      "scraped_at": "2026-11-23 09:43"
+      "scraped_at": "2026-12-31 01:06"
     },
     {
       "store_id": "kravitz",
@@ -1840,14 +1840,14 @@
       "our_sku": "90905-801-72",
       "our_product_name": "בקר גיימינג חוטי ל-Nintendo Switch 2 דגם Afterglow™ Wired Controller בצבע שקוף מבית Turtle Beach",
       "title": "בקר גיימינג חוטי Turtle Beach Afterglow Nintendo Switch 2 שקוף",
-      "price": 79.0,
+      "price": 119.0,
       "url": "https://www.kravitz.co.il/products/%D7%91%D7%A7%D7%A8-%D7%92%D7%99%D7%99%D7%9E%D7%99%D7%A0%D7%92-%D7%97%D7%95%D7%98%D7%99-turtle-beach-afterglow-nintendo-switch-2-%D7%A9%D7%A7%D7%95%D7%A3",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "90905-801-72",
       "barcodes": [],
-      "scraped_at": "2026-11-23 09:44"
+      "scraped_at": "2026-12-31 01:06"
     },
     {
       "store_id": "kravitz",
@@ -1855,14 +1855,14 @@
       "our_sku": "90905-801-73",
       "our_product_name": "בקר גיימינג חוטי ל-Nintendo Switch 2 דגם Rematch Wired Controller מבית Turtle Beach",
       "title": "בקר גיימינג חוטי ל-Nintendo Switch 2 דגם Turtle Beach Rematch Wired Controller",
-      "price": 119.0,
+      "price": 99.0,
       "url": "https://www.kravitz.co.il/products/%D7%91%D7%A7%D7%A8-%D7%97%D7%95%D7%98%D7%99-%D7%A9%D7%97%D7%95%D7%A8-tb-rematch-ns-2-black",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "90905-801-73",
       "barcodes": [],
-      "scraped_at": "2026-11-23 09:44"
+      "scraped_at": "2026-12-31 01:06"
     },
     {
       "store_id": "kravitz",
@@ -1877,7 +1877,7 @@
       "importer_text": "official",
       "sku": "90905-801-49",
       "barcodes": [],
-      "scraped_at": "2026-11-23 09:45"
+      "scraped_at": "2026-12-31 01:06"
     },
     {
       "store_id": "kravitz",
@@ -1892,7 +1892,7 @@
       "importer_text": "official",
       "sku": "90905-801-50",
       "barcodes": [],
-      "scraped_at": "2026-11-23 09:45"
+      "scraped_at": "2026-12-31 01:06"
     },
     {
       "store_id": "kravitz",
@@ -1915,14 +1915,14 @@
       "our_sku": "90905-801-24",
       "our_product_name": "בקר חוטי לגיימינג Turtle Beach Rematch Core – תואם Xbox ו‑PC שחור צהוב (GHOST)",
       "title": "בקר חוטי לגיימינג Turtle Beach Rematch Core תואם Xbox ו‑PC",
-      "price": 69.0,
+      "price": 115.0,
       "url": "https://www.kravitz.co.il/products/%D7%91%D7%A7%D7%A8-%D7%97%D7%95%D7%98%D7%99-%D7%A9%D7%97%D7%95%D7%A8-%D7%99%D7%A8%D7%95%D7%A7-tb-rematch-core-ghost-xbox?variant=51973491163432",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "90905-801-24",
       "barcodes": [],
-      "scraped_at": "2026-11-23 10:14"
+      "scraped_at": "2026-12-31 03:06"
     },
     {
       "store_id": "kravitz",
@@ -1930,14 +1930,14 @@
       "our_sku": "90905-801-25",
       "our_product_name": "בקר חוטי לגיימינג Turtle Beach Rematch Core – תואם Xbox ו‑PC כתום שחור (GHOST)",
       "title": "בקר חוטי לגיימינג Turtle Beach Rematch Core תואם Xbox ו‑PC",
-      "price": 69.0,
+      "price": 115.0,
       "url": "https://www.kravitz.co.il/products/%D7%91%D7%A7%D7%A8-%D7%97%D7%95%D7%98%D7%99-%D7%A9%D7%97%D7%95%D7%A8-%D7%99%D7%A8%D7%95%D7%A7-tb-rematch-core-ghost-xbox?variant=51973491196200",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "90905-801-25",
       "barcodes": [],
-      "scraped_at": "2026-11-23 10:14"
+      "scraped_at": "2026-12-31 04:06"
     },
     {
       "store_id": "kravitz",
@@ -1945,14 +1945,14 @@
       "our_sku": "90905-801-26",
       "our_product_name": "בקר חוטי לגיימינג Turtle Beach Afterglow Wave תאורת RGB – תואם Xbox ו‑PC שחור",
       "title": "בקר חוטי TB Afterglow RGB Wave XBox",
-      "price": 119.0,
+      "price": 179.0,
       "url": "https://www.kravitz.co.il/products/%D7%91%D7%A7%D7%A8-%D7%97%D7%95%D7%98%D7%99-%D7%A9%D7%97%D7%95%D7%A8-tb-afterglow-rgb-wave-xbox",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "90905-801-26",
       "barcodes": [],
-      "scraped_at": "2026-11-23 10:08"
+      "scraped_at": "2026-12-31 02:06"
     },
     {
       "store_id": "kravitz",
@@ -1960,14 +1960,14 @@
       "our_sku": "90905-801-68",
       "our_product_name": "אוזניות גיימינג חוטיות דגם Airlite Fit עבור Nintendo Switch 2 בעיצוב Mario Star מבית Turtle Beach",
       "title": "אוזניות גיימינג חוטיות Turtle Beach Airlite Nintendo Mario Star",
-      "price": 69.0,
+      "price": 99.0,
       "url": "https://www.kravitz.co.il/products/%D7%90%D7%95%D7%96%D7%A0%D7%99%D7%95%D7%AA-%D7%92%D7%99%D7%99%D7%9E%D7%99%D7%A0%D7%92-%D7%97%D7%95%D7%98%D7%99%D7%95%D7%AA-turtle-beach-airlite-nintendo-mario-star",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "90905-801-68",
       "barcodes": [],
-      "scraped_at": "2026-11-23 10:09"
+      "scraped_at": "2026-12-31 02:06"
     },
     {
       "store_id": "kravitz",
@@ -1982,7 +1982,7 @@
       "importer_text": "official",
       "sku": "90905-801-57",
       "barcodes": [],
-      "scraped_at": "2026-11-23 10:09"
+      "scraped_at": "2026-12-31 02:06"
     },
     {
       "store_id": "kravitz",
@@ -2005,14 +2005,14 @@
       "our_sku": "90905-801-70",
       "our_product_name": "בקר גיימינג חוטי ל-Nintendo Switch 2 דגם Afterglow™ Wave Wired Controller בצבע כחול מבית Turtle Beach",
       "title": "בקר גיימינג חוטי Turtle Beach Afterglow Nintendo Switch 2",
-      "price": 89.0,
+      "price": 139.0,
       "url": "https://www.kravitz.co.il/products/%D7%91%D7%A7%D7%A8-%D7%97%D7%95%D7%98%D7%99-tb-afterglow-ns-2?variant=51926210019624",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "90905-801-70",
       "barcodes": [],
-      "scraped_at": "2026-11-23 10:15"
+      "scraped_at": "2026-12-31 04:06"
     },
     {
       "store_id": "kravitz",
@@ -2020,14 +2020,14 @@
       "our_sku": "90905-801-69",
       "our_product_name": "בקר גיימינג חוטי ל-Nintendo Switch 2 דגם Afterglow™ Wave Wired Controller בצבע שחור מבית Turtle Beach",
       "title": "בקר גיימינג חוטי Turtle Beach Afterglow Nintendo Switch 2",
-      "price": 89.0,
+      "price": 139.0,
       "url": "https://www.kravitz.co.il/products/%D7%91%D7%A7%D7%A8-%D7%97%D7%95%D7%98%D7%99-tb-afterglow-ns-2?variant=51926210052392",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "90905-801-69",
       "barcodes": [],
-      "scraped_at": "2026-11-23 10:15"
+      "scraped_at": "2026-12-31 04:06"
     },
     {
       "store_id": "kravitz",
@@ -2050,14 +2050,14 @@
       "our_sku": "90905-801-90",
       "our_product_name": "בקר חוטי ל-Nintendo Switch 2 – Rematch Goomba Stomp מבית Turtle Beach",
       "title": "בקר גיימינג חוטי Turtle Beach Rematch NS2 Goomba Stomp",
-      "price": 119.0,
+      "price": 99.0,
       "url": "https://www.kravitz.co.il/products/%D7%91%D7%A7%D7%A8-%D7%97%D7%95%D7%98%D7%99-tb-rematch-ns2-goomba-stomp",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "90905-801-90",
       "barcodes": [],
-      "scraped_at": "2026-11-23 10:11"
+      "scraped_at": "2026-12-31 03:06"
     },
     {
       "store_id": "kravitz",
@@ -2080,14 +2080,14 @@
       "our_sku": "90905-300-10",
       "our_product_name": "אוזניות גיימינג TURTLE BEACH RECON 70 Multi-Platform 2024 – שחור",
       "title": "אוזניות גיימינג שחור Turtle Beach Recon 70P",
-      "price": 79.0,
+      "price": 139.0,
       "url": "https://www.kravitz.co.il/products/%D7%90%D7%95%D7%96%D7%A0%D7%99%D7%95%D7%AA-%D7%92%D7%99%D7%99%D7%9E%D7%99%D7%A0%D7%92-%D7%A9%D7%97%D7%95%D7%A8-turtle-beach-recon-70p-black",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "90905-300-10",
       "barcodes": [],
-      "scraped_at": "2026-11-23 10:12"
+      "scraped_at": "2026-12-31 03:06"
     },
     {
       "store_id": "kravitz",
@@ -2117,7 +2117,7 @@
       "importer_text": "official",
       "sku": "90905-801-47",
       "barcodes": [],
-      "scraped_at": "2026-11-23 10:16"
+      "scraped_at": "2026-12-31 04:06"
     },
     {
       "store_id": "kravitz",
@@ -2125,14 +2125,14 @@
       "our_sku": "90905-801-36",
       "our_product_name": "אוזניות גיימינג חוטיות דגם Recon 70 Headset ל-Nintendo Switch™ 2 בצבע לבן מבית Turtle Beach",
       "title": "אוזניות גיימינג חוטיות Nintendo Switch Tb Recon 70 לבן",
-      "price": 79.0,
+      "price": 139.0,
       "url": "https://www.kravitz.co.il/products/%D7%90%D7%95%D7%96%D7%A0%D7%99%D7%95%D7%AA-%D7%92%D7%99%D7%99%D7%9E%D7%99%D7%A0%D7%92-%D7%97%D7%95%D7%98%D7%99%D7%95%D7%AA-%D7%9C%D7%91%D7%9F-nintendo-switch-tb-recon-70",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "90905-801-36",
       "barcodes": [],
-      "scraped_at": "2026-11-23 10:13"
+      "scraped_at": "2026-12-31 03:06"
     },
     {
       "store_id": "kravitz",
@@ -2372,7 +2372,7 @@
       "importer_text": "official",
       "sku": "30212-002-16",
       "barcodes": [],
-      "scraped_at": "2026-12-27 21:44"
+      "scraped_at": "2026-12-30 18:02"
     },
     {
       "store_id": "kravitz",
@@ -2687,7 +2687,7 @@
       "importer_text": "official",
       "sku": "99216-008-23",
       "barcodes": [],
-      "scraped_at": "2026-12-28 07:46"
+      "scraped_at": "2026-12-30 19:03"
     },
     {
       "store_id": "kravitz",
@@ -2747,7 +2747,7 @@
       "importer_text": "official",
       "sku": "90903-001-59",
       "barcodes": [],
-      "scraped_at": "2026-12-28 07:46"
+      "scraped_at": "2026-12-30 18:02"
     },
     {
       "store_id": "kravitz",

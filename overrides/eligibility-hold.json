@@ -1,6 +1,6 @@
 {
  "version": 2,
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "description": "Internal eligibility hold for specifically excluded offers. Offers on hold retain their Sheet rows but are omitted from comparisons.",
  "rules": [
   {
@@ -91,6 +91,11 @@
    "store": "kravitz",
    "url": "https://www.kravitz.co.il/products/%D7%90%D7%95%D7%96%D7%A0%D7%99%D7%95%D7%AA-%D7%92%D7%99%D7%99%D7%9E%D7%99%D7%A0%D7%92-turtle-beach-recon-70p-%D7%9C%D7%91%D7%9F",
    "our_sku": "90905-300-11"
+  },
+  {
+   "store": "kravitz",
+   "url": "https://www.kravitz.co.il/products/%D7%A1%D7%95%D7%9C%D7%9C%D7%94-%D7%A0%D7%99%D7%99%D7%93%D7%AA-miracase-mpb20rc165w?variant=51742581129512",
+   "our_sku": "99317-000-63"
   }
  ],
  "paused_stores": [

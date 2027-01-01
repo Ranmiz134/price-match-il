@@ -1,7 +1,7 @@
 {
   "store_id": "sheet_kravitz",
   "store_name": "Kravitz",
-  "last_ok_at": "2026-12-31T11:44:27.575352+00:00",
+  "last_ok_at": "2027-01-01T02:32:10.437532+00:00",
   "count": 185,
   "items": [
     {
@@ -17,7 +17,7 @@
       "importer_text": "official",
       "sku": "99999-958-66",
       "barcodes": [],
-      "scraped_at": "2026-12-31 09:08"
+      "scraped_at": "2027-01-01 02:12"
     },
     {
       "store_id": "kravitz",
@@ -25,14 +25,14 @@
       "our_sku": "99999-955-18",
       "our_product_name": "מצלמת DJI ACTION 6 STANDARD COMBO",
       "title": "מצלמת Dji Action 6 Standard Combo",
-      "price": 1317.0,
+      "price": 1549.0,
       "url": "https://www.kravitz.co.il/products/%D7%9E%D7%A6%D7%9C%D7%9E%D7%AA-dji-action-6-standard-combo?variant=51335546503464",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "99999-955-18",
       "barcodes": [],
-      "scraped_at": "2026-12-31 10:08"
+      "scraped_at": "2027-01-01 03:12"
     },
     {
       "store_id": "kravitz",
@@ -47,7 +47,7 @@
       "importer_text": "official",
       "sku": "99999-955-17",
       "barcodes": [],
-      "scraped_at": "2026-12-31 10:08"
+      "scraped_at": "2027-01-01 02:12"
     },
     {
       "store_id": "kravitz",
@@ -62,7 +62,7 @@
       "importer_text": "official",
       "sku": "99999-955-09",
       "barcodes": [],
-      "scraped_at": "2026-12-30 17:02"
+      "scraped_at": "2026-12-31 16:09"
     },
     {
       "store_id": "kravitz",
@@ -77,7 +77,7 @@
       "importer_text": "official",
       "sku": "41209-652-58",
       "barcodes": [],
-      "scraped_at": "2026-12-13 16:42"
+      "scraped_at": "2026-12-31 15:09"
     },
     {
       "store_id": "kravitz",
@@ -92,7 +92,7 @@
       "importer_text": "official",
       "sku": "41209-652-59",
       "barcodes": [],
-      "scraped_at": "2026-12-13 16:42"
+      "scraped_at": "2026-12-31 15:09"
     },
     {
       "store_id": "kravitz",
@@ -107,7 +107,7 @@
       "importer_text": "official",
       "sku": "41209-652-53",
       "barcodes": [],
-      "scraped_at": "2026-12-13 16:42"
+      "scraped_at": "2026-12-31 15:09"
     },
     {
       "store_id": "kravitz",
@@ -122,7 +122,7 @@
       "importer_text": "official",
       "sku": "41209-652-54",
       "barcodes": [],
-      "scraped_at": "2026-12-14 00:44"
+      "scraped_at": "2026-12-31 18:10"
     },
     {
       "store_id": "kravitz",
@@ -137,7 +137,7 @@
       "importer_text": "official",
       "sku": "90903-001-51",
       "barcodes": [],
-      "scraped_at": "2026-12-23 02:10"
+      "scraped_at": "2027-01-01 00:11"
     },
     {
       "store_id": "kravitz",
@@ -152,7 +152,7 @@
       "importer_text": "official",
       "sku": "90903-001-52",
       "barcodes": [],
-      "scraped_at": "2026-12-14 00:44"
+      "scraped_at": "2026-12-31 18:10"
     },
     {
       "store_id": "kravitz",
@@ -160,14 +160,14 @@
       "our_sku": "90903-007-16",
       "our_product_name": "כיסא אפור בהיר RAZER ISKUR V2 X  FABRIC",
       "title": "מושב גיימינג בד  Razer Iskur V2 X Fabric",
-      "price": 1179.0,
+      "price": 719.0,
       "url": "https://www.kravitz.co.il/products/%D7%9E%D7%95%D7%A9%D7%91-%D7%92%D7%99%D7%99%D7%9E%D7%99%D7%A0%D7%92-%D7%91%D7%93-razer-iskur-v2-x-fabric?variant=50858412769576",
       "in_stock": false,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "90903-007-16",
       "barcodes": [],
-      "scraped_at": "2026-12-14 13:49"
+      "scraped_at": "2026-12-31 18:10"
     },
     {
       "store_id": "kravitz",
@@ -182,7 +182,7 @@
       "importer_text": "official",
       "sku": "99226-000-11",
       "barcodes": [],
-      "scraped_at": "2026-12-30 20:03"
+      "scraped_at": "2027-01-01 01:12"
     },
     {
       "store_id": "kravitz",
@@ -197,7 +197,7 @@
       "importer_text": "official",
       "sku": "99226-000-23",
       "barcodes": [],
-      "scraped_at": "2026-12-23 02:10"
+      "scraped_at": "2027-01-01 00:11"
     },
     {
       "store_id": "kravitz",
@@ -212,7 +212,7 @@
       "importer_text": "unverified",
       "sku": "99226-000-39",
       "barcodes": [],
-      "scraped_at": "2026-12-14 13:49"
+      "scraped_at": "2026-12-31 18:10"
     },
     {
       "store_id": "kravitz",
@@ -227,7 +227,7 @@
       "importer_text": "official",
       "sku": "99226-000-21",
       "barcodes": [],
-      "scraped_at": "2026-12-26 17:37"
+      "scraped_at": "2027-01-01 01:12"
     },
     {
       "store_id": "kravitz",
@@ -257,7 +257,7 @@
       "importer_text": "official",
       "sku": "90903-005-51",
       "barcodes": [],
-      "scraped_at": "2026-12-30 16:02"
+      "scraped_at": "2026-12-31 14:09"
     },
     {
       "store_id": "kravitz",
@@ -272,7 +272,7 @@
       "importer_text": "official",
       "sku": "90903-005-44",
       "barcodes": [],
-      "scraped_at": "2026-12-30 16:02"
+      "scraped_at": "2026-12-31 14:09"
     },
     {
       "store_id": "kravitz",
@@ -287,7 +287,7 @@
       "importer_text": "official",
       "sku": "90903-005-45",
       "barcodes": [],
-      "scraped_at": "2026-12-30 16:02"
+      "scraped_at": "2026-12-31 14:09"
     },
     {
       "store_id": "kravitz",
@@ -302,7 +302,7 @@
       "importer_text": "official",
       "sku": "90903-011-43",
       "barcodes": [],
-      "scraped_at": "2026-12-30 16:02"
+      "scraped_at": "2026-12-31 14:09"
     },
     {
       "store_id": "kravitz",
@@ -317,7 +317,7 @@
       "importer_text": "official",
       "sku": "90903-011-44",
       "barcodes": [],
-      "scraped_at": "2026-12-30 16:02"
+      "scraped_at": "2026-12-31 14:09"
     },
     {
       "store_id": "kravitz",
@@ -332,7 +332,7 @@
       "importer_text": "official",
       "sku": "90903-001-44",
       "barcodes": [],
-      "scraped_at": "2026-12-30 18:02"
+      "scraped_at": "2026-12-31 17:09"
     },
     {
       "store_id": "kravitz",
@@ -347,7 +347,7 @@
       "importer_text": "official",
       "sku": "90903-001-43",
       "barcodes": [],
-      "scraped_at": "2026-12-30 17:02"
+      "scraped_at": "2026-12-31 16:09"
     },
     {
       "store_id": "kravitz",
@@ -362,7 +362,7 @@
       "importer_text": "official",
       "sku": "90903-005-41",
       "barcodes": [],
-      "scraped_at": "2026-12-30 17:02"
+      "scraped_at": "2026-12-31 16:09"
     },
     {
       "store_id": "kravitz",
@@ -377,7 +377,7 @@
       "importer_text": "official",
       "sku": "90903-005-43",
       "barcodes": [],
-      "scraped_at": "2026-12-30 18:02"
+      "scraped_at": "2026-12-31 17:09"
     },
     {
       "store_id": "kravitz",
@@ -392,7 +392,7 @@
       "importer_text": "official",
       "sku": "90903-005-33",
       "barcodes": [],
-      "scraped_at": "2026-12-30 17:02"
+      "scraped_at": "2026-12-31 16:09"
     },
     {
       "store_id": "kravitz",
@@ -407,7 +407,7 @@
       "importer_text": "official",
       "sku": "90903-005-27",
       "barcodes": [],
-      "scraped_at": "2026-12-30 19:03"
+      "scraped_at": "2026-12-31 19:09"
     },
     {
       "store_id": "kravitz",
@@ -422,7 +422,7 @@
       "importer_text": "official",
       "sku": "90903-004-19",
       "barcodes": [],
-      "scraped_at": "2026-12-30 20:03"
+      "scraped_at": "2027-01-01 01:12"
     },
     {
       "store_id": "kravitz",
@@ -437,7 +437,7 @@
       "importer_text": "official",
       "sku": "90903-006-22",
       "barcodes": [],
-      "scraped_at": "2026-12-30 18:02"
+      "scraped_at": "2026-12-31 17:09"
     },
     {
       "store_id": "kravitz",
@@ -452,7 +452,7 @@
       "importer_text": "official",
       "sku": "90903-003-42",
       "barcodes": [],
-      "scraped_at": "2026-12-30 16:02"
+      "scraped_at": "2026-12-31 14:09"
     },
     {
       "store_id": "kravitz",
@@ -467,7 +467,7 @@
       "importer_text": "official",
       "sku": "90903-003-23",
       "barcodes": [],
-      "scraped_at": "2026-12-30 17:02"
+      "scraped_at": "2026-12-31 16:09"
     },
     {
       "store_id": "kravitz",
@@ -482,7 +482,7 @@
       "importer_text": "official",
       "sku": "90904-100-54",
       "barcodes": [],
-      "scraped_at": "2026-12-15 22:13"
+      "scraped_at": "2026-12-31 20:10"
     },
     {
       "store_id": "kravitz",
@@ -527,7 +527,7 @@
       "importer_text": "official",
       "sku": "90902-805-27",
       "barcodes": [],
-      "scraped_at": "2026-12-20 04:42"
+      "scraped_at": "2026-12-31 23:11"
     },
     {
       "store_id": "kravitz",
@@ -535,14 +535,14 @@
       "our_sku": "90902-810-01",
       "our_product_name": "הגה וערכת דוושות THRUSTMASTER T98 FERRARI 296 GTB",
       "title": "הגה וערכת דוושות Thrustmaster T98 Ferrari 296 GTB",
-      "price": 449.0,
+      "price": 549.0,
       "url": "https://www.kravitz.co.il/products/%D7%94%D7%92%D7%94-%D7%95%D7%A2%D7%A8%D7%9B%D7%AA-%D7%93%D7%95%D7%95%D7%A9%D7%95%D7%AA-thrustmaster-t98-ferrari-296-gtb?variant=51092621656360",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "90902-810-01",
       "barcodes": [],
-      "scraped_at": "2026-12-20 04:42"
+      "scraped_at": "2026-12-31 23:11"
     },
     {
       "store_id": "kravitz",
@@ -550,14 +550,14 @@
       "our_sku": "90902-805-31",
       "our_product_name": "הגה TM T128P PS4/5/PC",
       "title": "הגה Thrustmaster Tm T128p Ps4/5/pc",
-      "price": 599.0,
+      "price": 999.0,
       "url": "https://www.kravitz.co.il/products/%D7%94%D7%92%D7%94-thrustmaster-tm-t128p-ps4-5-pc?variant=49199008874792",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "90902-805-31",
       "barcodes": [],
-      "scraped_at": "2026-12-16 08:16"
+      "scraped_at": "2026-12-31 20:10"
     },
     {
       "store_id": "kravitz",
@@ -587,7 +587,7 @@
       "importer_text": "official",
       "sku": "90909-129-45",
       "barcodes": [],
-      "scraped_at": "2026-12-30 20:03"
+      "scraped_at": "2027-01-01 01:12"
     },
     {
       "store_id": "kravitz",
@@ -602,7 +602,7 @@
       "importer_text": "official",
       "sku": "90909-112-90",
       "barcodes": [],
-      "scraped_at": "2026-12-31 09:08"
+      "scraped_at": "2027-01-01 02:12"
     },
     {
       "store_id": "kravitz",
@@ -647,7 +647,7 @@
       "importer_text": "official",
       "sku": "90909-118-71",
       "barcodes": [],
-      "scraped_at": "2026-12-30 19:03"
+      "scraped_at": "2026-12-31 17:09"
     },
     {
       "store_id": "kravitz",
@@ -707,7 +707,7 @@
       "importer_text": "official",
       "sku": "99360-800-80",
       "barcodes": [],
-      "scraped_at": "2026-12-18 20:33"
+      "scraped_at": "2026-12-31 21:10"
     },
     {
       "store_id": "kravitz",
@@ -722,7 +722,7 @@
       "importer_text": "official",
       "sku": "99360-550-00",
       "barcodes": [],
-      "scraped_at": "2026-12-19 04:35"
+      "scraped_at": "2026-12-31 22:11"
     },
     {
       "store_id": "kravitz",
@@ -737,7 +737,7 @@
       "importer_text": "official",
       "sku": "99360-080-06",
       "barcodes": [],
-      "scraped_at": "2026-12-18 12:30"
+      "scraped_at": "2026-12-31 21:10"
     },
     {
       "store_id": "kravitz",
@@ -752,7 +752,7 @@
       "importer_text": "unverified",
       "sku": "99360-061-03",
       "barcodes": [],
-      "scraped_at": "2026-12-16 20:19"
+      "scraped_at": "2026-12-31 20:10"
     },
     {
       "store_id": "kravitz",
@@ -767,7 +767,7 @@
       "importer_text": "official",
       "sku": "99360-400-02",
       "barcodes": [],
-      "scraped_at": "2026-12-18 20:33"
+      "scraped_at": "2026-12-31 21:10"
     },
     {
       "store_id": "kravitz",
@@ -782,7 +782,7 @@
       "importer_text": "official",
       "sku": "99360-020-03",
       "barcodes": [],
-      "scraped_at": "2026-12-19 04:35"
+      "scraped_at": "2026-12-31 22:11"
     },
     {
       "store_id": "kravitz",
@@ -797,7 +797,7 @@
       "importer_text": "official",
       "sku": "99360-085-02",
       "barcodes": [],
-      "scraped_at": "2026-12-15 14:11"
+      "scraped_at": "2026-12-31 18:10"
     },
     {
       "store_id": "kravitz",
@@ -812,7 +812,7 @@
       "importer_text": "official",
       "sku": "99360-065-02",
       "barcodes": [],
-      "scraped_at": "2026-12-16 08:16"
+      "scraped_at": "2026-12-31 20:10"
     },
     {
       "store_id": "kravitz",
@@ -827,7 +827,7 @@
       "importer_text": "official",
       "sku": "99360-425-11",
       "barcodes": [],
-      "scraped_at": "2026-12-19 04:35"
+      "scraped_at": "2026-12-31 22:11"
     },
     {
       "store_id": "kravitz",
@@ -842,7 +842,7 @@
       "importer_text": "official",
       "sku": "99360-410-11",
       "barcodes": [],
-      "scraped_at": "2026-12-19 12:37"
+      "scraped_at": "2026-12-31 22:11"
     },
     {
       "store_id": "kravitz",
@@ -857,7 +857,7 @@
       "importer_text": "official",
       "sku": "99360-053-00",
       "barcodes": [],
-      "scraped_at": "2026-12-19 12:37"
+      "scraped_at": "2026-12-31 22:11"
     },
     {
       "store_id": "kravitz",
@@ -872,7 +872,7 @@
       "importer_text": "official",
       "sku": "90903-011-46",
       "barcodes": [],
-      "scraped_at": "2026-12-30 18:02"
+      "scraped_at": "2026-12-31 17:09"
     },
     {
       "store_id": "kravitz",
@@ -887,7 +887,7 @@
       "importer_text": "official",
       "sku": "90902-818-01",
       "barcodes": [],
-      "scraped_at": "2026-12-18 12:30"
+      "scraped_at": "2026-12-31 21:10"
     },
     {
       "store_id": "kravitz",
@@ -902,7 +902,7 @@
       "importer_text": "official",
       "sku": "90902-801-68",
       "barcodes": [],
-      "scraped_at": "2026-12-18 12:30"
+      "scraped_at": "2026-12-31 21:10"
     },
     {
       "store_id": "kravitz",
@@ -917,7 +917,7 @@
       "importer_text": "official",
       "sku": "90902-801-65",
       "barcodes": [],
-      "scraped_at": "2026-12-16 20:19"
+      "scraped_at": "2026-12-31 20:10"
     },
     {
       "store_id": "kravitz",
@@ -1082,7 +1082,7 @@
       "importer_text": "official",
       "sku": "70708-901-12",
       "barcodes": [],
-      "scraped_at": "2026-12-19 12:37"
+      "scraped_at": "2026-12-31 22:11"
     },
     {
       "store_id": "kravitz",
@@ -1097,7 +1097,7 @@
       "importer_text": "official",
       "sku": "70708-901-13",
       "barcodes": [],
-      "scraped_at": "2026-12-19 20:40"
+      "scraped_at": "2026-12-31 23:11"
     },
     {
       "store_id": "kravitz",
@@ -1112,7 +1112,7 @@
       "importer_text": "official",
       "sku": "70708-901-14",
       "barcodes": [],
-      "scraped_at": "2026-12-17 08:23"
+      "scraped_at": "2026-12-31 20:10"
     },
     {
       "store_id": "kravitz",
@@ -1157,7 +1157,7 @@
       "importer_text": "official",
       "sku": "81000-011-03",
       "barcodes": [],
-      "scraped_at": "2026-12-30 18:02"
+      "scraped_at": "2027-01-01 01:12"
     },
     {
       "store_id": "kravitz",
@@ -1172,7 +1172,7 @@
       "importer_text": "official",
       "sku": "81000-011-04",
       "barcodes": [],
-      "scraped_at": "2026-12-30 18:02"
+      "scraped_at": "2027-01-01 01:12"
     },
     {
       "store_id": "kravitz",
@@ -1232,7 +1232,7 @@
       "importer_text": "official",
       "sku": "41209-652-60",
       "barcodes": [],
-      "scraped_at": "2026-12-21 21:54"
+      "scraped_at": "2027-01-01 00:11"
     },
     {
       "store_id": "kravitz",
@@ -1247,7 +1247,7 @@
       "importer_text": "official",
       "sku": "41209-652-61",
       "barcodes": [],
-      "scraped_at": "2026-12-21 21:54"
+      "scraped_at": "2027-01-01 00:11"
     },
     {
       "store_id": "kravitz",
@@ -1292,7 +1292,7 @@
       "importer_text": "official",
       "sku": "90905-003-12",
       "barcodes": [],
-      "scraped_at": "2026-12-21 05:49"
+      "scraped_at": "2026-12-31 23:11"
     },
     {
       "store_id": "kravitz",
@@ -1307,7 +1307,7 @@
       "importer_text": "official",
       "sku": "90905-003-09",
       "barcodes": [],
-      "scraped_at": "2026-12-21 05:49"
+      "scraped_at": "2026-12-31 23:11"
     },
     {
       "store_id": "kravitz",
@@ -1322,7 +1322,7 @@
       "importer_text": "official",
       "sku": "99703-001-02",
       "barcodes": [],
-      "scraped_at": "2026-12-17 08:23"
+      "scraped_at": "2026-12-31 21:10"
     },
     {
       "store_id": "kravitz",
@@ -1337,7 +1337,7 @@
       "importer_text": "unverified",
       "sku": "90903-005-28",
       "barcodes": [],
-      "scraped_at": "2026-12-30 19:03"
+      "scraped_at": "2026-12-31 19:09"
     },
     {
       "store_id": "kravitz",
@@ -1352,7 +1352,7 @@
       "importer_text": "official",
       "sku": "90905-801-34",
       "barcodes": [],
-      "scraped_at": "2026-12-30 19:03"
+      "scraped_at": "2026-12-31 17:09"
     },
     {
       "store_id": "kravitz",
@@ -1382,7 +1382,7 @@
       "importer_text": "official",
       "sku": "90905-801-61",
       "barcodes": [],
-      "scraped_at": "2026-12-21 13:52"
+      "scraped_at": "2026-12-31 23:11"
     },
     {
       "store_id": "kravitz",
@@ -1502,7 +1502,7 @@
       "importer_text": "official",
       "sku": "90905-802-08",
       "barcodes": [],
-      "scraped_at": "2026-12-22 05:56"
+      "scraped_at": "2027-01-01 00:11"
     },
     {
       "store_id": "kravitz",
@@ -2222,7 +2222,7 @@
       "importer_text": "official",
       "sku": "30212-002-22",
       "barcodes": [],
-      "scraped_at": "2026-12-31 11:08"
+      "scraped_at": "2027-01-01 02:12"
     },
     {
       "store_id": "kravitz",
@@ -2245,14 +2245,14 @@
       "our_sku": "30212-002-06",
       "our_product_name": "שעון חכם POLAR       IGNITE 3 TI SIL BLK S-L",
       "title": "שעון חכם Polar Ignite 3 TI S-L טיטניום שחור/כסף",
-      "price": 1399.0,
+      "price": 1869.0,
       "url": "https://www.kravitz.co.il/products/%D7%A9%D7%A2%D7%95%D7%9F-%D7%97%D7%9B%D7%9D-polar-ignite-3-s-l-%D7%98%D7%99%D7%98%D7%A0%D7%99%D7%95%D7%9D-%D7%A9%D7%97%D7%95%D7%A8-%D7%9B%D7%A1%D7%A3?variant=49744567107880",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "30212-002-06",
       "barcodes": [],
-      "scraped_at": "2026-12-31 10:08"
+      "scraped_at": "2027-01-01 03:12"
     },
     {
       "store_id": "kravitz",
@@ -2267,7 +2267,7 @@
       "importer_text": "official",
       "sku": "30212-002-01",
       "barcodes": [],
-      "scraped_at": "2026-12-30 17:02"
+      "scraped_at": "2026-12-31 16:09"
     },
     {
       "store_id": "kravitz",
@@ -2297,7 +2297,7 @@
       "importer_text": "official",
       "sku": "30212-002-13",
       "barcodes": [],
-      "scraped_at": "2026-12-31 09:08"
+      "scraped_at": "2027-01-01 02:12"
     },
     {
       "store_id": "kravitz",
@@ -2335,14 +2335,14 @@
       "our_sku": "30212-002-05",
       "our_product_name": "שעון כושר Polar Ignite 3 חום-שנהב",
       "title": "שעון חכם Polar Ignite 3 S-L",
-      "price": 1249.0,
+      "price": 1669.0,
       "url": "https://www.kravitz.co.il/products/%D7%A9%D7%A2%D7%95%D7%9F-%D7%9B%D7%95%D7%A9%D7%A8-polar-ignite-3?variant=49732590960936",
       "in_stock": false,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "30212-002-05",
       "barcodes": [],
-      "scraped_at": "2026-12-31 11:08"
+      "scraped_at": "2027-01-01 03:12"
     },
     {
       "store_id": "kravitz",
@@ -2350,14 +2350,14 @@
       "our_sku": "30212-002-28",
       "our_product_name": "Polar Pacer Pro שעון ריצה מתקדם עם GPS זהב/לבן",
       "title": "שעון חכם Polar Pacer Pro S-L כולל GPS",
-      "price": 1249.0,
+      "price": 1699.0,
       "url": "https://www.kravitz.co.il/products/%D7%A9%D7%A2%D7%95%D7%9F-%D7%97%D7%9B%D7%9D-polar-pacer-pro-s-l-%D7%9B%D7%95%D7%9C%D7%9C-gps?variant=49755014791464",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "30212-002-28",
       "barcodes": [],
-      "scraped_at": "2026-12-31 10:08"
+      "scraped_at": "2027-01-01 03:12"
     },
     {
       "store_id": "kravitz",
@@ -2372,7 +2372,7 @@
       "importer_text": "official",
       "sku": "30212-002-16",
       "barcodes": [],
-      "scraped_at": "2026-12-30 18:02"
+      "scraped_at": "2026-12-31 17:09"
     },
     {
       "store_id": "kravitz",
@@ -2532,12 +2532,12 @@
       "title": "תחנת כוח ניידת Bluetti AC200PL 2304Wh",
       "price": 9999.0,
       "url": "https://www.kravitz.co.il/products/bluetti-ac200pl-2304wh",
-      "in_stock": true,
+      "in_stock": false,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "99226-010-20",
       "barcodes": [],
-      "scraped_at": "2026-11-25 06:24"
+      "scraped_at": "2026-12-31 15:09"
     },
     {
       "store_id": "kravitz",
@@ -2545,14 +2545,14 @@
       "our_sku": "99226-010-07",
       "our_product_name": "תחנת כוח ניידת BLUETTI AC70P – 1000W 864Wh עם שקע 3 פינים",
       "title": "תחנת כוח ניידת BLUETTI AC70P– 1000W 864Wh עם שקע 3 פינים",
-      "price": 2599.0,
+      "price": 2899.0,
       "url": "https://www.kravitz.co.il/products/bluetti-ac70p-864wh-copy",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "99226-010-07",
       "barcodes": [],
-      "scraped_at": "2026-11-25 06:24"
+      "scraped_at": "2026-12-31 15:09"
     },
     {
       "store_id": "kravitz",
@@ -2567,7 +2567,7 @@
       "importer_text": "official",
       "sku": "99227-300-20",
       "barcodes": [],
-      "scraped_at": "2026-12-23T22:16:25.478430+02:00"
+      "scraped_at": "2027-01-01 00:11"
     },
     {
       "store_id": "kravitz",
@@ -2577,12 +2577,12 @@
       "title": "תחנת כוח ניידת - Jackery E3000V2-3600W-3072Wh",
       "price": 8899.0,
       "url": "https://www.kravitz.co.il/products/%d7%aa%d7%97%d7%a0%d7%aa-%d7%9b%d7%95%d7%97-%d7%a0%d7%99%d7%99%d7%93%d7%aa-jackery-e3000v2-3600w-3072wh",
-      "in_stock": true,
+      "in_stock": false,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "99227-300-30",
       "barcodes": [],
-      "scraped_at": "2026-12-15 14:11"
+      "scraped_at": "2026-12-31 18:10"
     },
     {
       "store_id": "kravitz",
@@ -2590,14 +2590,14 @@
       "our_sku": "99360-201-21",
       "our_product_name": "מצלמה TAPO C210 WIFI 3MP IP",
       "title": "מצלמה אלחוטית ביתית Tapo C210 מבית Tp-Link",
-      "price": 119.25,
+      "price": 159.0,
       "url": "https://www.kravitz.co.il/products/%d7%9e%d7%a6%d7%9c%d7%9e%d7%aa-%d7%90%d7%91%d7%98%d7%97%d7%94-%d7%90%d7%9c%d7%97%d7%95%d7%98%d7%99%d7%aa-%d7%91%d7%99%d7%aa%d7%99%d7%aa-tapo-c210-%d7%9e%d7%91%d7%99%d7%aa-tp-link",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "99360-201-21",
       "barcodes": [],
-      "scraped_at": "2026-11-25 18:33"
+      "scraped_at": "2026-12-31 15:09"
     },
     {
       "store_id": "kravitz",
@@ -2612,7 +2612,7 @@
       "importer_text": "unverified",
       "sku": "99999-958-45",
       "barcodes": [],
-      "scraped_at": "2026-12-31 09:08"
+      "scraped_at": "2027-01-01 02:12"
     },
     {
       "store_id": "kravitz",
@@ -2620,14 +2620,14 @@
       "our_sku": "91000-002-16",
       "our_product_name": "כסא מנהלים פרימיום ארגונומי MWMS600 מבית MIRACASE",
       "title": "כיסא מנהלים פרימיום ארגונומי Miracase MWMS600",
-      "price": 1567.88,
+      "price": 1850.0,
       "url": "https://www.kravitz.co.il/products/%D7%9B%D7%A1%D7%90-%D7%9E%D7%A0%D7%94%D7%9C%D7%99%D7%9D-%D7%A4%D7%A8%D7%99%D7%9E%D7%99%D7%95%D7%9D-%D7%90%D7%A8%D7%92%D7%95%D7%A0%D7%95%D7%9E%D7%99-mc-1118e?variant=49698452111656",
       "in_stock": false,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "91000-002-16",
       "barcodes": [],
-      "scraped_at": "2026-12-31 10:08"
+      "scraped_at": "2027-01-01 03:12"
     },
     {
       "store_id": "kravitz",
@@ -2642,7 +2642,7 @@
       "importer_text": "official",
       "sku": "99607-870-33",
       "barcodes": [],
-      "scraped_at": "2026-12-30 17:02"
+      "scraped_at": "2026-12-31 16:09"
     },
     {
       "store_id": "kravitz",
@@ -2657,7 +2657,7 @@
       "importer_text": "official",
       "sku": "90902-801-78",
       "barcodes": [],
-      "scraped_at": "2026-12-30 16:02"
+      "scraped_at": "2026-12-31 14:09"
     },
     {
       "store_id": "kravitz",
@@ -2687,7 +2687,7 @@
       "importer_text": "official",
       "sku": "99216-008-23",
       "barcodes": [],
-      "scraped_at": "2026-12-30 19:03"
+      "scraped_at": "2026-12-31 19:09"
     },
     {
       "store_id": "kravitz",
@@ -2702,7 +2702,7 @@
       "importer_text": "official",
       "sku": "30212-002-07",
       "barcodes": [],
-      "scraped_at": "2026-12-31 10:08"
+      "scraped_at": "2027-01-01 02:12"
     },
     {
       "store_id": "kravitz",
@@ -2710,14 +2710,14 @@
       "our_sku": "30212-002-27",
       "our_product_name": "Polar Pacer Pro שעון ריצה מתקדם עם GPS לבן",
       "title": "שעון חכם Polar Pacer Pro S-L כולל GPS",
-      "price": 1249.0,
+      "price": 1699.0,
       "url": "https://www.kravitz.co.il/products/%D7%A9%D7%A2%D7%95%D7%9F-%D7%97%D7%9B%D7%9D-polar-pacer-pro-s-l-%D7%9B%D7%95%D7%9C%D7%9C-gps?variant=49755014758696",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "30212-002-27",
       "barcodes": [],
-      "scraped_at": "2026-12-31 10:08"
+      "scraped_at": "2027-01-01 03:12"
     },
     {
       "store_id": "kravitz",
@@ -2732,7 +2732,7 @@
       "importer_text": "official",
       "sku": "30212-002-34",
       "barcodes": [],
-      "scraped_at": "2026-12-31 10:08"
+      "scraped_at": "2027-01-01 02:12"
     },
     {
       "store_id": "kravitz",
@@ -2747,7 +2747,7 @@
       "importer_text": "official",
       "sku": "90903-001-59",
       "barcodes": [],
-      "scraped_at": "2026-12-30 18:02"
+      "scraped_at": "2026-12-31 17:09"
     },
     {
       "store_id": "kravitz",
@@ -2762,7 +2762,7 @@
       "importer_text": "official",
       "sku": "90903-001-57",
       "barcodes": [],
-      "scraped_at": "2026-12-30 16:02"
+      "scraped_at": "2026-12-31 14:09"
     },
     {
       "store_id": "kravitz",
@@ -2777,7 +2777,7 @@
       "importer_text": "official",
       "sku": "90903-005-37",
       "barcodes": [],
-      "scraped_at": "2026-12-30 17:02"
+      "scraped_at": "2026-12-31 16:09"
     }
   ]
 }

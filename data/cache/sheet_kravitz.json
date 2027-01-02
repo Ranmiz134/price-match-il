@@ -1,7 +1,7 @@
 {
   "store_id": "sheet_kravitz",
   "store_name": "Kravitz",
-  "last_ok_at": "2027-01-02T02:31:14.164384+00:00",
+  "last_ok_at": "2027-01-02T10:57:57.183712+00:00",
   "count": 185,
   "items": [
     {
@@ -10,14 +10,14 @@
       "our_sku": "99999-958-66",
       "our_product_name": "מצלמה- Osmo Pocket 4 Creator Combo",
       "title": "מייצב Osmo Pocket 4 Creator Combo",
-      "price": 1869.0,
+      "price": 2199.0,
       "url": "https://www.kravitz.co.il/products/%D7%9E%D7%99%D7%99%D7%A6%D7%91-osmo-pocket-4-creator-combo?variant=52029696508200",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "99999-958-66",
       "barcodes": [],
-      "scraped_at": "2027-01-01 02:12"
+      "scraped_at": "2027-01-02 06:19"
     },
     {
       "store_id": "kravitz",
@@ -40,14 +40,14 @@
       "our_sku": "99999-955-17",
       "our_product_name": "מצלמת DJI ACTION 6 ADVENTURE COMBO",
       "title": "מצלמת Dji Action 6 Adventure Combo",
-      "price": 1657.0,
+      "price": 1949.0,
       "url": "https://www.kravitz.co.il/products/%D7%9E%D7%A6%D7%9C%D7%9E%D7%AA-dji-action-6-adventure-combo?variant=51337185624360",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "99999-955-17",
       "barcodes": [],
-      "scraped_at": "2027-01-01 02:12"
+      "scraped_at": "2027-01-02 06:19"
     },
     {
       "store_id": "kravitz",
@@ -167,7 +167,7 @@
       "importer_text": "official",
       "sku": "90903-007-16",
       "barcodes": [],
-      "scraped_at": "2027-01-01 08:48"
+      "scraped_at": "2027-01-02 11:19"
     },
     {
       "store_id": "kravitz",
@@ -182,7 +182,7 @@
       "importer_text": "official",
       "sku": "99226-000-11",
       "barcodes": [],
-      "scraped_at": "2027-01-01 01:12"
+      "scraped_at": "2027-01-02 05:18"
     },
     {
       "store_id": "kravitz",
@@ -332,7 +332,7 @@
       "importer_text": "official",
       "sku": "90903-001-44",
       "barcodes": [],
-      "scraped_at": "2027-01-01 08:48"
+      "scraped_at": "2027-01-02 11:19"
     },
     {
       "store_id": "kravitz",
@@ -422,7 +422,7 @@
       "importer_text": "official",
       "sku": "90903-004-19",
       "barcodes": [],
-      "scraped_at": "2027-01-01 01:12"
+      "scraped_at": "2027-01-02 05:18"
     },
     {
       "store_id": "kravitz",
@@ -587,7 +587,7 @@
       "importer_text": "official",
       "sku": "90909-129-45",
       "barcodes": [],
-      "scraped_at": "2027-01-01 01:12"
+      "scraped_at": "2027-01-02 05:18"
     },
     {
       "store_id": "kravitz",
@@ -617,7 +617,7 @@
       "importer_text": "official",
       "sku": "90909-124-67",
       "barcodes": [],
-      "scraped_at": "2027-01-01 06:13"
+      "scraped_at": "2027-01-02 09:19"
     },
     {
       "store_id": "kravitz",
@@ -647,7 +647,7 @@
       "importer_text": "official",
       "sku": "90909-118-71",
       "barcodes": [],
-      "scraped_at": "2027-01-01 06:13"
+      "scraped_at": "2027-01-02 09:19"
     },
     {
       "store_id": "kravitz",
@@ -677,7 +677,7 @@
       "importer_text": "official",
       "sku": "90909-110-82",
       "barcodes": [],
-      "scraped_at": "2027-01-01 07:13"
+      "scraped_at": "2027-01-02 09:19"
     },
     {
       "store_id": "kravitz",
@@ -902,7 +902,7 @@
       "importer_text": "official",
       "sku": "90902-801-68",
       "barcodes": [],
-      "scraped_at": "2027-01-01 08:48"
+      "scraped_at": "2027-01-02 11:19"
     },
     {
       "store_id": "kravitz",
@@ -917,7 +917,7 @@
       "importer_text": "official",
       "sku": "90902-801-65",
       "barcodes": [],
-      "scraped_at": "2027-01-01 08:48"
+      "scraped_at": "2027-01-02 11:19"
     },
     {
       "store_id": "kravitz",
@@ -1007,7 +1007,7 @@
       "importer_text": "official",
       "sku": "90905-003-03",
       "barcodes": [],
-      "scraped_at": "2027-01-01 08:48"
+      "scraped_at": "2027-01-02 11:19"
     },
     {
       "store_id": "kravitz",
@@ -1022,7 +1022,7 @@
       "importer_text": "unverified",
       "sku": "90905-004-01",
       "barcodes": [],
-      "scraped_at": "2027-01-01 07:13"
+      "scraped_at": "2027-01-02 09:19"
     },
     {
       "store_id": "kravitz",
@@ -1037,7 +1037,7 @@
       "importer_text": "unverified",
       "sku": "90905-004-02",
       "barcodes": [],
-      "scraped_at": "2027-01-01 07:13"
+      "scraped_at": "2027-01-02 09:19"
     },
     {
       "store_id": "kravitz",
@@ -1052,7 +1052,7 @@
       "importer_text": "unverified",
       "sku": "90905-004-03",
       "barcodes": [],
-      "scraped_at": "2027-01-01 07:13"
+      "scraped_at": "2027-01-02 09:19"
     },
     {
       "store_id": "kravitz",
@@ -1150,14 +1150,14 @@
       "our_sku": "81000-011-03",
       "our_product_name": "עגלת קמפינג מתקפלת עם גלגלי בלון מבית GLAMP – כחול",
       "title": "עגלת קמפינג מתקפלת עם גלגלי בלון Glamp כחול",
-      "price": 299.0,
+      "price": 499.0,
       "url": "https://www.kravitz.co.il/products/%D7%A2%D7%92%D7%9C%D7%AA-%D7%A7%D7%9E%D7%A4%D7%99%D7%A0%D7%92-%D7%9E%D7%AA%D7%A7%D7%A4%D7%9C%D7%AA-%D7%A2%D7%9D-%D7%92%D7%9C%D7%92%D7%9C%D7%99-%D7%91%D7%9C%D7%95%D7%9F-glamp?variant=51756418990376",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "81000-011-03",
       "barcodes": [],
-      "scraped_at": "2027-01-01 01:12"
+      "scraped_at": "2027-01-02 05:18"
     },
     {
       "store_id": "kravitz",
@@ -1165,14 +1165,14 @@
       "our_sku": "81000-011-04",
       "our_product_name": "עגלת קמפינג מתקפלת עם גלגלי בלון מבית GLAMP – אפור",
       "title": "עגלת קמפינג מתקפלת עם גלגלי בלון Glamp אפור",
-      "price": 299.0,
+      "price": 499.0,
       "url": "https://www.kravitz.co.il/products/%D7%A2%D7%92%D7%9C%D7%AA-%D7%A7%D7%9E%D7%A4%D7%99%D7%A0%D7%92-%D7%9E%D7%AA%D7%A7%D7%A4%D7%9C%D7%AA-%D7%A2%D7%9D-%D7%92%D7%9C%D7%92%D7%9C%D7%99-%D7%91%D7%9C%D7%95%D7%9F-glamp?variant=51756419023144",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "81000-011-04",
       "barcodes": [],
-      "scraped_at": "2027-01-01 01:12"
+      "scraped_at": "2027-01-02 06:19"
     },
     {
       "store_id": "kravitz",
@@ -1202,7 +1202,7 @@
       "importer_text": "official",
       "sku": "90905-801-28",
       "barcodes": [],
-      "scraped_at": "2027-01-01 07:13"
+      "scraped_at": "2027-01-02 10:19"
     },
     {
       "store_id": "kravitz",
@@ -1217,7 +1217,7 @@
       "importer_text": "official",
       "sku": "90905-801-39",
       "barcodes": [],
-      "scraped_at": "2027-01-01 07:13"
+      "scraped_at": "2027-01-02 10:19"
     },
     {
       "store_id": "kravitz",
@@ -1262,7 +1262,7 @@
       "importer_text": "official",
       "sku": "90905-004-04",
       "barcodes": [],
-      "scraped_at": "2027-01-01 08:13"
+      "scraped_at": "2027-01-02 10:19"
     },
     {
       "store_id": "kravitz",
@@ -1277,7 +1277,7 @@
       "importer_text": "official",
       "sku": "90905-003-08",
       "barcodes": [],
-      "scraped_at": "2027-01-01 08:48"
+      "scraped_at": "2027-01-02 12:19"
     },
     {
       "store_id": "kravitz",
@@ -1337,7 +1337,7 @@
       "importer_text": "unverified",
       "sku": "90903-005-28",
       "barcodes": [],
-      "scraped_at": "2027-01-01 08:48"
+      "scraped_at": "2027-01-02 12:19"
     },
     {
       "store_id": "kravitz",
@@ -1352,7 +1352,7 @@
       "importer_text": "official",
       "sku": "90905-801-34",
       "barcodes": [],
-      "scraped_at": "2027-01-01 06:13"
+      "scraped_at": "2027-01-02 09:19"
     },
     {
       "store_id": "kravitz",
@@ -1397,7 +1397,7 @@
       "importer_text": "official",
       "sku": "90905-003-07",
       "barcodes": [],
-      "scraped_at": "2027-01-01 08:48"
+      "scraped_at": "2027-01-02 12:19"
     },
     {
       "store_id": "kravitz",
@@ -1442,7 +1442,7 @@
       "importer_text": "official",
       "sku": "90905-801-96",
       "barcodes": [],
-      "scraped_at": "2027-01-01 08:13"
+      "scraped_at": "2027-01-02 10:19"
     },
     {
       "store_id": "kravitz",
@@ -2207,7 +2207,7 @@
       "importer_text": "official",
       "sku": "90905-003-04",
       "barcodes": [],
-      "scraped_at": "2027-01-01 08:48"
+      "scraped_at": "2027-01-02 12:19"
     },
     {
       "store_id": "kravitz",
@@ -2222,7 +2222,7 @@
       "importer_text": "official",
       "sku": "30212-002-22",
       "barcodes": [],
-      "scraped_at": "2027-01-01 08:48"
+      "scraped_at": "2027-01-02 12:19"
     },
     {
       "store_id": "kravitz",
@@ -2252,7 +2252,7 @@
       "importer_text": "official",
       "sku": "30212-002-06",
       "barcodes": [],
-      "scraped_at": "2027-01-01 03:12"
+      "scraped_at": "2027-01-02 06:19"
     },
     {
       "store_id": "kravitz",
@@ -2342,7 +2342,7 @@
       "importer_text": "official",
       "sku": "30212-002-05",
       "barcodes": [],
-      "scraped_at": "2027-01-01 03:12"
+      "scraped_at": "2027-01-02 07:19"
     },
     {
       "store_id": "kravitz",
@@ -2357,7 +2357,7 @@
       "importer_text": "official",
       "sku": "30212-002-28",
       "barcodes": [],
-      "scraped_at": "2027-01-01 03:12"
+      "scraped_at": "2027-01-02 07:19"
     },
     {
       "store_id": "kravitz",
@@ -2372,7 +2372,7 @@
       "importer_text": "official",
       "sku": "30212-002-16",
       "barcodes": [],
-      "scraped_at": "2027-01-01 06:13"
+      "scraped_at": "2027-01-02 08:19"
     },
     {
       "store_id": "kravitz",
@@ -2567,7 +2567,7 @@
       "importer_text": "official",
       "sku": "99227-300-20",
       "barcodes": [],
-      "scraped_at": "2027-01-01 00:11"
+      "scraped_at": "2027-01-02 05:18"
     },
     {
       "store_id": "kravitz",
@@ -2605,14 +2605,14 @@
       "our_sku": "99999-958-45",
       "our_product_name": "רחפן -(DJI Lito 1 Fly More Combo (DJI RC-RN3",
       "title": "רחפן - DJI Lito 1 Fly More Combo (DJI RC-N3)",
-      "price": 1827.0,
+      "price": 2149.0,
       "url": "https://www.kravitz.co.il/products/%D7%A8%D7%97%D7%A4%D7%9F-dji-lito-1-fly-more-combo-dji-rc-n3",
       "in_stock": true,
       "importer_status": "unverified",
       "importer_text": "unverified",
       "sku": "99999-958-45",
       "barcodes": [],
-      "scraped_at": "2027-01-01 02:12"
+      "scraped_at": "2027-01-02 06:19"
     },
     {
       "store_id": "kravitz",
@@ -2642,7 +2642,7 @@
       "importer_text": "official",
       "sku": "99607-870-33",
       "barcodes": [],
-      "scraped_at": "2027-01-01 06:13"
+      "scraped_at": "2027-01-02 08:19"
     },
     {
       "store_id": "kravitz",
@@ -2657,7 +2657,7 @@
       "importer_text": "official",
       "sku": "90902-801-78",
       "barcodes": [],
-      "scraped_at": "2027-01-01 06:13"
+      "scraped_at": "2027-01-02 08:19"
     },
     {
       "store_id": "kravitz",
@@ -2687,7 +2687,7 @@
       "importer_text": "official",
       "sku": "99216-008-23",
       "barcodes": [],
-      "scraped_at": "2027-01-01 06:13"
+      "scraped_at": "2027-01-02 08:19"
     },
     {
       "store_id": "kravitz",
@@ -2717,7 +2717,7 @@
       "importer_text": "official",
       "sku": "30212-002-27",
       "barcodes": [],
-      "scraped_at": "2027-01-01 03:12"
+      "scraped_at": "2027-01-02 07:19"
     },
     {
       "store_id": "kravitz",
@@ -2725,14 +2725,14 @@
       "our_sku": "30212-002-34",
       "our_product_name": "POLAR VANTAGE M3 GREIGE/GOLD S-L שעון",
       "title": "שעון חכם מולטי-ספורט Polar Vantage M3",
-      "price": 1499.0,
+      "price": 1999.0,
       "url": "https://www.kravitz.co.il/products/%D7%A9%D7%A2%D7%95%D7%9F-%D7%97%D7%9B%D7%9D-%D7%9E%D7%95%D7%9C%D7%98%D7%99-%D7%A1%D7%A4%D7%95%D7%A8%D7%98-polar-vantage-m3?variant=49755498610984",
       "in_stock": true,
       "importer_status": "official",
       "importer_text": "official",
       "sku": "30212-002-34",
       "barcodes": [],
-      "scraped_at": "2027-01-01 02:12"
+      "scraped_at": "2027-01-02 06:19"
     },
     {
       "store_id": "kravitz",
